@@ -2,7 +2,7 @@
 import { h, dayKey } from '../util.js';
 import { t, tr, lang } from '../i18n.js';
 import { makeRound, canBeNegative } from '../skills.js';
-import { lessonRound } from '../packs.js';
+import { lessonRound, languageOf } from '../packs.js';
 import { newSkill, recordAnswer, scheduleSkill } from '../learn.js';
 import { topicsFor, programmeOf, classOf } from '../school.js';
 import { store } from '../store.js';
@@ -25,24 +25,24 @@ export function practice({ learner: l, topicId, go, session }) {
 
   /* ---------- lesson or worked example ---------- */
   function lesson() {
-    const x = topic.lesson; const qLang = topic.pack ? topic.pack.language : l.language;
+    const x = topic.lesson; const qLang = topic.pack ? topic.pack.language : l.language; const exLang = topic.pack ? languageOf(topic.pack, x) : qLang; const help = voiceFor(l, qLang), other = voiceFor(l, exLang);
     const steps = topic.pack ? x.steps : [...sample.hints]; const ex = topic.pack ? x.example : { question: sample.title, steps: [], answer: sample.solution, visual: sample.visual };
     const blocks = [];
     if (x && x.goal) blocks.push([h('p', { class: 'goal' }, x.goal), x.goal]);
     if (x && x.safety) blocks.push([h('p', { class: 'care' }, h('b', {}, t('q_care') + '. '), x.safety), x.safety]);
     if (!topic.pack) blocks.push([h('div', {}, h('p', { class: 'qtitle' }, ex.question), visual(ex.visual)), sample.say || ex.question]);
     steps.forEach((s) => blocks.push([h('p', { class: 'step' }, s), s]));
-    if (topic.pack && ex) blocks.push([h('div', { class: 'example' }, h('p', {}, h('b', {}, ex.question)), h('ol', {}, ex.steps.map((s) => h('li', {}, s))), h('p', { class: 'result' }, ex.answer)), [ex.question, ...ex.steps, ex.answer].join('. ')]);
+    if (topic.pack && ex) blocks.push([h('div', { class: 'example' }, h('p', { lang: exLang }, h('b', {}, ex.question)), h('ol', {}, ex.steps.map((s) => h('li', {}, s))), h('p', { class: 'result', lang: exLang }, ex.answer)), [[ex.question, other], [ex.steps.join('. '), help], [ex.answer, other]]]);
     if (!topic.pack) blocks.push([h('p', { class: 'result' }, ex.answer), ex.answer]);
     let shown = L.oneAtATime ? 1 : blocks.length;
     const paint = (first) => {
       const done = shown >= blocks.length;
       root.replaceChildren(bar(), h('div', { class: 'desk' }, side(line(l, 'hint'), 'think'), h('section', { class: 'card' },
-        h('div', { class: 'card-top' }, h('h1', { tabindex: '-1' }, topic.pack ? x.title : t('q_example')), sayButton(l, blocks.slice(0, shown).map((b) => b[1]).join('. '), qLang)),
+        h('div', { class: 'card-top' }, h('h1', { tabindex: '-1' }, topic.pack ? x.title : t('q_example')), sayButton(l, blocks.slice(0, shown).flatMap((b) => (Array.isArray(b[1]) ? b[1] : [[b[1], help]])), qLang)),
         h('div', { class: 'steps' }, blocks.slice(0, shown).map((b) => b[0])),
         h('div', { class: 'row end nextbar' }, h('button', { type: 'button', class: 'btn go', onclick: () => { if (done) ask(); else { shown++; paint(); } } }, done ? t('q_try') : t('q_step'))))));
       if (first) root.querySelector('h1').focus({ preventScroll: true }); else root.querySelector('.nextbar .btn').focus();
-      if (L.readAloud) speak(blocks[shown - 1][1], voiceFor(l, qLang));
+      if (L.readAloud) speak(blocks[shown - 1][1], help);
     };
     paint(true);
   }
@@ -54,7 +54,7 @@ export function practice({ learner: l, topicId, go, session }) {
   /* ---------- a question ---------- */
   function ask() {
     const q = qs[i]; let tries = 0, hints = 0, over = false; const out = new Set(); const chat = []; let busy = false;
-    const voice = voiceFor(l, q.lang); const typed = L.answer === 'type' && q.number != null; const right = q.options[q.answer];
+    const voice = voiceFor(l, q.lang), helpLang = q.helpLang || q.lang, helpVoice = voiceFor(l, helpLang); const typed = L.answer === 'type' && q.number != null; const right = q.options[q.answer];
     const readAll = () => [q.say || q.title, q.visual && q.visual.type === 'sentence' ? q.visual.text : '', ...(typed ? [] : q.options.map((o) => o.say || o.text))].filter(Boolean).join('. ');
 
     const say = h('div', { class: 'bubble', 'aria-live': 'polite' }, i === 0 ? line(l, 'hello') : '…'); const who = h('div', { class: 'who' }); const mood = (m) => who.replaceChildren(buddy(l.buddy, m)); mood('happy');
@@ -85,7 +85,7 @@ export function practice({ learner: l, topicId, go, session }) {
       tries++; const left = typed ? 3 - tries : q.options.length - out.size;
       if (tries >= 2 || left <= 1) return finish('shown');
       say.textContent = [line(l, 'wrong'), why].filter(Boolean).join(' '); mood('kind');
-      if (L.readAloud) speak(say.textContent, voice);
+      if (L.readAloud) speak(say.textContent, helpVoice);
     }
     function hint() {
       if (over) return;
@@ -93,7 +93,7 @@ export function practice({ learner: l, topicId, go, session }) {
       const text = q.hints[hints++]; mood('think'); say.textContent = line(l, 'hint');
       help.append(h('p', { class: 'hint' }, h('span', { class: 'pip', 'aria-hidden': 'true' }, String(hints)), text));
       hintBtn.textContent = hints >= q.hints.length ? t('q_show') : t('q_hint_more');
-      if (L.readAloud) speak(text, voice);
+      if (L.readAloud) speak(text, helpVoice);
     }
     function finish(result) {
       over = true; results.push(result);
@@ -105,9 +105,9 @@ export function practice({ learner: l, topicId, go, session }) {
       hintBtn.hidden = true;
       const cheer = result !== 'shown'; mood(cheer ? 'cheer' : 'kind'); say.textContent = line(l, cheer ? 'right' : 'shown');
       const last = i === qs.length - 1; const go2 = h('button', { type: 'button', class: 'btn go', onclick: () => { hush(); i++; if (last) close(); else ask(); } }, last ? t('q_finish') : t('q_next'));
-      after.replaceChildren(h('div', { class: 'why ' + (cheer ? 'good' : 'calmly') }, !cheer && h('p', {}, t('q_right_is'), ' ', h('b', {}, optionFace(right))), h('p', {}, q.solution)), h('div', { class: 'row end nextbar' }, go2));
+      after.replaceChildren(h('div', { class: 'why ' + (cheer ? 'good' : 'calmly') }, !cheer && h('p', {}, t('q_right_is'), ' ', h('b', { lang: q.lang }, optionFace(right))), h('p', {}, q.solution)), h('div', { class: 'row end nextbar' }, go2));
       go2.focus({ preventScroll: true }); after.scrollIntoView({ block: 'nearest', behavior: L.calm ? 'auto' : 'smooth' });
-      if (L.readAloud) speak([say.textContent, cheer ? '' : q.solution].join(' '), voice);
+      if (L.readAloud) speak([say.textContent, cheer ? '' : q.solution].join(' '), helpVoice);
     }
 
     /* the optional AI helper */
@@ -126,15 +126,15 @@ export function practice({ learner: l, topicId, go, session }) {
       busy = false; mood('happy');
       if (reply) chat.push({ role: 'assistant', content: reply }); else chat.pop();
       wait.className = 'them'; wait.textContent = reply || `${t('q_ai_fail')} ${over ? q.solution : q.hints[Math.min(hints, 1)]}`;
-      if (L.readAloud) speak(wait.textContent, voice);
+      if (L.readAloud) speak(wait.textContent, helpVoice);
     }
     const chatBox = useAI && h('details', { class: 'chat' }, h('summary', {}, t('q_ask', { name: l.buddy.name })), log, h('form', { class: 'typed', onsubmit: send }, ask1, h('button', { class: 'btn small', type: 'submit' }, t('q_send'))), h('p', { class: 'help' }, t('q_ai_note')));
 
     root.replaceChildren(bar(), h('div', { class: 'desk' }, h('aside', { class: 'side' }, who, say),
-      h('section', { class: 'card', lang: q.lang },
-        h('div', { class: 'card-top' }, h('h1', { class: 'qtitle', tabindex: '-1' }, q.title), sayButton(l, readAll(), q.lang)),
-        q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, t('q_read_first')), h('p', {}, q.passage)),
-        visual(q.visual), typed ? form : h('div', { class: 'opts n' + q.options.length + (q.options.some((o) => (o.text || '').length > 22) ? ' long' : q.options.some((o) => /[^\s-]{8}/.test(o.text || '')) ? ' wide' : '') }, choose),
+      h('section', { class: 'card', lang: helpLang },
+        h('div', { class: 'card-top' }, h('h1', { class: 'qtitle', tabindex: '-1', lang: q.lang }, q.title), sayButton(l, readAll(), q.lang)),
+        q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, t('q_read_first')), h('p', { lang: q.lang }, q.passage), sayButton(l, q.passage, q.lang)),
+        visual(q.visual), typed ? form : h('div', { lang: q.lang, class: 'opts n' + q.options.length + (q.options.some((o) => (o.text || '').length > 22) ? ' long' : q.options.some((o) => /[^\s-]{8}/.test(o.text || '')) ? ' wide' : '') }, choose),
         help, h('div', { class: 'row' }, hintBtn), after, chatBox)));
     root.querySelector('h1').focus({ preventScroll: true }); scrollTo({ top: 0 });
     if (L.readAloud || q.speak) speak(readAll(), voice);

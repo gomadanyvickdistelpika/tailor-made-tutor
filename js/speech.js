@@ -1,9 +1,13 @@
 // Read aloud, using the voices already on the phone or computer.
 const synth = typeof speechSynthesis === 'undefined' ? null : speechSynthesis;
 export const canSpeak = !!synth;
-export function speak(text, { lang = 'en-GB', rate = 0.9 } = {}) {
+/** text: a string, or a list of [string, voice] when one page mixes two languages. */
+export function speak(text, voice) {
   if (!synth || !text) return;
   synth.cancel();
+  for (const [s, v] of Array.isArray(text) ? text : [[text, voice]]) say(s, v);
+}
+function say(text, { lang = 'en-GB', rate = 0.9 } = {}) {
   const clean = String(text).replace(/\p{Extended_Pictographic}/gu, '').replace(/___/g, lang.startsWith('fr') ? ' trou ' : ' blank ').replace(/=\s*\?/g, '=').replace(/\^\(/g, lang.startsWith('fr') ? ' puissance (' : ' to the power (').replace(/√/g, lang.startsWith('fr') ? ' racine de ' : ' square root of ');
   const u = new SpeechSynthesisUtterance(clean); u.lang = lang; u.rate = rate;
   const voices = synth.getVoices(); const v = voices.find((x) => x.lang.replace('_', '-') === lang) || voices.find((x) => x.lang.slice(0, 2) === lang.slice(0, 2));

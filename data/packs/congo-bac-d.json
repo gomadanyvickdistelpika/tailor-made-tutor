@@ -9,7 +9,7 @@
  ],
  "author": "Tailor-Made Tutor",
  "licence": "MIT",
- "about": "Leçons et questions originales. Les chapitres suivent le programme de Terminale D, d’après le plan annuel du ministère (physique-chimie, 2023) et la bibliothèque Edutech Congo (maths, SVT). Aucun professeur ne les a encore relues.",
+ "about": "Leçons et questions originales. Les chapitres suivent le programme de Terminale D, d’après le plan annuel du ministère (physique-chimie, 2023) et la bibliothèque Edutech Congo (les autres matières). Aucun professeur ne les a encore relues.",
  "subjects": [
   {
    "id": "maths",
@@ -30,6 +30,32 @@
    "id": "svt",
    "name": "SVT",
    "icon": "🧬"
+  },
+  {
+   "id": "francais",
+   "name": "Français",
+   "icon": "✍️"
+  },
+  {
+   "id": "philo",
+   "name": "Philosophie",
+   "icon": "🦉"
+  },
+  {
+   "id": "histoire",
+   "name": "Histoire",
+   "icon": "🏛️"
+  },
+  {
+   "id": "geo",
+   "name": "Géographie",
+   "icon": "🌍"
+  },
+  {
+   "id": "anglais",
+   "name": "Anglais",
+   "icon": "💬",
+   "language": "en"
   }
  ],
  "lessons": [
@@ -3059,6 +3085,3990 @@
      ],
      "answer": 1,
      "because": "Par exemple Odzala-Kokoua et Nouabalé-Ndoki."
+    }
+   ]
+  },
+  {
+   "id": "dissertation-philo",
+   "subject": "philo",
+   "title": "La dissertation philosophique",
+   "goal": "Construire une réflexion, pas une récitation.",
+   "steps": [
+    "Introduction : amène le sujet, définis les mots clés, pose le problème, annonce le plan.",
+    "Thèse : une première réponse, avec des arguments, un exemple et un auteur.",
+    "Antithèse : les limites de cette réponse.",
+    "Synthèse : dépasse l’opposition, souvent en précisant un mot du sujet.",
+    "Conclusion : le bilan et ta réponse claire."
+   ],
+   "example": {
+    "question": "Sujet : « Le travail est-il une contrainte ? » Quel est le problème ?",
+    "steps": [
+     "Le travail fatigue et on ne le choisit pas toujours.",
+     "Mais il permet de se réaliser."
+    ],
+    "answer": "Le travail nous opprime-t-il ou nous libère-t-il ?"
+   },
+   "hint": "Cherche la tension : pourquoi peut-on répondre oui ET non ?",
+   "questions": [
+    {
+     "q": "À quoi sert la problématique ?",
+     "choices": [
+      "à montrer la difficulté cachée dans le sujet",
+      "à donner tout de suite sa réponse définitive",
+      "à raconter la vie des auteurs étudiés",
+      "à résumer le cours du professeur"
+     ],
+     "answer": 0,
+     "because": "Sans problème, il n’y a rien à discuter."
+    },
+    {
+     "q": "Quel est le rôle de la synthèse ?",
+     "choices": [
+      "répéter la thèse avec d’autres mots",
+      "dire que chacun peut avoir son avis",
+      "dépasser l’opposition entre thèse et antithèse",
+      "ajouter les citations qui restent"
+     ],
+     "answer": 2,
+     "because": "« Chacun pense ce qu’il veut » n’est pas une réponse philosophique."
+    },
+    {
+     "q": "Une citation bien utilisée doit être…",
+     "choices": [
+      "expliquée et reliée à l’argument",
+      "la plus longue possible",
+      "placée au hasard du devoir",
+      "écrite sans nom d’auteur"
+     ],
+     "answer": 0,
+     "because": "Une citation seule ne prouve rien."
+    },
+    {
+     "q": "Que fait-on des mots clés dans l’introduction ?",
+     "choices": [
+      "on les supprime",
+      "on les traduit en anglais",
+      "on les définit",
+      "on les garde pour la conclusion"
+     ],
+     "answer": 2,
+     "because": "Le sens des mots change le problème."
+    }
+   ]
+  },
+  {
+   "id": "texte-philo",
+   "subject": "philo",
+   "title": "Expliquer un texte philosophique",
+   "goal": "Dégager thème, problème, thèse et argumentation.",
+   "steps": [
+    "Thème : de quoi parle le texte ?",
+    "Problème : à quelle question répond-il ?",
+    "Thèse : que répond l’auteur ?",
+    "Argumentation : par quelles étapes ? Repère « or », « donc », « mais », « par exemple ».",
+    "Intérêt philosophique : ce qui éclaire, ce qui se discute."
+   ],
+   "example": {
+    "question": "« La liberté n’est pas de faire ce que l’on veut, mais d’obéir à la loi que l’on s’est donnée. » Quelle est la thèse ?",
+    "steps": [
+     "Le texte rejette une définition.",
+     "Il en propose une autre après « mais »."
+    ],
+    "answer": "Être libre, c’est obéir à sa propre loi"
+   },
+   "hint": "La thèse est la phrase que tout le reste défend.",
+   "questions": [
+    {
+     "q": "Quel connecteur annonce le plus souvent une conclusion ?",
+     "choices": [
+      "or",
+      "donc",
+      "par exemple",
+      "certes"
+     ],
+     "answer": 1,
+     "because": "« Donc » tire la conséquence de ce qui précède."
+    },
+    {
+     "q": "« Certes… mais… » : que fait l’auteur ?",
+     "choices": [
+      "il donne un exemple, puis un autre",
+      "il résume, puis conclut",
+      "il change complètement de thème",
+      "il admet un point, puis s’y oppose"
+     ],
+     "answer": 3,
+     "because": "C’est une concession."
+    },
+    {
+     "q": "Quelle différence entre thème et thèse ?",
+     "choices": [
+      "les deux mots veulent dire exactement la même chose",
+      "le thème est le sujet, la thèse est la position de l’auteur",
+      "la thèse est le titre, le thème est la première phrase",
+      "le thème est la conclusion, la thèse est l’introduction"
+     ],
+     "answer": 1,
+     "because": "Thème : le travail. Thèse : le travail libère."
+    },
+    {
+     "q": "Quelle erreur faut-il éviter ?",
+     "choices": [
+      "la définition des mots",
+      "le plan du texte",
+      "la critique argumentée",
+      "la paraphrase"
+     ],
+     "answer": 3,
+     "because": "Répéter le texte avec d’autres mots n’explique rien."
+    }
+   ]
+  },
+  {
+   "id": "philo-afrique",
+   "subject": "philo",
+   "title": "La philosophie en Afrique",
+   "goal": "Comprendre le débat sur la philosophie africaine.",
+   "steps": [
+    "L’européocentrisme prétendait que l’Afrique n’avait pas de philosophie.",
+    "Placide Tempels (« La Philosophie bantoue », 1945) décrit une pensée bantoue fondée sur la force vitale. Alexis Kagame l’étudie à partir des langues.",
+    "Marcien Towa et Paulin Hountondji critiquent l’ethnophilosophie : une croyance collective n’est pas une philosophie.",
+    "Pour eux, philosopher, c’est penser par soi-même, critiquer et discuter, par écrit surtout."
+   ],
+   "example": {
+    "question": "Un proverbe est-il déjà de la philosophie ?",
+    "steps": [
+     "Il contient une sagesse.",
+     "Mais on le répète sans le discuter."
+    ],
+    "answer": "Il devient un point de départ quand on l’examine"
+   },
+   "hint": "Distingue vision du monde partagée et réflexion critique personnelle.",
+   "questions": [
+    {
+     "q": "Quelle notion Tempels place-t-il au centre de la pensée bantoue ?",
+     "choices": [
+      "le doute",
+      "la lutte des classes",
+      "la force vitale",
+      "l’inconscient"
+     ],
+     "answer": 2,
+     "because": "Pour lui, être, c’est avoir de la force."
+    },
+    {
+     "q": "Que reproche Hountondji à l’ethnophilosophie ?",
+     "choices": [
+      "de prendre des croyances collectives pour une philosophie",
+      "de refuser d’étudier les langues et les proverbes africains",
+      "de donner trop de place à la science moderne",
+      "de critiquer trop durement la tradition"
+     ],
+     "answer": 0,
+     "because": "Il veut des textes signés, discutés et critiqués."
+    },
+    {
+     "q": "Qui a étudié la pensée bantoue à partir de la langue du Rwanda ?",
+     "choices": [
+      "Marcien Towa",
+      "René Descartes",
+      "Alexis Kagame",
+      "Karl Marx"
+     ],
+     "answer": 2,
+     "because": "Il était prêtre et chercheur rwandais."
+    },
+    {
+     "q": "Qu’est-ce que l’européocentrisme ?",
+     "choices": [
+      "juger tout le monde à partir de l’Europe",
+      "étudier la géographie de l’Europe",
+      "refuser la science",
+      "préférer les langues africaines"
+     ],
+     "answer": 0,
+     "because": "Il fait de l’Europe la seule mesure de la raison."
+    },
+    {
+     "q": "Pour Towa, que doit faire le philosophe africain ?",
+     "choices": [
+      "répéter fidèlement la parole des anciens",
+      "imiter en tout la philosophie de l’Europe",
+      "examiner librement sa tradition et les idées des autres",
+      "refuser tout contact avec les autres pensées"
+     ],
+     "answer": 2,
+     "because": "La critique vaut pour toutes les traditions."
+    }
+   ]
+  },
+  {
+   "id": "conscience",
+   "subject": "philo",
+   "title": "La conscience",
+   "goal": "Expliquer le cogito et l’intentionnalité.",
+   "steps": [
+    "La conscience : savoir que l’on existe, que l’on pense et que l’on agit.",
+    "Descartes doute de tout, mais ne peut pas douter qu’il pense : « Je pense, donc je suis. »",
+    "Husserl : toute conscience est conscience de quelque chose. C’est l’intentionnalité.",
+    "Conscience psychologique : percevoir. Conscience morale : juger le bien et le mal."
+   ],
+   "example": {
+    "question": "Pourquoi le doute de Descartes s’arrête-t-il au « je pense » ?",
+    "steps": [
+     "Douter, c’est penser.",
+     "Pour penser, il faut exister."
+    ],
+    "answer": "Le doute lui-même prouve que je pense"
+   },
+   "hint": "Demande-toi : conscience de quoi ?",
+   "questions": [
+    {
+     "q": "Quelle est la première certitude de Descartes ?",
+     "choices": [
+      "l’existence du monde",
+      "la vérité des sens",
+      "l’existence de l’inconscient",
+      "l’existence du sujet qui pense"
+     ],
+     "answer": 3,
+     "because": "On peut douter du monde, pas du fait de penser."
+    },
+    {
+     "q": "« J’ai honte d’avoir menti. » Quelle conscience parle ?",
+     "choices": [
+      "la conscience spontanée",
+      "la conscience morale",
+      "l’inconscient",
+      "la perception"
+     ],
+     "answer": 1,
+     "because": "Elle juge ce que j’ai fait."
+    },
+    {
+     "q": "Que veut dire « intentionnalité » chez Husserl ?",
+     "choices": [
+      "on agit toujours exprès",
+      "on cache ses intentions",
+      "la conscience est vide de sens",
+      "la conscience vise toujours un objet"
+     ],
+     "answer": 3,
+     "because": "Il n’y a pas de conscience enfermée en elle-même."
+    },
+    {
+     "q": "Quelle différence y a-t-il entre l’homme et la pierre, selon cette idée ?",
+     "choices": [
+      "la pierre doute",
+      "l’homme sait qu’il existe",
+      "l’homme n’a pas de corps",
+      "la pierre est libre"
+     ],
+     "answer": 1,
+     "because": "La conscience donne à l’homme sa dignité, disait Pascal."
+    }
+   ]
+  },
+  {
+   "id": "inconscient",
+   "subject": "philo",
+   "title": "L’inconscient",
+   "goal": "Présenter Freud et les critiques qu’il a reçues.",
+   "steps": [
+    "Freud : une partie de notre vie psychique nous échappe. Elle se voit dans les rêves, les lapsus et les actes manqués.",
+    "Trois instances : le ça (pulsions), le surmoi (interdits), le moi (qui cherche l’équilibre).",
+    "Le refoulement repousse les désirs inacceptables hors de la conscience.",
+    "Critiques : pour Alain, l’inconscient n’est pas un second moi. Pour Sartre, l’invoquer est de la mauvaise foi : l’homme reste responsable."
+   ],
+   "example": {
+    "question": "Dire « ce n’est pas moi, c’est mon inconscient » : que répondrait Sartre ?",
+    "steps": [
+     "L’homme est libre.",
+     "Il cherche ici une excuse."
+    ],
+    "answer": "C’est de la mauvaise foi"
+   },
+   "hint": "Freud explique, Alain et Sartre défendent la liberté.",
+   "questions": [
+    {
+     "q": "Quelle instance contient les pulsions ?",
+     "choices": [
+      "le ça",
+      "le moi",
+      "le surmoi",
+      "le cogito"
+     ],
+     "answer": 0,
+     "because": "Il cherche le plaisir immédiat."
+    },
+    {
+     "q": "D’où vient surtout le surmoi ?",
+     "choices": [
+      "des gènes reçus à la naissance",
+      "des désirs cachés dans les rêves",
+      "des interdits des parents et de la société",
+      "des besoins naturels du corps"
+     ],
+     "answer": 2,
+     "because": "L’enfant fait siennes les règles reçues."
+    },
+    {
+     "q": "Qu’est-ce qu’un lapsus ?",
+     "choices": [
+      "un mot dit à la place d’un autre",
+      "un rêve que l’on a oublié",
+      "un souvenir très ancien",
+      "un raisonnement sans erreur"
+     ],
+     "answer": 0,
+     "because": "Pour Freud, il peut révéler un désir caché."
+    },
+    {
+     "q": "Quel problème moral l’inconscient pose-t-il ?",
+     "choices": [
+      "les animaux ont-ils eux aussi un langage ?",
+      "la science peut-elle remplacer la religion ?",
+      "suis-je responsable de ce que je ne maîtrise pas ?",
+      "faut-il toujours obéir aux lois de son pays ?"
+     ],
+     "answer": 2,
+     "because": "C’est le cœur du débat entre Freud et Sartre."
+    },
+    {
+     "q": "Pour Freud, le moi est…",
+     "choices": [
+      "pris entre le ça, le surmoi et la réalité",
+      "le maître absolu de toute la vie psychique",
+      "la partie qui contient toutes les pulsions",
+      "la voix des interdits reçus dans l’enfance"
+     ],
+     "answer": 0,
+     "because": "Il doit trouver des compromis."
+    }
+   ]
+  },
+  {
+   "id": "logique",
+   "subject": "philo",
+   "title": "La logique",
+   "goal": "Vérifier si un raisonnement est valide.",
+   "steps": [
+    "Un raisonnement est valide si la conclusion découle des prémisses.",
+    "Syllogisme : Tous les hommes sont mortels. Or Socrate est un homme. Donc Socrate est mortel.",
+    "Valide ne veut pas dire vrai : des prémisses fausses peuvent donner une conclusion fausse.",
+    "Dialectique : une pensée avance en dépassant les contradictions (Hegel, Marx).",
+    "Sophisme : un raisonnement faux qui a l’air vrai."
+   ],
+   "example": {
+    "question": "« Tous les chats ont quatre pattes. Mon chien a quatre pattes. Donc mon chien est un chat. » Valide ?",
+    "steps": [
+     "D’autres animaux ont quatre pattes.",
+     "La conclusion ne découle pas."
+    ],
+    "answer": "Non, c’est un sophisme"
+   },
+   "hint": "Oublie le sens : regarde la forme.",
+   "questions": [
+    {
+     "q": "« Tous les A sont B. Tous les B sont C. » Quelle conclusion est valide ?",
+     "choices": [
+      "Tous les C sont A.",
+      "Tous les A sont C.",
+      "Aucun A n’est C.",
+      "Tous les B sont A."
+     ],
+     "answer": 1,
+     "because": "A est dans B, et B est dans C."
+    },
+    {
+     "q": "« S’il pleut, la route est mouillée. La route est mouillée. » Peut-on conclure qu’il pleut ?",
+     "choices": [
+      "oui, c’est toujours une preuve",
+      "oui, car la route est dehors",
+      "non, car la pluie sèche vite",
+      "non, une autre cause est possible"
+     ],
+     "answer": 3,
+     "because": "Quelqu’un a pu la laver."
+    },
+    {
+     "q": "« S’il pleut, la route est mouillée. La route est sèche. » Que conclut-on ?",
+     "choices": [
+      "Il pleut.",
+      "Il ne pleut pas.",
+      "On ne peut rien dire.",
+      "La route est longue."
+     ],
+     "answer": 1,
+     "because": "S’il pleuvait, elle serait mouillée."
+    },
+    {
+     "q": "Un raisonnement valide peut-il avoir une conclusion fausse ?",
+     "choices": [
+      "non, c’est impossible",
+      "oui, s’il est trop court",
+      "non, sauf en mathématiques",
+      "oui, si une prémisse est fausse"
+     ],
+     "answer": 3,
+     "because": "La logique vérifie la forme, pas les faits."
+    },
+    {
+     "q": "Quel philosophe grec a fondé la logique du syllogisme ?",
+     "choices": [
+      "Socrate",
+      "Aristote",
+      "Épicure",
+      "Descartes"
+     ],
+     "answer": 1,
+     "because": "Ses traités de logique forment l’Organon."
+    }
+   ]
+  },
+  {
+   "id": "connaissance",
+   "subject": "philo",
+   "title": "Connaissance, vérité et erreur",
+   "goal": "Comparer rationalisme, empirisme et science.",
+   "steps": [
+    "Rationalisme (Descartes) : la raison est la source de la connaissance sûre.",
+    "Empirisme (Locke, Hume) : tout vient de l’expérience.",
+    "Kant réunit les deux : l’expérience donne la matière, l’esprit donne la forme.",
+    "Bachelard : la science avance en corrigeant ses erreurs et en luttant contre l’opinion.",
+    "Popper : une théorie est scientifique si on peut la mettre à l’épreuve."
+   ],
+   "example": {
+    "question": "« Le soleil tourne autour de la Terre : je le vois. » Quelle leçon ?",
+    "steps": [
+     "Les sens montrent un mouvement.",
+     "La raison et la science le corrigent."
+    ],
+    "answer": "L’évidence des sens peut tromper"
+   },
+   "hint": "D’où vient ce savoir : de la raison, des sens, ou des deux ?",
+   "questions": [
+    {
+     "q": "Pour un empiriste, à la naissance, l’esprit est…",
+     "choices": [
+      "rempli d’idées innées",
+      "déjà savant",
+      "une page blanche",
+      "sans mémoire possible"
+     ],
+     "answer": 2,
+     "because": "Locke dit que l’expérience y écrit tout."
+    },
+    {
+     "q": "Qui soutient que des idées sont innées ?",
+     "choices": [
+      "Descartes",
+      "Locke",
+      "Hume",
+      "Popper"
+     ],
+     "answer": 0,
+     "because": "Les idées de Dieu ou de l’infini ne viennent pas des sens, selon lui."
+    },
+    {
+     "q": "Selon Bachelard, l’opinion est…",
+     "choices": [
+      "une première forme de science",
+      "une preuve suffisante",
+      "un obstacle à la connaissance",
+      "une loi de la nature"
+     ],
+     "answer": 2,
+     "because": "Il faut la dépasser pour penser scientifiquement."
+    },
+    {
+     "q": "Laquelle de ces phrases peut être testée, au sens de Popper ?",
+     "choices": [
+      "« L’eau pure bout à 100 °C au niveau de la mer. »",
+      "« Demain, il se passera quelque chose. »",
+      "« Ce tableau est beau. »",
+      "« Tout arrive pour une raison cachée. »"
+     ],
+     "answer": 0,
+     "because": "Une expérience pourrait la contredire."
+    },
+    {
+     "q": "Que répond Kant au débat raison ou expérience ?",
+     "choices": [
+      "seule la raison suffit",
+      "seuls les sens suffisent",
+      "il faut les deux",
+      "aucune ne sert"
+     ],
+     "answer": 2,
+     "because": "Sans expérience, les concepts sont vides. Sans concepts, l’expérience est aveugle."
+    }
+   ]
+  },
+  {
+   "id": "nature-culture",
+   "subject": "philo",
+   "title": "Nature, culture et travail",
+   "goal": "Dire ce que l’homme reçoit et ce qu’il construit.",
+   "steps": [
+    "Nature : ce qui est inné. Culture : ce qui est appris et transmis (langue, techniques, règles).",
+    "Par le travail, l’homme transforme la nature et se transforme lui-même.",
+    "Libération : le travail développe l’intelligence et donne une place dans la société (Hegel, Marx).",
+    "Aliénation : si l’ouvrier ne maîtrise ni son geste ni son produit, le travail l’écrase (Marx)."
+   ],
+   "example": {
+    "question": "Une araignée tisse, un architecte construit. Quelle différence ?",
+    "steps": [
+     "L’araignée suit son instinct.",
+     "L’architecte a le plan dans sa tête avant d’agir."
+    ],
+    "answer": "Le travail humain est pensé d’avance"
+   },
+   "hint": "Inné ou appris ? Choisi ou subi ?",
+   "questions": [
+    {
+     "q": "Laquelle de ces choses est culturelle ?",
+     "choices": [
+      "la couleur des yeux",
+      "la faim",
+      "la respiration",
+      "la langue maternelle"
+     ],
+     "answer": 3,
+     "because": "On l’apprend de son entourage."
+    },
+    {
+     "q": "Pour Marx, quand le travail est-il aliéné ?",
+     "choices": [
+      "quand il est manuel plutôt qu’intellectuel",
+      "quand l’ouvrier est dépossédé de son œuvre",
+      "quand l’ouvrier est trop bien payé",
+      "quand il est fait en famille"
+     ],
+     "answer": 1,
+     "because": "Il produit des biens qui ne lui appartiennent pas."
+    },
+    {
+     "q": "En quoi le travail peut-il libérer ?",
+     "choices": [
+      "il supprime peu à peu tout effort",
+      "il évite d’avoir à penser par soi-même",
+      "il remplace les lois et la morale",
+      "il développe les capacités et rend indépendant"
+     ],
+     "answer": 3,
+     "because": "C’est la thèse à opposer à l’idée de peine."
+    },
+    {
+     "q": "Quel auteur imagine le maître et l’esclave, où l’esclave se forme par son travail ?",
+     "choices": [
+      "Freud",
+      "Hegel",
+      "Bossuet",
+      "Tempels"
+     ],
+     "answer": 1,
+     "because": "En transformant les choses, il prend conscience de lui-même."
+    },
+    {
+     "q": "« L’homme est un être de culture » signifie que…",
+     "choices": [
+      "il doit savoir cultiver la terre pour vivre",
+      "il possède tout son savoir dès la naissance",
+      "il n’a plus aucun besoin naturel",
+      "il devient humain en apprenant avec les autres"
+     ],
+     "answer": 3,
+     "because": "Un enfant privé de tout contact ne parle pas."
+    }
+   ]
+  },
+  {
+   "id": "philo-histoire",
+   "subject": "philo",
+   "title": "Le sens de l’histoire",
+   "goal": "Comparer les conceptions de Bossuet et de Marx.",
+   "steps": [
+    "Bossuet : Dieu conduit l’histoire. C’est la Providence.",
+    "Marx : les conditions matérielles et la lutte des classes font avancer l’histoire. C’est le matérialisme historique.",
+    "Débat : l’histoire a-t-elle un but, ou dépend-elle des choix des hommes ?",
+    "Pour Marx, les hommes font leur histoire, mais dans des conditions qu’ils n’ont pas choisies."
+   ],
+   "example": {
+    "question": "Un empire s’effondre. Comment Bossuet et Marx l’expliquent-ils ?",
+    "steps": [
+     "Bossuet : c’est la volonté de Dieu.",
+     "Marx : l’économie et les classes ont changé."
+    ],
+    "answer": "Par la Providence, ou par les rapports de production"
+   },
+   "hint": "Cherche le moteur : Dieu, l’économie ou les hommes ?",
+   "questions": [
+    {
+     "q": "Quel est le moteur de l’histoire selon Marx ?",
+     "choices": [
+      "la lutte des classes",
+      "la Providence",
+      "le hasard",
+      "le climat"
+     ],
+     "answer": 0,
+     "because": "Par exemple, seigneurs contre serfs, bourgeois contre prolétaires."
+    },
+    {
+     "q": "Pour Bossuet, qui dirige l’histoire ?",
+     "choices": [
+      "le peuple",
+      "les savants",
+      "Dieu",
+      "personne"
+     ],
+     "answer": 2,
+     "because": "Il l’écrit dans son « Discours sur l’histoire universelle » (1681)."
+    },
+    {
+     "q": "Que veut dire « matérialisme historique » ?",
+     "choices": [
+      "l’économie explique d’abord la société",
+      "seul l’argent rend heureux",
+      "l’histoire est inutile",
+      "les objets anciens sont précieux"
+     ],
+     "answer": 0,
+     "because": "La façon de produire influence les lois et les idées."
+    },
+    {
+     "q": "Quelle objection peut-on faire aux deux auteurs ?",
+     "choices": [
+      "ils refusent toute explication des événements",
+      "ils donnent trop d’importance au hasard",
+      "ils laissent peu de place à la liberté des hommes",
+      "ils pensent que l’histoire n’a aucun sens"
+     ],
+     "answer": 2,
+     "because": "Si tout est écrit d’avance, à quoi servent nos choix ?"
+    }
+   ]
+  },
+  {
+   "id": "etat",
+   "subject": "philo",
+   "title": "L’État et le pouvoir politique",
+   "goal": "Expliquer l’origine et la légitimité de l’État.",
+   "steps": [
+    "Hobbes : sans État, c’est la guerre de tous contre tous. On accepte un pouvoir fort pour la sécurité.",
+    "Rousseau : le contrat social fonde un peuple libre. La loi exprime la volonté générale.",
+    "Montesquieu : il faut séparer les pouvoirs législatif, exécutif et judiciaire.",
+    "Marx : l’État sert la classe qui domine.",
+    "Démocratie : pouvoir du peuple. Aristocratie : pouvoir de quelques-uns. Monarchie : pouvoir d’un seul."
+   ],
+   "example": {
+    "question": "Obéir à la loi, est-ce perdre sa liberté ? Réponds avec Rousseau.",
+    "steps": [
+     "Le peuple fait la loi.",
+     "En obéissant, il s’obéit à lui-même."
+    ],
+    "answer": "Non, si la loi vient de la volonté générale"
+   },
+   "hint": "Pourquoi obéir : par peur, par contrat, par intérêt ?",
+   "questions": [
+    {
+     "q": "Selon Hobbes, pourquoi les hommes créent-ils l’État ?",
+     "choices": [
+      "pour partager les richesses à égalité",
+      "pour échapper à la guerre de tous contre tous",
+      "pour retrouver la liberté de l’état de nature",
+      "pour obéir à la volonté de Dieu seul"
+     ],
+     "answer": 1,
+     "because": "La sécurité vaut le sacrifice d’une partie de la liberté."
+    },
+    {
+     "q": "Quels sont les trois pouvoirs de Montesquieu ?",
+     "choices": [
+      "militaire, religieux, civil",
+      "royal, noble, populaire",
+      "local, national, mondial",
+      "législatif, exécutif, judiciaire"
+     ],
+     "answer": 3,
+     "because": "Chacun doit arrêter les autres pour éviter les abus."
+    },
+    {
+     "q": "Qui vote les lois ?",
+     "choices": [
+      "le pouvoir judiciaire",
+      "le pouvoir législatif",
+      "la police",
+      "le pouvoir exécutif"
+     ],
+     "answer": 1,
+     "because": "C’est le rôle du Parlement."
+    },
+    {
+     "q": "Qu’est-ce qu’une aristocratie ?",
+     "choices": [
+      "le gouvernement de tous",
+      "l’absence de gouvernement",
+      "le gouvernement des juges élus",
+      "le gouvernement d’un petit groupe"
+     ],
+     "answer": 3,
+     "because": "Le mot veut dire « pouvoir des meilleurs »."
+    },
+    {
+     "q": "Quelle différence entre force et droit ?",
+     "choices": [
+      "on choisit la force, on subit le droit",
+      "on cède à la force, on reconnaît le droit",
+      "il n’y en a aucune : le plus fort a raison",
+      "la force est écrite, le droit ne l’est pas"
+     ],
+     "answer": 1,
+     "because": "Pour Rousseau, la force ne crée pas de devoir."
+    }
+   ]
+  },
+  {
+   "id": "genres",
+   "subject": "francais",
+   "title": "Les genres littéraires",
+   "goal": "Reconnaître roman, théâtre, poésie et essai.",
+   "steps": [
+    "Roman, nouvelle, conte : un narrateur raconte.",
+    "Théâtre : des personnages parlent. Les didascalies donnent les gestes et le décor.",
+    "Poésie : travail sur le rythme, les sons et les images.",
+    "Essai : l’auteur défend ses idées."
+   ],
+   "example": {
+    "question": "« (Il ferme la porte.) MAMBOU. Qui est là ? » Quel genre ?",
+    "steps": [
+     "Un nom de personnage, puis sa parole.",
+     "Une didascalie entre parenthèses."
+    ],
+    "answer": "Le théâtre"
+   },
+   "hint": "Qui parle, et sous quelle forme ?",
+   "questions": [
+    {
+     "q": "Comment appelle-t-on une indication de mise en scène ?",
+     "choices": [
+      "une strophe",
+      "un chapitre",
+      "une didascalie",
+      "une réplique"
+     ],
+     "answer": 2,
+     "because": "Elle n’est pas dite par les acteurs."
+    },
+    {
+     "q": "Qui raconte l’histoire dans un roman ?",
+     "choices": [
+      "le narrateur",
+      "le metteur en scène",
+      "le lecteur",
+      "l’éditeur"
+     ],
+     "answer": 0,
+     "because": "Il ne faut pas le confondre avec l’auteur."
+    },
+    {
+     "q": "Comment appelle-t-on une longue parole d’un personnage au théâtre ?",
+     "choices": [
+      "un aparté",
+      "un sonnet",
+      "une tirade",
+      "un épilogue"
+     ],
+     "answer": 2,
+     "because": "L’aparté, lui, est entendu du public seulement."
+    },
+    {
+     "q": "Quel texte cherche surtout à défendre des idées ?",
+     "choices": [
+      "un essai",
+      "une comptine",
+      "un conte de fées",
+      "une épopée"
+     ],
+     "answer": 0,
+     "because": "Son auteur argumente en son nom."
+    }
+   ]
+  },
+  {
+   "id": "versification",
+   "subject": "francais",
+   "title": "Lire et analyser un poème",
+   "goal": "Compter les syllabes, nommer les rimes, commenter.",
+   "steps": [
+    "Alexandrin : 12 syllabes. Décasyllabe : 10. Octosyllabe : 8.",
+    "Un « e » final se prononce devant une consonne, pas devant une voyelle ni en fin de vers.",
+    "Rimes plates AABB, croisées ABAB, embrassées ABBA.",
+    "Quatrain : 4 vers. Tercet : 3 vers. Sonnet : 2 quatrains et 2 tercets.",
+    "Dis toujours l’effet : que fait ressentir ce rythme ou cette image ?"
+   ],
+   "example": {
+    "question": "« Le fleuve emporte au loin les chansons de la rive » : combien de syllabes ?",
+    "steps": [
+     "Le / fleu / v’em / por / t’au / loin : 6.",
+     "les / chan / sons / de / la / rive : 6."
+    ],
+    "answer": "12 : un alexandrin"
+   },
+   "hint": "Compte à voix haute, avec tes doigts.",
+   "passage": "Le fleuve emporte au loin les chansons de la rive\nQuand la lune se lève et que le soir arrive ;\nDans sa pirogue étroite, un pêcheur, vers la nuit,\nAttend un peu d’espoir pour le jour qui s’enfuit.",
+   "questions": [
+    {
+     "q": "Quel est le schéma des rimes de ce poème ?",
+     "choices": [
+      "ABAB",
+      "ABBA",
+      "ABCD",
+      "AABB"
+     ],
+     "answer": 3,
+     "because": "rive / arrive, puis nuit / s’enfuit : ce sont des rimes plates."
+    },
+    {
+     "q": "Combien de vers a cette strophe ?",
+     "choices": [
+      "3",
+      "4",
+      "12",
+      "8"
+     ],
+     "answer": 1,
+     "because": "C’est un quatrain."
+    },
+    {
+     "q": "« Le fleuve emporte […] les chansons » : quelle figure ?",
+     "choices": [
+      "une comparaison",
+      "une antithèse",
+      "une litote",
+      "une personnification"
+     ],
+     "answer": 3,
+     "because": "Le fleuve agit comme une personne qui emporte un objet."
+    },
+    {
+     "q": "Quelle impression domine dans ce poème ?",
+     "choices": [
+      "la colère",
+      "le calme mêlé d’attente",
+      "le comique",
+      "la peur de la guerre"
+     ],
+     "answer": 1,
+     "because": "Lune, nuit, fleuve et espoir créent une douceur un peu grave."
+    },
+    {
+     "q": "Combien de vers compte un sonnet ?",
+     "choices": [
+      "12",
+      "16",
+      "10",
+      "14"
+     ],
+     "answer": 3,
+     "because": "4 + 4 + 3 + 3 = 14."
+    }
+   ]
+  },
+  {
+   "id": "registres",
+   "subject": "francais",
+   "title": "Registres et figures de style",
+   "goal": "Nommer un effet et le prouver.",
+   "steps": [
+    "Comique : fait rire. Tragique : le héros ne peut échapper à son sort. Pathétique : fait pitié. Lyrique : exprime des sentiments. Satirique : critique en se moquant.",
+    "Antithèse : deux idées opposées. Oxymore : deux mots opposés collés ensemble.",
+    "Litote : dire moins pour faire entendre plus. Euphémisme : adoucir.",
+    "Ironie : dire le contraire de ce que l’on pense."
+   ],
+   "example": {
+    "question": "« Un silence assourdissant » : quelle figure ?",
+    "steps": [
+     "Silence et assourdissant s’opposent.",
+     "Ils sont côte à côte."
+    ],
+    "answer": "Un oxymore"
+   },
+   "hint": "Effet d’abord, nom ensuite, preuve enfin.",
+   "questions": [
+    {
+     "q": "« Il n’est pas bête » pour dire « il est très intelligent » : quelle figure ?",
+     "choices": [
+      "une litote",
+      "une hyperbole",
+      "un oxymore",
+      "une anaphore"
+     ],
+     "answer": 0,
+     "because": "On dit moins pour faire comprendre plus."
+    },
+    {
+     "q": "« Il nous a quittés » pour dire « il est mort » : quelle figure ?",
+     "choices": [
+      "une métaphore filée",
+      "une antithèse",
+      "un euphémisme",
+      "une ironie"
+     ],
+     "answer": 2,
+     "because": "On adoucit une réalité dure."
+    },
+    {
+     "q": "Le titre « Le Pleurer-rire » repose sur…",
+     "choices": [
+      "une opposition de deux mots",
+      "une répétition",
+      "une comparaison avec « comme »",
+      "une rime"
+     ],
+     "answer": 0,
+     "because": "Rire et pleurer s’opposent : le livre fait rire d’une situation triste."
+    },
+    {
+     "q": "Un texte se moque d’un chef qui se décore lui-même. Quel registre ?",
+     "choices": [
+      "lyrique",
+      "tragique",
+      "satirique",
+      "épique"
+     ],
+     "answer": 2,
+     "because": "Il critique par la moquerie."
+    },
+    {
+     "q": "« Le jour, il commande ; la nuit, il a peur. » Quelle figure ?",
+     "choices": [
+      "une antithèse",
+      "une litote",
+      "un euphémisme",
+      "une comparaison"
+     ],
+     "answer": 0,
+     "because": "Jour et nuit, commander et avoir peur s’opposent."
+    }
+   ]
+  },
+  {
+   "id": "point-de-vue",
+   "subject": "francais",
+   "title": "Narrateur et point de vue",
+   "goal": "Dire qui raconte et qui voit.",
+   "steps": [
+    "Narrateur personnage : il dit « je ». Narrateur extérieur : il dit « il » ou « elle ».",
+    "Point de vue interne : on voit par les yeux d’un personnage.",
+    "Point de vue externe : on voit seulement ce qu’une caméra filmerait.",
+    "Point de vue omniscient : le narrateur sait tout, même les pensées de chacun."
+   ],
+   "example": {
+    "question": "« L’homme entra. Il posa un sac et ressortit sans un mot. » Quel point de vue ?",
+    "steps": [
+     "On ne connaît ni ses pensées, ni son nom."
+    ],
+    "answer": "Externe"
+   },
+   "hint": "Que sait-on des pensées ?",
+   "questions": [
+    {
+     "q": "« Nzila tremblait. Sa mère, à cent kilomètres, rêvait de lui. » Quel point de vue ?",
+     "choices": [
+      "interne",
+      "omniscient",
+      "externe",
+      "aucun"
+     ],
+     "answer": 1,
+     "because": "Le narrateur connaît deux lieux et un rêve."
+    },
+    {
+     "q": "« Je reconnus son pas avant de le voir. » Quel narrateur ?",
+     "choices": [
+      "un narrateur extérieur",
+      "un metteur en scène",
+      "un narrateur objectif",
+      "un narrateur personnage"
+     ],
+     "answer": 3,
+     "because": "Le « je » participe à l’histoire."
+    },
+    {
+     "q": "Quel est l’effet du point de vue interne ?",
+     "choices": [
+      "le lecteur connaît les pensées de tous",
+      "le lecteur partage les émotions du personnage",
+      "le lecteur ne sait rien du personnage",
+      "le lecteur voit la scène comme une caméra"
+     ],
+     "answer": 1,
+     "because": "On découvre le monde avec lui."
+    },
+    {
+     "q": "Quel est l’effet du point de vue externe ?",
+     "choices": [
+      "il explique tout",
+      "il fait parler l’auteur",
+      "il donne une morale",
+      "il crée du mystère"
+     ],
+     "answer": 3,
+     "because": "On ne sait pas pourquoi les personnages agissent."
+    }
+   ]
+  },
+  {
+   "id": "pleurer-rire",
+   "subject": "francais",
+   "title": "« Le Pleurer-rire » de Henri Lopes",
+   "goal": "Connaître l’œuvre au programme et ses thèmes.",
+   "steps": [
+    "Roman de l’écrivain congolais Henri Lopes, publié en 1982 chez Présence africaine.",
+    "Il se passe dans un pays africain imaginaire dirigé par un dictateur, Bwakamabé Na Sakkadé, surnommé Tonton.",
+    "Thèmes : dictature, culte du chef, mensonge politique, corruption, résistance par le rire.",
+    "Style : plusieurs voix, ironie, mots et tournures venus des langues d’Afrique.",
+    "Rien ne remplace la lecture du livre : note tes propres exemples."
+   ],
+   "example": {
+    "question": "Pourquoi l’auteur choisit-il un pays imaginaire ?",
+    "steps": [
+     "Il ne vise pas un seul chef.",
+     "La critique vaut pour beaucoup de pays."
+    ],
+    "answer": "Pour donner une portée générale"
+   },
+   "hint": "Relie toujours un thème à une scène que tu as lue.",
+   "questions": [
+    {
+     "q": "Qui a écrit « Le Pleurer-rire » ?",
+     "choices": [
+      "Sony Labou Tansi",
+      "Emmanuel Dongala",
+      "Henri Lopes",
+      "Tchicaya U Tam’si"
+     ],
+     "answer": 2,
+     "because": "Tous les quatre sont de grands auteurs congolais."
+    },
+    {
+     "q": "Quel type de pouvoir le roman critique-t-il ?",
+     "choices": [
+      "la dictature",
+      "la démocratie directe",
+      "la royauté anglaise",
+      "le pouvoir des juges"
+     ],
+     "answer": 0,
+     "because": "Le chef y décide de tout, selon son humeur."
+    },
+    {
+     "q": "Quel est le registre dominant ?",
+     "choices": [
+      "l’épopée",
+      "le lyrisme amoureux",
+      "la satire",
+      "le fantastique"
+     ],
+     "answer": 2,
+     "because": "Le ridicule du dictateur sert à le critiquer."
+    },
+    {
+     "q": "Que signifie le mélange de « pleurer » et de « rire » ?",
+     "choices": [
+      "on rit d’une situation douloureuse",
+      "le livre parle de bébés",
+      "le héros est acteur",
+      "l’histoire finit par une fête"
+     ],
+     "answer": 0,
+     "because": "Le rire est une façon de résister et de survivre."
+    },
+    {
+     "q": "Sujet : « Le rire peut-il être une arme ? » Comment utiliser le roman ?",
+     "choices": [
+      "raconter tout le livre, du début à la fin",
+      "donner la date du roman et passer à la suite",
+      "montrer que la moquerie enlève au tyran son prestige",
+      "dire que le roman est drôle et bien écrit"
+     ],
+     "answer": 2,
+     "because": "Un exemple doit servir un argument."
+    }
+   ]
+  },
+  {
+   "id": "resume",
+   "subject": "francais",
+   "title": "Le résumé de texte",
+   "goal": "Réduire un texte sans le trahir.",
+   "steps": [
+    "Lis deux fois. Trouve le thème, la thèse et les étapes.",
+    "Garde l’ordre des idées et le système d’énonciation (« je » reste « je »).",
+    "Écris avec tes propres mots, sans donner ton avis.",
+    "Respecte le nombre de mots demandé, avec la marge permise, souvent 10 %.",
+    "Compte les mots et écris le total à la fin."
+   ],
+   "example": {
+    "question": "Texte de 480 mots à résumer au quart, avec une marge de 10 %. Combien de mots ?",
+    "steps": [
+     "480 ÷ 4 = 120.",
+     "10 % de 120 = 12."
+    ],
+    "answer": "Entre 108 et 132 mots"
+   },
+   "hint": "Une idée essentielle par paragraphe.",
+   "passage": "On accuse souvent le téléphone de distraire les élèves. L’accusation n’est pas fausse : une notification suffit à couper une leçon en deux. Mais on oublie ce qu’il apporte. À Ouesso, une élève sans bibliothèque peut lire un roman, écouter une langue étrangère ou revoir une démonstration. Le même objet qui disperse peut donc instruire. Tout dépend de celui qui le tient : s’il choisit l’heure et l’usage, l’outil le sert ; s’il obéit à chaque sonnerie, c’est lui qui sert l’outil.",
+   "questions": [
+    {
+     "q": "Un texte de 600 mots est à résumer au tiers. Combien de mots faut-il viser ?",
+     "choices": [
+      "180",
+      "300",
+      "60",
+      "200"
+     ],
+     "answer": 3,
+     "because": "600 ÷ 3 = 200."
+    },
+    {
+     "q": "Cible de 160 mots, marge de 10 %. Quel est le maximum permis ?",
+     "choices": [
+      "170",
+      "176",
+      "161",
+      "320"
+     ],
+     "answer": 1,
+     "because": "160 + 16 = 176."
+    },
+    {
+     "q": "Que supprime-t-on d’abord ?",
+     "choices": [
+      "la thèse",
+      "les liens logiques",
+      "la conclusion de l’auteur",
+      "les exemples et les répétitions"
+     ],
+     "answer": 3,
+     "because": "On garde les idées, pas les illustrations."
+    },
+    {
+     "q": "Laquelle est interdite dans un résumé ?",
+     "choices": [
+      "la reformulation avec ses mots",
+      "l’opinion personnelle de l’élève",
+      "l’emploi de connecteurs logiques",
+      "l’ordre des idées du texte"
+     ],
+     "answer": 1,
+     "because": "Tu parles à la place de l’auteur."
+    },
+    {
+     "q": "Quel est le meilleur résumé de ce texte ?",
+     "choices": [
+      "Le téléphone distrait les élèves : il faudrait donc l’interdire dans les écoles.",
+      "Une élève de Ouesso lit des romans et écoute des langues sur son téléphone.",
+      "À mon avis, l’auteur a tort, car le téléphone est toujours une perte de temps.",
+      "Le téléphone facilite l’étude, à condition que l’élève en garde la maîtrise."
+     ],
+     "answer": 3,
+     "because": "Il garde l’avantage, la limite et la condition."
+    }
+   ]
+  },
+  {
+   "id": "commentaire",
+   "subject": "francais",
+   "title": "Le commentaire composé",
+   "goal": "Organiser l’étude d’un texte autour de deux ou trois axes.",
+   "steps": [
+    "Introduction : auteur, œuvre, situation du passage, idée directrice, annonce des axes.",
+    "Développement : 2 ou 3 axes. Chaque paragraphe = une idée, une citation courte, un procédé, un effet.",
+    "Conclusion : bilan, puis ouverture.",
+    "On ne suit pas le texte ligne à ligne, et on ne sépare pas le fond de la forme."
+   ],
+   "example": {
+    "question": "« La ville avalait les paysans. » Écris une analyse courte.",
+    "steps": [
+     "Procédé : métaphore de la bouche.",
+     "Effet : la ville paraît monstrueuse."
+    ],
+    "answer": "La métaphore fait de la ville un monstre qui détruit les nouveaux venus"
+   },
+   "hint": "Citation → procédé → effet.",
+   "questions": [
+    {
+     "q": "Quel est le bon ordre dans un paragraphe ?",
+     "choices": [
+      "idée, citation, procédé, effet",
+      "citation, citation, citation",
+      "procédé, conclusion, titre",
+      "effet, date, auteur"
+     ],
+     "answer": 0,
+     "because": "L’idée guide, la citation prouve."
+    },
+    {
+     "q": "Qu’est-ce qu’un axe de lecture ?",
+     "choices": [
+      "une ligne du texte que l’on recopie",
+      "un résumé des événements du passage",
+      "une grande idée qui organise l’analyse",
+      "une biographie rapide de l’auteur"
+     ],
+     "answer": 2,
+     "because": "Par exemple : « une ville monstrueuse »."
+    },
+    {
+     "q": "Quelle remarque est une vraie analyse ?",
+     "choices": [
+      "L’accumulation de verbes traduit la panique.",
+      "Le texte est vraiment très beau à lire.",
+      "L’auteur a écrit des phrases et des mots.",
+      "Le passage contient sept lignes et un titre."
+     ],
+     "answer": 0,
+     "because": "Elle relie un procédé à un effet."
+    },
+    {
+     "q": "Que veut dire « paraphraser » ?",
+     "choices": [
+      "citer l’auteur entre guillemets",
+      "critiquer le style de l’auteur",
+      "redire le texte sans l’expliquer",
+      "relier un procédé à son effet"
+     ],
+     "answer": 2,
+     "because": "C’est l’erreur la plus fréquente."
+    }
+   ]
+  },
+  {
+   "id": "dissertation-lit",
+   "subject": "francais",
+   "title": "La dissertation littéraire",
+   "goal": "Discuter une opinion avec des œuvres.",
+   "steps": [
+    "Analyse la citation ou la question : mots clés, présupposés, limites.",
+    "Plan dialectique : oui, mais, dépassement. Plan analytique : causes, manifestations, solutions.",
+    "Chaque argument s’appuie sur une œuvre lue : titre, auteur, scène précise.",
+    "Une phrase de transition relie les parties."
+   ],
+   "example": {
+    "question": "« Le roman doit-il dire la vérité ? » Donne une thèse et une antithèse.",
+    "steps": [
+     "Thèse : le roman montre la société telle qu’elle est.",
+     "Antithèse : il invente et fait rêver."
+    ],
+    "answer": "Il invente pour mieux montrer le vrai"
+   },
+   "hint": "Pas d’argument sans exemple, pas d’exemple sans argument.",
+   "questions": [
+    {
+     "q": "« Pourquoi lit-on des romans ? » Quel plan convient ?",
+     "choices": [
+      "un plan oui / non seulement",
+      "un plan analytique ou thématique",
+      "un plan chronologique de l’auteur",
+      "aucun plan"
+     ],
+     "answer": 1,
+     "because": "La question demande des raisons, pas un accord."
+    },
+    {
+     "q": "« Partagez-vous cet avis ? » Quel plan convient ?",
+     "choices": [
+      "un plan descriptif",
+      "un résumé",
+      "un plan alphabétique",
+      "un plan dialectique"
+     ],
+     "answer": 3,
+     "because": "On discute une opinion : pour, limites, dépassement."
+    },
+    {
+     "q": "Quel est l’exemple le plus efficace ?",
+     "choices": [
+      "« dans beaucoup de livres »",
+      "une scène précise d’une œuvre citée",
+      "« un ami m’a dit »",
+      "le nombre de pages"
+     ],
+     "answer": 1,
+     "because": "La précision prouve que l’œuvre est connue."
+    },
+    {
+     "q": "À quoi sert une transition ?",
+     "choices": [
+      "à changer de sujet sans le dire",
+      "à ajouter un exemple oublié",
+      "à remplacer la conclusion du devoir",
+      "à faire le bilan et annoncer la suite"
+     ],
+     "answer": 3,
+     "because": "Elle rend le raisonnement continu."
+    }
+   ]
+  },
+  {
+   "id": "argumenter",
+   "subject": "francais",
+   "title": "Argumenter à l’écrit et à l’oral",
+   "goal": "Lier thèse, argument et exemple.",
+   "steps": [
+    "Thèse : ce que je défends. Argument : pourquoi. Exemple : la preuve concrète.",
+    "Convaincre : par la raison. Persuader : par les émotions.",
+    "Cause : car, puisque. Conséquence : donc, si bien que. Opposition : or, cependant, bien que + subjonctif.",
+    "Débat : écoute, reformule, puis réponds. Exposé : plan annoncé, voix claire, regard vers le public."
+   ],
+   "example": {
+    "question": "« Il faut planter des arbres en ville, car ils font baisser la chaleur. » Où est l’argument ?",
+    "steps": [
+     "« Car » introduit la raison."
+    ],
+    "answer": "Ils font baisser la chaleur"
+   },
+   "hint": "Pose la question « pourquoi ? » après la thèse.",
+   "questions": [
+    {
+     "q": "Bien qu’il ___ jeune, il parle avec sagesse.",
+     "choices": [
+      "est",
+      "serait",
+      "soit",
+      "était"
+     ],
+     "answer": 2,
+     "because": "« Bien que » est suivi du subjonctif."
+    },
+    {
+     "q": "Quel connecteur exprime l’opposition ?",
+     "choices": [
+      "cependant",
+      "donc",
+      "car",
+      "de plus"
+     ],
+     "answer": 0,
+     "because": "Il marque une limite ou un contraste."
+    },
+    {
+     "q": "Une affiche montre un enfant en larmes pour obtenir des dons. Que fait-elle ?",
+     "choices": [
+      "elle démontre",
+      "elle résume",
+      "elle persuade",
+      "elle définit"
+     ],
+     "answer": 2,
+     "because": "Elle touche les émotions."
+    },
+    {
+     "q": "« Prenons le cas de la forêt du Mayombe. » Que va donner l’auteur ?",
+     "choices": [
+      "un exemple",
+      "une thèse",
+      "une conclusion",
+      "une objection"
+     ],
+     "answer": 0,
+     "because": "La formule annonce un cas concret."
+    },
+    {
+     "q": "Dans un débat, quelle réponse est la meilleure ?",
+     "choices": [
+      "« Vous parlez sans savoir, comme toujours. »",
+      "« C’est faux, et il n’y a rien à discuter. »",
+      "« Je comprends votre idée, mais elle oublie un point. »",
+      "« Changeons de sujet, celui-ci est ennuyeux. »"
+     ],
+     "answer": 2,
+     "because": "On critique l’idée, jamais la personne."
+    }
+   ]
+  },
+  {
+   "id": "ww2-marche",
+   "subject": "histoire",
+   "title": "La Seconde Guerre mondiale : causes et phases",
+   "goal": "Expliquer les causes et ordonner les phases du conflit.",
+   "steps": [
+    "Causes profondes : crise de 1929, régimes totalitaires, expansion de l’Allemagne, de l’Italie et du Japon, échec de la SDN.",
+    "Causes immédiates : pacte germano-soviétique (23 août 1939), puis invasion de la Pologne (1er septembre 1939).",
+    "1939-1942 : victoires de l’Axe. 1942-1943 : tournant (Midway, El-Alamein, Stalingrad).",
+    "1944-1945 : reconquête alliée. Capitulation de l’Allemagne le 8 mai, du Japon le 2 septembre 1945."
+   ],
+   "example": {
+    "question": "Pourquoi parle-t-on de « tournant » en 1942-1943 ?",
+    "steps": [
+     "Avant, l’Axe avance.",
+     "Après, il recule sur tous les fronts."
+    ],
+    "answer": "L’initiative passe aux Alliés"
+   },
+   "hint": "Distingue cause profonde, cause immédiate et déclencheur.",
+   "questions": [
+    {
+     "q": "Que prévoyait le pacte germano-soviétique d’août 1939 ?",
+     "choices": [
+      "une alliance militaire contre l’Italie et le Japon",
+      "la libération de la Pologne et des pays baltes",
+      "la réduction des armées dans toute l’Europe",
+      "la non-agression et le partage secret de l’Europe de l’Est"
+     ],
+     "answer": 3,
+     "because": "Il permet à Hitler d’attaquer la Pologne sans craindre l’URSS."
+    },
+    {
+     "q": "Quelle bataille marque le tournant en Afrique du Nord ?",
+     "choices": [
+      "Midway",
+      "El-Alamein",
+      "Stalingrad",
+      "Koursk"
+     ],
+     "answer": 1,
+     "because": "Elle a lieu en Égypte, à l’automne 1942."
+    },
+    {
+     "q": "Quelle bataille marque le tournant dans le Pacifique ?",
+     "choices": [
+      "El-Alamein",
+      "Verdun",
+      "Stalingrad",
+      "Midway"
+     ],
+     "answer": 3,
+     "because": "En juin 1942, la flotte japonaise perd quatre porte-avions."
+    },
+    {
+     "q": "Qu’est-ce que l’opération Barbarossa ?",
+     "choices": [
+      "le débarquement en Normandie",
+      "l’invasion de l’URSS par l’Allemagne",
+      "l’attaque de Pearl Harbor",
+      "le blocus de Berlin"
+     ],
+     "answer": 1,
+     "because": "Elle commence le 22 juin 1941."
+    },
+    {
+     "q": "Quel territoire d’Afrique se rallie à la France libre dès août 1940 ?",
+     "choices": [
+      "l’AOF, avec Dakar en tête",
+      "l’Algérie et la Tunisie",
+      "Madagascar et la Réunion",
+      "l’AEF, sauf le Gabon au début"
+     ],
+     "answer": 3,
+     "because": "Le Tchad se rallie le premier. Le Gabon suit en novembre."
+    }
+   ]
+  },
+  {
+   "id": "ww2-bilan",
+   "subject": "histoire",
+   "title": "Un monde nouveau en 1945",
+   "goal": "Analyser le bilan et le nouvel ordre mondial.",
+   "steps": [
+    "Plus de 50 millions de morts, dont une majorité de civils. La Shoah : environ 6 millions de Juifs assassinés.",
+    "Yalta (février 1945) puis Potsdam (été 1945) : l’Allemagne est divisée en quatre zones d’occupation.",
+    "Le tribunal de Nuremberg juge des chefs nazis pour crimes contre l’humanité.",
+    "L’Europe est affaiblie, deux superpuissances dominent, et les empires coloniaux sont contestés."
+   ],
+   "example": {
+    "question": "Pourquoi les empires coloniaux sont-ils fragiles en 1945 ?",
+    "steps": [
+     "Les métropoles sont ruinées et ont perdu leur prestige.",
+     "Les deux Grands sont contre la colonisation."
+    ],
+    "answer": "Ils n’ont plus les moyens ni les appuis"
+   },
+   "hint": "Classe : humain, matériel, moral, politique.",
+   "questions": [
+    {
+     "q": "Qui participe à la conférence de Yalta ?",
+     "choices": [
+      "Roosevelt, Churchill et Staline",
+      "De Gaulle, Hitler et Staline",
+      "Truman, Mao et Nehru",
+      "Roosevelt, Mussolini et Churchill"
+     ],
+     "answer": 0,
+     "because": "La France n’est pas invitée."
+    },
+    {
+     "q": "Quel bilan moral est propre à cette guerre ?",
+     "choices": [
+      "la baisse des prix",
+      "la perte des colonies allemandes",
+      "la découverte des camps d’extermination",
+      "la révolution russe"
+     ],
+     "answer": 2,
+     "because": "L’humanité découvre l’ampleur du génocide."
+    },
+    {
+     "q": "Que juge le tribunal de Nuremberg ?",
+     "choices": [
+      "des chefs nazis",
+      "des soldats américains",
+      "des chefs japonais seulement",
+      "des rois africains"
+     ],
+     "answer": 0,
+     "because": "Le procès dure de novembre 1945 à octobre 1946."
+    },
+    {
+     "q": "En combien de zones d’occupation l’Allemagne est-elle divisée ?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "because": "Zones américaine, britannique, française et soviétique."
+    }
+   ]
+  },
+  {
+   "id": "onu-paix",
+   "subject": "histoire",
+   "title": "L’ONU, la paix et la sécurité",
+   "goal": "Juger l’action de l’ONU.",
+   "steps": [
+    "Origines : Charte de l’Atlantique (1941), Dumbarton Oaks (1944), San Francisco (1945).",
+    "Principes : égalité des États, règlement pacifique des conflits, droit des peuples à disposer d’eux-mêmes.",
+    "Réussites : aide à la décolonisation, santé, réfugiés, Déclaration universelle des droits de l’homme (10 décembre 1948).",
+    "Limites : veto, manque d’argent, pas d’armée permanente (elle emprunte des Casques bleus aux États)."
+   ],
+   "example": {
+    "question": "Le veto a souvent paralysé l’ONU pendant la guerre froide. Pourquoi ?",
+    "steps": [
+     "Les États-Unis et l’URSS sont tous deux permanents.",
+     "Chacun bloque l’autre."
+    ],
+    "answer": "Chaque Grand protège son camp"
+   },
+   "hint": "Pour juger, donne une réussite et une limite.",
+   "questions": [
+    {
+     "q": "Quel texte l’ONU adopte-t-elle le 10 décembre 1948 ?",
+     "choices": [
+      "la Charte de l’Atlantique, avec les Alliés",
+      "la Déclaration universelle des droits de l’homme",
+      "le traité de l’Atlantique Nord et son armée",
+      "les accords d’Helsinki sur les frontières"
+     ],
+     "answer": 1,
+     "because": "Il est adopté à Paris."
+    },
+    {
+     "q": "Qui sont les Casques bleus ?",
+     "choices": [
+      "une armée permanente qui appartient à l’ONU",
+      "des juges de la Cour internationale",
+      "des soldats de l’Alliance atlantique",
+      "des soldats prêtés par les États à l’ONU"
+     ],
+     "answer": 3,
+     "because": "L’ONU n’a pas d’armée à elle."
+    },
+    {
+     "q": "Où siège la Cour internationale de justice ?",
+     "choices": [
+      "à New York",
+      "à La Haye",
+      "à Genève",
+      "à Paris"
+     ],
+     "answer": 1,
+     "because": "Elle règle les différends entre États, aux Pays-Bas."
+    },
+    {
+     "q": "Combien de membres compte le Conseil de sécurité ?",
+     "choices": [
+      "5",
+      "10",
+      "54",
+      "15"
+     ],
+     "answer": 3,
+     "because": "5 permanents et 10 élus pour deux ans."
+    },
+    {
+     "q": "Quelle est la principale faiblesse politique du Conseil de sécurité ?",
+     "choices": [
+      "il ne se réunit jamais",
+      "le veto d’un seul permanent bloque tout",
+      "il n’a aucun membre africain élu",
+      "ses décisions sont secrètes"
+     ],
+     "answer": 1,
+     "because": "C’est pourquoi beaucoup de pays demandent sa réforme."
+    }
+   ]
+  },
+  {
+   "id": "guerre-froide",
+   "subject": "histoire",
+   "title": "La guerre froide, 1947-1953",
+   "goal": "Expliquer la formation des blocs.",
+   "steps": [
+    "1947 : la doctrine Truman veut contenir le communisme. Le plan Marshall aide l’Europe. Jdanov répond : le monde a deux camps.",
+    "1948-1949 : blocus de Berlin par Staline. Les Occidentaux ravitaillent la ville par avion.",
+    "1949 : naissance de l’OTAN, de deux États allemands et de la Chine populaire de Mao.",
+    "1950-1953 : guerre de Corée. Les Grands s’opposent sans se battre directement chez eux."
+   ],
+   "example": {
+    "question": "Pourquoi dit-on guerre « froide » ?",
+    "steps": [
+     "Il y a une course aux armements, de la propagande, des crises.",
+     "Mais pas de guerre directe entre les États-Unis et l’URSS."
+    ],
+    "answer": "Affrontement sans combat direct"
+   },
+   "hint": "1947 : la rupture. 1949 : les blocs. 1950 : la Corée.",
+   "questions": [
+    {
+     "q": "Quel est le but de la doctrine Truman ?",
+     "choices": [
+      "partager l’Afrique entre les alliés",
+      "aider l’URSS à se reconstruire",
+      "contenir l’expansion du communisme",
+      "mettre fin à l’alliance occidentale"
+     ],
+     "answer": 2,
+     "because": "On parle de « containment » (endiguement)."
+    },
+    {
+     "q": "Comment Berlin-Ouest est-elle ravitaillée pendant le blocus ?",
+     "choices": [
+      "par un pont aérien",
+      "par le métro",
+      "par un canal",
+      "par l’armée soviétique"
+     ],
+     "answer": 0,
+     "because": "Il dure de juin 1948 à mai 1949."
+    },
+    {
+     "q": "Quelle alliance militaire l’Occident crée-t-il en avril 1949 ?",
+     "choices": [
+      "le pacte de Varsovie",
+      "le CAEM",
+      "l’OTAN",
+      "la SDN"
+     ],
+     "answer": 2,
+     "because": "Le pacte de Varsovie, à l’Est, date de 1955."
+    },
+    {
+     "q": "Comment se termine la guerre de Corée ?",
+     "choices": [
+      "par un armistice, avec un pays toujours divisé",
+      "par la victoire du Nord sur le Sud",
+      "par la réunification du pays sous l’ONU",
+      "par l’emploi de la bombe atomique"
+     ],
+     "answer": 0,
+     "because": "La frontière reste proche du 38e parallèle."
+    },
+    {
+     "q": "Pourquoi l’URSS refuse-t-elle le plan Marshall ?",
+     "choices": [
+      "elle est plus riche que les États-Unis",
+      "il est réservé à l’Afrique",
+      "elle y voit un moyen de domination américaine",
+      "il finance le blocus"
+     ],
+     "answer": 2,
+     "because": "Elle l’interdit aussi aux pays de l’Est."
+    }
+   ]
+  },
+  {
+   "id": "detente",
+   "subject": "histoire",
+   "title": "Coexistence pacifique et détente, 1953-1975",
+   "goal": "Montrer l’alternance de crises et de dialogue.",
+   "steps": [
+    "Staline meurt en mars 1953. Khrouchtchev propose la coexistence pacifique en 1956.",
+    "Les crises continuent : Suez et Budapest (1956), mur de Berlin (août 1961), fusées de Cuba (octobre 1962).",
+    "Après Cuba, les Grands ont peur : téléphone rouge (1963), traité de non-prolifération (1968), SALT I (1972).",
+    "Accords d’Helsinki (1975) : sommet de la détente. Mais la guerre du Vietnam a duré jusqu’en 1975."
+   ],
+   "example": {
+    "question": "Pourquoi la crise de Cuba est-elle un tournant ?",
+    "steps": [
+     "Le monde a frôlé la guerre nucléaire.",
+     "Les deux chefs décident de se parler."
+    ],
+    "answer": "Elle ouvre la voie à la détente"
+   },
+   "hint": "Alterne : une crise, un accord.",
+   "questions": [
+    {
+     "q": "Quels dirigeants s’affrontent pendant la crise de Cuba ?",
+     "choices": [
+      "Truman et Staline",
+      "Nixon et Brejnev",
+      "Reagan et Gorbatchev",
+      "Kennedy et Khrouchtchev"
+     ],
+     "answer": 3,
+     "because": "C’était en octobre 1962."
+    },
+    {
+     "q": "Que limitent les accords SALT I ?",
+     "choices": [
+      "les échanges de blé",
+      "les armes nucléaires stratégiques",
+      "le nombre de soldats en Afrique",
+      "les essais spatiaux"
+     ],
+     "answer": 1,
+     "because": "Nixon et Brejnev les signent en 1972."
+    },
+    {
+     "q": "Pourquoi le mur de Berlin est-il construit en 1961 ?",
+     "choices": [
+      "pour protéger la ville contre les crues",
+      "pour marquer la fin de la guerre mondiale",
+      "pour empêcher les Alliés de quitter la ville",
+      "pour arrêter la fuite des Allemands de l’Est"
+     ],
+     "answer": 3,
+     "because": "Près de 3 millions de personnes étaient passées à l’Ouest."
+    },
+    {
+     "q": "Que garantissent les accords d’Helsinki ?",
+     "choices": [
+      "l’indépendance et la réunification du Vietnam",
+      "les frontières de l’Europe et des droits de l’homme",
+      "la réunification immédiate de l’Allemagne",
+      "la fin de l’OTAN et du pacte de Varsovie"
+     ],
+     "answer": 1,
+     "because": "35 États les signent en 1975."
+    },
+    {
+     "q": "Quel est l’ordre correct ?",
+     "choices": [
+      "crise de Cuba, mur de Berlin, Helsinki, SALT I",
+      "SALT I, mur de Berlin, crise de Cuba, Helsinki",
+      "Helsinki, SALT I, crise de Cuba, mur de Berlin",
+      "mur de Berlin, crise de Cuba, SALT I, Helsinki"
+     ],
+     "answer": 3,
+     "because": "1961, 1962, 1972, 1975."
+    }
+   ]
+  },
+  {
+   "id": "decolonisation-asie",
+   "subject": "histoire",
+   "title": "La décolonisation en Asie et Bandung",
+   "goal": "Comparer deux chemins vers l’indépendance.",
+   "steps": [
+    "Inde : Gandhi mène une lutte non violente. Indépendance le 15 août 1947, avec un partage sanglant entre Inde et Pakistan.",
+    "Indochine : guerre de 1946 à 1954. La France est battue à Diên Biên Phu en mai 1954.",
+    "Indonésie : Soekarno proclame l’indépendance en 1945. Les Pays-Bas l’acceptent en 1949.",
+    "Bandung (avril 1955) : 29 pays d’Asie et d’Afrique condamnent le colonialisme. Le tiers-monde s’affirme."
+   ],
+   "example": {
+    "question": "Compare l’Inde et l’Indochine.",
+    "steps": [
+     "Inde : pression non violente et négociation.",
+     "Indochine : huit ans de guerre."
+    ],
+    "answer": "Négociation d’un côté, guerre de l’autre"
+   },
+   "hint": "Demande-toi : négociée ou violente ?",
+   "questions": [
+    {
+     "q": "Quelle méthode Gandhi a-t-il utilisée ?",
+     "choices": [
+      "la désobéissance civile non violente",
+      "la guérilla dans les campagnes",
+      "le coup d’État avec l’armée",
+      "l’alliance militaire avec le Japon"
+     ],
+     "answer": 0,
+     "because": "Boycott, marches et jeûnes ont mobilisé des millions d’Indiens."
+    },
+    {
+     "q": "Quelle défaite met fin à la guerre d’Indochine ?",
+     "choices": [
+      "Suez",
+      "Alger",
+      "Diên Biên Phu",
+      "Midway"
+     ],
+     "answer": 2,
+     "because": "Les accords de Genève suivent en juillet 1954."
+    },
+    {
+     "q": "Quels deux États naissent en août 1947 ?",
+     "choices": [
+      "l’Inde et le Pakistan",
+      "l’Inde et la Chine",
+      "le Vietnam et le Laos",
+      "l’Indonésie et la Malaisie"
+     ],
+     "answer": 0,
+     "because": "Le partage a fait des centaines de milliers de morts."
+    },
+    {
+     "q": "Quelle est la portée de la conférence de Bandung ?",
+     "choices": [
+      "les deux blocs signent la paix en Asie",
+      "l’Afrique est partagée entre les puissances",
+      "les pays du tiers-monde parlent d’une même voix",
+      "la France reconnaît l’indépendance de l’Algérie"
+     ],
+     "answer": 2,
+     "because": "Elle prépare le mouvement des non-alignés (Belgrade, 1961)."
+    }
+   ]
+  },
+  {
+   "id": "decolonisation-afrique",
+   "subject": "histoire",
+   "title": "La décolonisation en Afrique",
+   "goal": "Distinguer les types de décolonisation.",
+   "steps": [
+    "Pacifique : le Ghana de Nkrumah, indépendant en 1957, et la plupart des colonies françaises en 1960.",
+    "Violente : l’Algérie (guerre de 1954 à 1962), le Kenya (révolte des Mau-Mau).",
+    "Tardive : les colonies portugaises, après la révolution des Œillets de 1974. Angola et Mozambique : 1975.",
+    "Causes : guerre mondiale, partis et syndicats, soutien de l’ONU et des deux Grands."
+   ],
+   "example": {
+    "question": "Pourquoi l’Angola n’est-il indépendant qu’en 1975 ?",
+    "steps": [
+     "La dictature portugaise refuse de négocier.",
+     "Elle tombe en 1974."
+    ],
+    "answer": "Il a fallu la chute de la dictature à Lisbonne"
+   },
+   "hint": "Cherche la métropole : elle explique souvent le type.",
+   "questions": [
+    {
+     "q": "Quel pays Kwame Nkrumah conduit-il à l’indépendance en 1957 ?",
+     "choices": [
+      "le Congo",
+      "le Ghana",
+      "l’Angola",
+      "le Kenya"
+     ],
+     "answer": 1,
+     "because": "L’ancienne Gold Coast britannique devient un modèle pour l’Afrique."
+    },
+    {
+     "q": "Quels accords mettent fin à la guerre d’Algérie ?",
+     "choices": [
+      "les accords de Genève",
+      "les accords d’Helsinki",
+      "les accords de Yalta",
+      "les accords d’Évian"
+     ],
+     "answer": 3,
+     "because": "Ils sont signés en mars 1962. L’indépendance vient en juillet."
+    },
+    {
+     "q": "Quelle métropole a décolonisé le plus tard ?",
+     "choices": [
+      "le Royaume-Uni",
+      "le Portugal",
+      "la France",
+      "la Belgique"
+     ],
+     "answer": 1,
+     "because": "Ses grandes colonies deviennent indépendantes en 1974-1975."
+    },
+    {
+     "q": "Pourquoi l’ONU a-t-elle aidé les colonisés ?",
+     "choices": [
+      "elle voulait administrer elle-même les colonies d’Afrique",
+      "elle devait défendre les empires contre le communisme",
+      "elle avait une armée permanente installée en Afrique",
+      "sa Charte reconnaît le droit des peuples à disposer d’eux-mêmes"
+     ],
+     "answer": 3,
+     "because": "En 1960, une résolution demande la fin du colonialisme."
+    }
+   ]
+  },
+  {
+   "id": "congo-1944-1960",
+   "subject": "histoire",
+   "title": "Le Congo vers l’indépendance, 1944-1960",
+   "goal": "Construire un récit daté et expliqué.",
+   "steps": [
+    "1944 : conférence de Brazzaville. 1945-1946 : Jean-Félix Tchicaya est élu député à Paris, et le travail forcé est aboli.",
+    "1956-1957 : loi-cadre. Jacques Opangault devient vice-président du Conseil de gouvernement.",
+    "28 novembre 1958 : République du Congo, membre de la Communauté. Youlou prend la tête du gouvernement.",
+    "15 août 1960 : indépendance, avec des accords de coopération signés avec la France."
+   ],
+   "example": {
+    "question": "Pourquoi les accords de coopération font-ils débat ?",
+    "steps": [
+     "L’État est souverain.",
+     "Mais la monnaie, l’armée et l’économie restent liées à la France."
+    ],
+    "answer": "On se demande si l’indépendance est complète"
+   },
+   "hint": "Autonomie d’abord, indépendance ensuite.",
+   "questions": [
+    {
+     "q": "Quel homme politique congolais est élu député à Paris après la guerre ?",
+     "choices": [
+      "André Matsoua",
+      "Fulbert Youlou",
+      "Jean-Félix Tchicaya",
+      "Simon Kimbangu"
+     ],
+     "answer": 2,
+     "because": "Matsoua est mort en prison en 1942."
+    },
+    {
+     "q": "Quel est l’effet de la loi-cadre au Moyen-Congo ?",
+     "choices": [
+      "un premier gouvernement congolais",
+      "l’indépendance totale",
+      "la fin des partis",
+      "le retour des compagnies concessionnaires"
+     ],
+     "answer": 0,
+     "because": "Le gouverneur français reste président du Conseil."
+    },
+    {
+     "q": "Combien de temps sépare la République et l’indépendance ?",
+     "choices": [
+      "environ cinq ans",
+      "un peu plus de dix ans",
+      "moins de deux ans",
+      "à peine deux mois"
+     ],
+     "answer": 2,
+     "because": "Du 28 novembre 1958 au 15 août 1960."
+    },
+    {
+     "q": "Quel type de décolonisation a connu le Congo ?",
+     "choices": [
+      "négociée",
+      "par une guerre de huit ans",
+      "par un vote de l’ONU seul",
+      "par un partage du territoire"
+     ],
+     "answer": 0,
+     "because": "Il y a pourtant eu des violences entre partis en 1959 à Brazzaville."
+    }
+   ]
+  },
+  {
+   "id": "methode-histoire",
+   "subject": "histoire",
+   "title": "Dissertation et commentaire historique",
+   "goal": "Organiser un devoir d’histoire.",
+   "steps": [
+    "Analyse le sujet : mots clés, dates limites, lieux.",
+    "Pose une problématique : la question à laquelle le devoir répond.",
+    "Plan chronologique (phases), thématique (domaines) ou causes – faits – conséquences.",
+    "Commentaire : présentation du document, explication des idées, portée et limites."
+   ],
+   "example": {
+    "question": "Sujet : « La guerre froide de 1947 à 1953 ». Quel plan ?",
+    "steps": [
+     "Le sujet donne une période.",
+     "On peut suivre les étapes."
+    ],
+    "answer": "Un plan chronologique"
+   },
+   "hint": "Souligne les dates du sujet : elles fixent les limites.",
+   "questions": [
+    {
+     "q": "Sujet : « Le rôle de l’Afrique dans la Seconde Guerre mondiale ». Quel plan convient le mieux ?",
+     "choices": [
+      "la vie de Hitler, puis celle de Staline",
+      "un résumé de toute la guerre",
+      "la décolonisation année par année",
+      "thématique : soldats, économie, politique"
+     ],
+     "answer": 3,
+     "because": "Le sujet demande des aspects du rôle de l’Afrique."
+    },
+    {
+     "q": "Qu’est-ce qu’une problématique ?",
+     "choices": [
+      "la liste des dates à citer",
+      "la question centrale du devoir",
+      "la dernière phrase du devoir",
+      "le résumé du cours"
+     ],
+     "answer": 1,
+     "because": "Tout le plan doit y répondre."
+    },
+    {
+     "q": "Dans un commentaire, que veut dire « portée » du texte ?",
+     "choices": [
+      "sa longueur",
+      "son prix",
+      "la distance entre deux villes",
+      "ses effets et son importance"
+     ],
+     "answer": 3,
+     "because": "On regarde ce qui a suivi et pourquoi le texte compte."
+    },
+    {
+     "q": "Que faut-il éviter dans un commentaire de document ?",
+     "choices": [
+      "donner la date et la nature du document",
+      "réciter le cours sans citer le document",
+      "expliquer un mot difficile du document",
+      "dire les limites du point de vue de l’auteur"
+     ],
+     "answer": 1,
+     "because": "Le document doit rester au centre."
+    }
+   ]
+  },
+  {
+   "id": "systemes-eco",
+   "subject": "geo",
+   "title": "Systèmes économiques et Nord-Sud",
+   "goal": "Comparer les systèmes et expliquer l’échange inégal.",
+   "steps": [
+    "Économie libérale : les entreprises sont privées et le marché fixe les prix.",
+    "Économie planifiée : l’État possède les entreprises et décide par un plan.",
+    "Économie mixte : le marché, avec un rôle important de l’État.",
+    "Relations Nord-Sud : le Sud vend surtout des matières premières et achète des produits transformés, plus chers. C’est l’échange inégal."
+   ],
+   "example": {
+    "question": "Un pays vend du bois brut et achète des meubles. Où est la perte ?",
+    "steps": [
+     "La transformation crée de la valeur et des emplois.",
+     "Elle se fait ailleurs."
+    ],
+    "answer": "La valeur ajoutée part à l’étranger"
+   },
+   "hint": "Qui décide des prix : le marché ou l’État ?",
+   "questions": [
+    {
+     "q": "Dans une économie libérale, qu’est-ce qui fixe surtout les prix ?",
+     "choices": [
+      "l’offre et la demande",
+      "un plan de cinq ans",
+      "l’ONU",
+      "les syndicats seuls"
+     ],
+     "answer": 0,
+     "because": "C’est la loi du marché."
+    },
+    {
+     "q": "Quel pays fut le modèle de l’économie planifiée ?",
+     "choices": [
+      "le Brésil",
+      "les États-Unis",
+      "l’URSS",
+      "le Japon"
+     ],
+     "answer": 2,
+     "because": "Le premier plan quinquennal date de 1928."
+    },
+    {
+     "q": "Qu’est-ce que l’échange inégal ?",
+     "choices": [
+      "vendre peu cher des produits bruts et acheter cher des produits finis",
+      "échanger des biens de même valeur, sans utiliser de monnaie",
+      "vendre cher des produits finis et acheter peu cher des produits bruts",
+      "donner une aide à un pays pauvre sans rien demander en retour"
+     ],
+     "answer": 0,
+     "because": "Il explique une partie de la dette du Sud."
+    },
+    {
+     "q": "Que signifie la « détérioration des termes de l’échange » ?",
+     "choices": [
+      "les routes s’abîment",
+      "les contrats sont mal écrits",
+      "il faut exporter plus pour acheter autant",
+      "les prix du pétrole montent toujours"
+     ],
+     "answer": 2,
+     "because": "Le prix des exportations baisse par rapport à celui des importations."
+    },
+    {
+     "q": "Comment appelle-t-on la coopération entre pays en développement ?",
+     "choices": [
+      "Sud-Sud",
+      "Nord-Nord",
+      "Est-Ouest",
+      "Nord-Sud"
+     ],
+     "answer": 0,
+     "because": "Par exemple, entre le Congo et le Brésil."
+    }
+   ]
+  },
+  {
+   "id": "mondialisation",
+   "subject": "geo",
+   "title": "La mondialisation",
+   "goal": "Identifier ses acteurs, ses flux et ses effets.",
+   "steps": [
+    "La mondialisation : les échanges de biens, d’argent, d’informations et de personnes relient toute la planète.",
+    "Acteurs : firmes transnationales, États, FMI, Banque mondiale, OMC, ONG.",
+    "Moteurs : conteneurs, avions, Internet, baisse des droits de douane.",
+    "Effets : croissance et accès aux produits, mais aussi inégalités, pollution et dépendance."
+   ],
+   "example": {
+    "question": "Un téléphone est conçu en Californie et assemblé en Asie avec du cobalt de RD Congo. Que montre-t-il ?",
+    "steps": [
+     "Chaque étape se fait dans un pays différent."
+    ],
+    "answer": "La division internationale du travail"
+   },
+   "hint": "Acteurs, flux, effets : trois questions.",
+   "questions": [
+    {
+     "q": "Quelle organisation fixe des règles pour le commerce mondial ?",
+     "choices": [
+      "l’OMS",
+      "l’OMC",
+      "l’UNESCO",
+      "l’OTAN"
+     ],
+     "answer": 1,
+     "because": "OMC : Organisation mondiale du commerce, créée en 1995."
+    },
+    {
+     "q": "Qu’est-ce qu’une firme transnationale ?",
+     "choices": [
+      "une association qui soigne dans plusieurs pays",
+      "une banque qui appartient à un seul État",
+      "un accord de commerce entre deux États",
+      "une entreprise présente dans plusieurs pays"
+     ],
+     "answer": 3,
+     "because": "Elle choisit où produire et où vendre."
+    },
+    {
+     "q": "Quelle invention a fait baisser le coût du transport maritime ?",
+     "choices": [
+      "la boussole",
+      "le conteneur",
+      "la voile",
+      "le télégraphe"
+     ],
+     "answer": 1,
+     "because": "On charge et on décharge un navire bien plus vite."
+    },
+    {
+     "q": "Quel est un effet négatif de la mondialisation ?",
+     "choices": [
+      "une baisse des échanges par mer",
+      "un accès plus lent à l’information",
+      "une hausse des droits de douane",
+      "une dépendance aux prix mondiaux"
+     ],
+     "answer": 3,
+     "because": "Quand le cours du pétrole baisse, le budget du Congo souffre."
+    }
+   ]
+  },
+  {
+   "id": "milieu-congo",
+   "subject": "geo",
+   "title": "Le milieu physique du Congo",
+   "goal": "Décrire relief, climats, fleuves et végétation.",
+   "steps": [
+    "Superficie : 342 000 km². L’équateur traverse le pays.",
+    "D’ouest en est et vers le nord : plaine côtière, Mayombe, vallée du Niari, plateaux batékés, Cuvette.",
+    "Nord : climat équatorial, humide toute l’année. Sud : climat tropical, avec une grande saison sèche de juin à septembre.",
+    "Deux bassins : celui du Congo (Oubangui, Sangha, Likouala, Alima) et celui du Kouilou-Niari.",
+    "Forêt dense au nord, dans le Chaillu et le Mayombe. Savane sur les plateaux et dans le Niari."
+   ],
+   "example": {
+    "question": "Pourquoi la Cuvette est-elle souvent inondée ?",
+    "steps": [
+     "Elle est basse et plate.",
+     "De nombreuses rivières s’y rejoignent et il pleut beaucoup."
+    ],
+    "answer": "L’eau s’y accumule"
+   },
+   "hint": "Imagine un voyage de Pointe-Noire à Ouesso.",
+   "questions": [
+    {
+     "q": "Quel relief traverse-t-on juste après la plaine côtière ?",
+     "choices": [
+      "la Cuvette",
+      "les plateaux batékés",
+      "le Mayombe",
+      "le Sahel"
+     ],
+     "answer": 2,
+     "because": "C’est une chaîne de moyennes montagnes couverte de forêt."
+    },
+    {
+     "q": "Quand a lieu la grande saison sèche dans le sud du Congo ?",
+     "choices": [
+      "de juin à septembre",
+      "de janvier à avril",
+      "d’octobre à décembre",
+      "toute l’année"
+     ],
+     "answer": 0,
+     "because": "Le ciel est gris et il fait plus frais."
+    },
+    {
+     "q": "Quelle rivière est un affluent du fleuve Congo ?",
+     "choices": [
+      "le Kouilou",
+      "le Nil",
+      "la Sangha",
+      "l’Ogooué"
+     ],
+     "answer": 2,
+     "because": "Le Kouilou et l’Ogooué se jettent directement dans l’océan."
+    },
+    {
+     "q": "Quelle végétation domine sur les plateaux batékés ?",
+     "choices": [
+      "la savane",
+      "la forêt dense",
+      "le désert",
+      "la steppe froide"
+     ],
+     "answer": 0,
+     "because": "Les sols sableux laissent filer l’eau."
+    },
+    {
+     "q": "Pourquoi les tourbières de la Cuvette intéressent-elles le monde ?",
+     "choices": [
+      "elles contiennent beaucoup d’or",
+      "elles empêchent les séismes",
+      "elles stockent énormément de carbone",
+      "elles font baisser le niveau des mers"
+     ],
+     "answer": 2,
+     "because": "Les détruire enverrait ce carbone dans l’air."
+    }
+   ]
+  },
+  {
+   "id": "population-congo",
+   "subject": "geo",
+   "title": "Population et villes du Congo",
+   "goal": "Lire et calculer des données de population.",
+   "steps": [
+    "Recensement de 2023 : environ 6,1 millions d’habitants, une population très jeune.",
+    "Densité = population ÷ superficie.",
+    "La répartition est très inégale : près de 6 habitants sur 10 vivent à Brazzaville ou à Pointe-Noire. Le nord est peu peuplé.",
+    "L’exode rural vient du manque d’emplois, d’écoles et de soins dans les villages. Il crée des quartiers sans eau ni routes."
+   ],
+   "example": {
+    "question": "Calcule la densité du Congo avec 6,1 millions d’habitants et 342 000 km².",
+    "steps": [
+     "6 100 000 ÷ 342 000 ≈ 17,8."
+    ],
+    "answer": "Environ 18 habitants par km²"
+   },
+   "hint": "Densité : des habitants divisés par des km².",
+   "questions": [
+    {
+     "q": "Un district a 24 000 habitants et 8 000 km². Quelle est sa densité, en hab./km² ?",
+     "choices": [
+      "0,33",
+      "32",
+      "192",
+      "3"
+     ],
+     "answer": 3,
+     "because": "24 000 ÷ 8 000 = 3."
+    },
+    {
+     "q": "Natalité 36 ‰, mortalité 7 ‰. Quel est le taux d’accroissement naturel ?",
+     "choices": [
+      "29 %",
+      "2,9 %",
+      "4,3 %",
+      "0,29 %"
+     ],
+     "answer": 1,
+     "because": "36 − 7 = 29 ‰, soit 2,9 %."
+    },
+    {
+     "q": "Sur 6,1 millions d’habitants, 58 % vivent dans les deux grandes villes. Combien, environ, en millions ?",
+     "choices": [
+      "2,1",
+      "5,8",
+      "0,6",
+      "3,5"
+     ],
+     "answer": 3,
+     "because": "6,1 × 0,58 ≈ 3,5."
+    },
+    {
+     "q": "Quelle est une cause de l’exode rural ?",
+     "choices": [
+      "le trop grand nombre de lycées ruraux",
+      "le manque d’emplois et de services au village",
+      "le froid",
+      "la fermeture des villes"
+     ],
+     "answer": 1,
+     "because": "Les jeunes partent chercher des études et du travail."
+    },
+    {
+     "q": "Une pyramide des âges à base très large montre…",
+     "choices": [
+      "une population âgée",
+      "une forte émigration de retraités",
+      "une natalité faible",
+      "une population jeune"
+     ],
+     "answer": 3,
+     "because": "La base représente les enfants."
+    }
+   ]
+  },
+  {
+   "id": "administration-congo",
+   "subject": "geo",
+   "title": "L’organisation administrative du Congo",
+   "goal": "Situer les niveaux de l’administration.",
+   "steps": [
+    "Depuis les lois d’octobre 2024, le pays compte 15 départements, contre 12 avant.",
+    "Les trois nouveaux : Djoué-Léfini, Nkéni-Alima et Congo-Oubangui.",
+    "Le préfet dirige un département, le sous-préfet un district. Le maire dirige une commune.",
+    "Décentraliser, c’est donner des pouvoirs et de l’argent à des conseils locaux élus."
+   ],
+   "example": {
+    "question": "Quelle différence entre un préfet et un maire ?",
+    "steps": [
+     "Le préfet est nommé par l’État.",
+     "Le maire est élu par le conseil municipal."
+    ],
+    "answer": "L’un est nommé, l’autre est élu"
+   },
+   "hint": "Nommé par l’État, ou élu localement ?",
+   "questions": [
+    {
+     "q": "Combien de départements compte le Congo depuis octobre 2024 ?",
+     "choices": [
+      "15",
+      "12",
+      "10",
+      "26"
+     ],
+     "answer": 0,
+     "because": "Trois départements ont été ajoutés aux douze."
+    },
+    {
+     "q": "Lequel est un nouveau département ?",
+     "choices": [
+      "Bouenza",
+      "Likouala",
+      "Nkéni-Alima",
+      "Kouilou"
+     ],
+     "answer": 2,
+     "because": "Son chef-lieu est Gamboma."
+    },
+    {
+     "q": "Qui dirige un district ?",
+     "choices": [
+      "le sous-préfet",
+      "le maire",
+      "le député",
+      "le ministre"
+     ],
+     "answer": 0,
+     "because": "Il représente l’État dans le district."
+    },
+    {
+     "q": "Quel est le but de la décentralisation ?",
+     "choices": [
+      "supprimer les communes",
+      "donner tout le pouvoir à la capitale",
+      "rapprocher les décisions des habitants",
+      "réduire le nombre d’écoles"
+     ],
+     "answer": 2,
+     "because": "Un conseil local connaît mieux les besoins."
+    },
+    {
+     "q": "Qu’est-ce qui freine la décentralisation ?",
+     "choices": [
+      "le manque de moyens des collectivités",
+      "le trop grand nombre d’impôts locaux",
+      "l’absence de départements",
+      "la distance avec l’Europe"
+     ],
+     "answer": 0,
+     "because": "Sans argent ni personnel, les pouvoirs restent sur le papier."
+    }
+   ]
+  },
+  {
+   "id": "agriculture-foret",
+   "subject": "geo",
+   "title": "Agriculture, pêche et forêt",
+   "goal": "Expliquer un grand potentiel peu utilisé.",
+   "steps": [
+    "Cultures vivrières : manioc, banane, igname, arachide, maïs. Petites parcelles, outils simples, brûlis.",
+    "Cultures de rente : canne à sucre dans la vallée du Niari, cacao dans la Sangha, palmier à huile.",
+    "Le pays importe une grande partie de sa nourriture, malgré des terres disponibles.",
+    "Forêt : okoumé, sapelli. Il faut couper moins vite que la forêt ne repousse, et transformer le bois sur place."
+   ],
+   "example": {
+    "question": "Pourquoi le Congo importe-t-il de la nourriture ?",
+    "steps": [
+     "Peu d’agriculteurs, peu de machines, routes difficiles.",
+     "Les villes grandissent vite."
+    ],
+    "answer": "La production locale ne suit pas la demande"
+   },
+   "hint": "Potentiel, production, problèmes, solutions.",
+   "questions": [
+    {
+     "q": "Quelle est la base de l’alimentation au Congo ?",
+     "choices": [
+      "le blé",
+      "le manioc",
+      "la pomme de terre",
+      "le mil"
+     ],
+     "answer": 1,
+     "because": "On le mange en foufou ou en chikwangue."
+    },
+    {
+     "q": "Où cultive-t-on la canne à sucre ?",
+     "choices": [
+      "dans les tourbières",
+      "sur la plage",
+      "dans la Likouala inondée",
+      "dans la vallée du Niari"
+     ],
+     "answer": 3,
+     "because": "La sucrerie se trouve à Nkayi, dans la Bouenza."
+    },
+    {
+     "q": "Qu’est-ce qu’une culture de rente ?",
+     "choices": [
+      "une culture mangée par la famille",
+      "une culture destinée à la vente",
+      "une culture sans soleil",
+      "un champ loué"
+     ],
+     "answer": 1,
+     "because": "Le cacao et le café en sont des exemples."
+    },
+    {
+     "q": "Pourquoi transformer le bois au Congo avant de l’exporter ?",
+     "choices": [
+      "pour pouvoir couper plus d’arbres",
+      "pour ne plus passer par le port",
+      "pour payer plus de droits de douane",
+      "pour créer des emplois et de la valeur"
+     ],
+     "answer": 3,
+     "because": "Un meuble se vend plus cher qu’une grume."
+    },
+    {
+     "q": "Quel est le risque du brûlis trop répété ?",
+     "choices": [
+      "la pluie augmente",
+      "le sol s’épuise",
+      "le manioc devient toxique",
+      "la forêt grandit"
+     ],
+     "answer": 1,
+     "because": "Le sol n’a plus le temps de se reposer."
+    }
+   ]
+  },
+  {
+   "id": "industrie-transports",
+   "subject": "geo",
+   "title": "Pétrole, transports et diversification",
+   "goal": "Analyser la dépendance et proposer des solutions.",
+   "steps": [
+    "Le pétrole fournit l’essentiel des exportations et une grande part du budget de l’État.",
+    "Quand le cours du baril baisse, l’État s’endette et investit moins.",
+    "Atouts : port en eau profonde de Pointe-Noire, CFCO, fleuve, nationales 1 et 2.",
+    "Diversifier : agriculture, bois transformé, tourisme (parc d’Odzala-Kokoua), numérique, gaz."
+   ],
+   "example": {
+    "question": "Un État tire 60 % de ses recettes du pétrole. Le cours baisse de moitié. Quelle part des recettes disparaît ?",
+    "steps": [
+     "60 % ÷ 2 = 30 %."
+    ],
+    "answer": "30 %"
+   },
+   "hint": "Relie toujours un atout à une activité.",
+   "questions": [
+    {
+     "q": "Une recette de 800 milliards vient du pétrole. Le cours baisse de 25 %. Combien perd l’État, en milliards ?",
+     "choices": [
+      "25",
+      "600",
+      "200",
+      "320"
+     ],
+     "answer": 2,
+     "because": "800 × 0,25 = 200, si la production ne change pas."
+    },
+    {
+     "q": "Où se trouve le port en eau profonde du Congo ?",
+     "choices": [
+      "à Pointe-Noire",
+      "à Brazzaville",
+      "à Ouesso",
+      "à Dolisie"
+     ],
+     "answer": 0,
+     "because": "Il reçoit de grands navires et sert aussi les pays voisins."
+    },
+    {
+     "q": "Qu’est-ce qu’une économie de rente ?",
+     "choices": [
+      "elle fabrique toutes ses machines",
+      "elle ne vend rien",
+      "elle vit surtout d’une ressource naturelle",
+      "elle n’a pas de budget"
+     ],
+     "answer": 2,
+     "because": "Au Congo, cette ressource est le pétrole."
+    },
+    {
+     "q": "Quel projet diversifie l’économie ?",
+     "choices": [
+      "une usine de jus de fruits à Dolisie",
+      "un nouveau puits de pétrole",
+      "un emprunt pour les salaires",
+      "l’achat de riz importé"
+     ],
+     "answer": 0,
+     "because": "Elle crée une activité hors du pétrole."
+    },
+    {
+     "q": "Quel atout touristique le Congo possède-t-il au nord ?",
+     "choices": [
+      "des stations de ski",
+      "des pyramides",
+      "le parc d’Odzala-Kokoua",
+      "des volcans actifs"
+     ],
+     "answer": 2,
+     "because": "On peut y observer des gorilles."
+    }
+   ]
+  },
+  {
+   "id": "allemagne",
+   "subject": "geo",
+   "title": "Étude de cas : l’Allemagne",
+   "goal": "Montrer les forces et les faiblesses d’une grande puissance.",
+   "steps": [
+    "Une fédération de 16 Länder. Capitale : Berlin. Plus de 80 millions d’habitants.",
+    "Divisée en 1949, réunifiée le 3 octobre 1990.",
+    "Première économie de l’Union européenne : automobile, machines, chimie. Beaucoup d’entreprises moyennes (le Mittelstand).",
+    "Problèmes : population âgée, écarts entre l’Ouest et l’Est, énergie importée."
+   ],
+   "example": {
+    "question": "Pourquoi l’Allemagne fait-elle venir des travailleurs étrangers ?",
+    "steps": [
+     "La population vieillit.",
+     "Il y a moins de jeunes actifs."
+    ],
+    "answer": "Pour remplacer les départs à la retraite"
+   },
+   "hint": "Identité, économie, rayonnement, problèmes.",
+   "questions": [
+    {
+     "q": "Combien de Länder compte l’Allemagne ?",
+     "choices": [
+      "26",
+      "12",
+      "50",
+      "16"
+     ],
+     "answer": 3,
+     "because": "Chacun a son parlement et son gouvernement."
+    },
+    {
+     "q": "Quand l’Allemagne est-elle réunifiée ?",
+     "choices": [
+      "en 1945",
+      "en 1990",
+      "en 1961",
+      "en 2002"
+     ],
+     "answer": 1,
+     "because": "Le mur de Berlin est tombé en novembre 1989."
+    },
+    {
+     "q": "Qu’est-ce que le Mittelstand ?",
+     "choices": [
+      "une chaîne de montagnes dans le sud du pays",
+      "un parti politique favorable aux syndicats",
+      "un groupe de très grandes usines d’État",
+      "un réseau d’entreprises petites et moyennes"
+     ],
+     "answer": 3,
+     "because": "Elles exportent souvent dans le monde entier."
+    },
+    {
+     "q": "Quel problème démographique touche l’Allemagne ?",
+     "choices": [
+      "une natalité trop forte",
+      "le vieillissement",
+      "le manque de villes",
+      "un exode vers l’Est"
+     ],
+     "answer": 1,
+     "because": "La natalité y est faible depuis longtemps."
+    },
+    {
+     "q": "Quelle grande région industrielle se trouve dans l’ouest de l’Allemagne ?",
+     "choices": [
+      "la Saxe",
+      "la Prusse-Orientale",
+      "la Lorraine",
+      "la Ruhr"
+     ],
+     "answer": 3,
+     "because": "Elle s’est développée grâce au charbon et à l’acier."
+    }
+   ]
+  },
+  {
+   "id": "bresil",
+   "subject": "geo",
+   "title": "Étude de cas : le Brésil",
+   "goal": "Expliquer un pays émergent plein de contrastes.",
+   "steps": [
+    "Plus grand pays d’Amérique du Sud : environ 8,5 millions de km² et plus de 200 millions d’habitants. On y parle portugais.",
+    "Capitale : Brasília. Plus grande ville : São Paulo.",
+    "Géant agricole (soja, café, sucre, viande), avec du fer, du pétrole en mer et des avions Embraer.",
+    "Membre du Mercosur et des BRICS.",
+    "Problèmes : fortes inégalités, favelas, violence, déforestation de l’Amazonie."
+   ],
+   "example": {
+    "question": "Pourquoi dit-on « pays émergent » ?",
+    "steps": [
+     "La croissance et l’industrie sont fortes.",
+     "Mais la pauvreté et les inégalités restent."
+    ],
+    "answer": "Il se développe vite, sans avoir tout résolu"
+   },
+   "hint": "Pour chaque force, cherche le contraste.",
+   "questions": [
+    {
+     "q": "Quelle est la capitale du Brésil ?",
+     "choices": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Buenos Aires"
+     ],
+     "answer": 0,
+     "because": "Elle a été construite à l’intérieur du pays et inaugurée en 1960."
+    },
+    {
+     "q": "Quelle langue parle-t-on au Brésil ?",
+     "choices": [
+      "l’espagnol",
+      "le français",
+      "le portugais",
+      "l’anglais"
+     ],
+     "answer": 2,
+     "because": "Le Brésil fut une colonie du Portugal."
+    },
+    {
+     "q": "Quelle activité cause une grande part de la déforestation en Amazonie ?",
+     "choices": [
+      "l’élevage de bœufs",
+      "la pêche",
+      "le tourisme",
+      "la construction d’avions"
+     ],
+     "answer": 0,
+     "because": "Le soja, les routes et les mines jouent aussi un rôle."
+    },
+    {
+     "q": "Qu’est-ce que le Mercosur ?",
+     "choices": [
+      "une alliance militaire d’Amérique du Nord",
+      "une compagnie pétrolière du Brésil",
+      "un marché commun d’Amérique du Sud",
+      "une banque mondiale du développement"
+     ],
+     "answer": 2,
+     "because": "Le Brésil et l’Argentine en font partie."
+    },
+    {
+     "q": "Qu’est-ce qu’une favela ?",
+     "choices": [
+      "un quartier pauvre construit sans plan",
+      "une grande ferme d’élevage en Amazonie",
+      "un quartier d’affaires au bord de la mer",
+      "une école de samba pour le carnaval"
+     ],
+     "answer": 0,
+     "because": "Beaucoup se trouvent sur les collines de Rio."
+    }
+   ]
+  },
+  {
+   "id": "methode-geo",
+   "subject": "geo",
+   "title": "Réussir l’épreuve de géographie",
+   "goal": "Commenter un tableau, un graphique ou une carte.",
+   "steps": [
+    "Présente : titre, source, date, unités.",
+    "Décris : la tendance générale, puis les valeurs extrêmes, avec des chiffres.",
+    "Explique avec le cours : causes et conséquences.",
+    "Taux de variation = (valeur finale − valeur de départ) ÷ valeur de départ × 100."
+   ],
+   "example": {
+    "question": "Une ville passe de 200 000 à 250 000 habitants. Quel taux de variation ?",
+    "steps": [
+     "250 000 − 200 000 = 50 000.",
+     "50 000 ÷ 200 000 = 0,25."
+    ],
+    "answer": "+25 %"
+   },
+   "hint": "Décrire d’abord, expliquer ensuite.",
+   "questions": [
+    {
+     "q": "Une production passe de 80 à 100 tonnes. Quel est le taux de variation ?",
+     "choices": [
+      "20 %",
+      "25 %",
+      "80 %",
+      "125 %"
+     ],
+     "answer": 1,
+     "because": "(100 − 80) ÷ 80 = 0,25."
+    },
+    {
+     "q": "Une exportation passe de 500 à 400. Quel est le taux de variation ?",
+     "choices": [
+      "−25 %",
+      "−100 %",
+      "20 %",
+      "−20 %"
+     ],
+     "answer": 3,
+     "because": "(400 − 500) ÷ 500 = −0,20."
+    },
+    {
+     "q": "Quel graphique montre le mieux l’évolution du prix du baril sur 20 ans ?",
+     "choices": [
+      "un diagramme circulaire",
+      "une courbe",
+      "une pyramide des âges",
+      "un croquis"
+     ],
+     "answer": 1,
+     "because": "Une courbe montre un changement dans le temps."
+    },
+    {
+     "q": "Quel graphique montre le mieux la part de chaque secteur dans l’emploi ?",
+     "choices": [
+      "une courbe",
+      "une carte routière",
+      "une frise",
+      "un diagramme circulaire"
+     ],
+     "answer": 3,
+     "because": "Il montre comment un total se partage."
+    },
+    {
+     "q": "Que doit toujours avoir un croquis ?",
+     "choices": [
+      "une photo, une date et une signature",
+      "un titre, une légende et l’orientation",
+      "un texte, une introduction et une conclusion",
+      "une courbe, deux axes et une moyenne"
+     ],
+     "answer": 1,
+     "because": "Sans légende, on ne peut pas lire les figurés."
+    }
+   ]
+  },
+  {
+   "id": "exam-paper",
+   "subject": "anglais",
+   "title": "L’épreuve d’anglais du bac",
+   "goal": "Savoir ce que chaque partie demande.",
+   "steps": [
+    "Les sujets passés ont souvent quatre parties : texte à comprendre, langue (vocabulaire et grammaire), dialogue à compléter, expression écrite.",
+    "Lis les consignes en anglais. True or false = vrai ou faux. Fill in the blanks = compléter. Rewrite = réécrire. Match = relier.",
+    "Skimming : lire vite pour l’idée générale. Scanning : chercher un détail précis.",
+    "Garde du temps pour la rédaction, puis relis tes verbes."
+   ],
+   "example": {
+    "question": "The instruction says: “Justify your answer.” What do you do?",
+    "steps": [
+     "Justify = donner la preuve."
+    ],
+    "answer": "Quote the part of the text that proves it."
+   },
+   "hint": "Souligne le verbe de la consigne.",
+   "questions": [
+    {
+     "q": "You want the general idea of a text. What do you do?",
+     "choices": [
+      "scan it",
+      "translate it",
+      "skim it",
+      "copy it"
+     ],
+     "answer": 2,
+     "because": "Skimming : lecture rapide pour l’idée générale."
+    },
+    {
+     "q": "You look for a date in the text. What do you do?",
+     "choices": [
+      "scan it",
+      "skim it",
+      "rewrite it",
+      "summarise it"
+     ],
+     "answer": 0,
+     "because": "Scanning : chercher une information précise."
+    },
+    {
+     "q": "“Put the verbs in brackets into the correct tense.” What must you change?",
+     "choices": [
+      "the subjects",
+      "the adjectives",
+      "the verb forms",
+      "the title"
+     ],
+     "answer": 2,
+     "because": "Brackets = parenthèses. Tense = temps du verbe."
+    },
+    {
+     "q": "“Find in the text a word that means ‘illness’.” What is the instruction asking for?",
+     "choices": [
+      "a synonym",
+      "an opposite",
+      "a summary",
+      "a translation"
+     ],
+     "answer": 0,
+     "because": "Un mot de même sens est un synonyme."
+    },
+    {
+     "q": "“Complete the following conversation.” What should you check first?",
+     "choices": [
+      "the number of lines",
+      "the title of the text",
+      "the next speaker’s answer",
+      "the date"
+     ],
+     "answer": 2,
+     "because": "La réponse qui suit montre quelle question il faut écrire."
+    }
+   ]
+  },
+  {
+   "id": "text-forest",
+   "subject": "anglais",
+   "title": "Texte : The forest that breathes",
+   "goal": "Comprendre un texte sur l’environnement.",
+   "steps": [
+    "Skim : lis le titre et la première phrase de chaque paragraphe.",
+    "Repère les mots de liaison : however, therefore, for example.",
+    "Trouve à quoi renvoient it, they, this.",
+    "Pour « true or false », cherche la phrase exacte."
+   ],
+   "example": {
+    "question": "What does “This” refer to in “This is why scientists call it a treasure”?",
+    "steps": [
+     "Je lis la phrase d’avant."
+    ],
+    "answer": "The fact that the soil stores carbon."
+   },
+   "hint": "La réponse est écrite dans le texte, parfois avec d’autres mots.",
+   "passage": "In the north of Congo, the forest stands in water for most of the year. Under the trees lies a thick layer of peat, a dark soil made of dead plants. Peat grows very slowly, and it stores billions of tonnes of carbon. This is why scientists call it a treasure.\n\nIf the land dried out, the carbon would escape into the air and the Earth would become warmer.\n\nHowever, the people who live there also need schools, roads and jobs. They cannot simply be told to change nothing. The forest will be safe only if protecting it gives them a better life too.",
+   "questions": [
+    {
+     "q": "What is hidden under the swamp forest?",
+     "choices": [
+      "oil wells",
+      "gold",
+      "salt",
+      "peat"
+     ],
+     "answer": 3,
+     "because": "Texte : « lies a thick layer of peat »."
+    },
+    {
+     "q": "Why is peat important for the climate?",
+     "choices": [
+      "it makes rain fall in the dry season",
+      "it keeps a lot of carbon in the ground",
+      "it gives food to the fish of the river",
+      "it can be sold to build new roads"
+     ],
+     "answer": 1,
+     "because": "Texte : « it stores billions of tonnes of carbon »."
+    },
+    {
+     "q": "What could happen if the peatlands dried out?",
+     "choices": [
+      "the forest would grow faster",
+      "the river would disappear forever",
+      "people would find more water",
+      "carbon would go into the air"
+     ],
+     "answer": 3,
+     "because": "Texte : « the carbon would escape into the air »."
+    },
+    {
+     "q": "In the text, “however” introduces…",
+     "choices": [
+      "an example",
+      "a contrast",
+      "a cause",
+      "a conclusion"
+     ],
+     "answer": 1,
+     "because": "Le paragraphe oppose les besoins des habitants à la protection."
+    },
+    {
+     "q": "What is the writer’s main message?",
+     "choices": [
+      "Roads should be built everywhere in the forest.",
+      "The people of the north should leave the forest.",
+      "Scientists know very little about the soil.",
+      "Protecting the forest must also help local people."
+     ],
+     "answer": 3,
+     "because": "La dernière phrase donne la solution : protéger avec les habitants."
+    }
+   ]
+  },
+  {
+   "id": "text-maathai",
+   "subject": "anglais",
+   "title": "Texte : Wangari Maathai",
+   "goal": "Comprendre une biographie (famous lives).",
+   "steps": [
+    "Dans une biographie, fais une petite frise : date → événement.",
+    "Le prétérit raconte les faits finis.",
+    "Cherche les causes : because, since, so.",
+    "Un mot inconnu ? Regarde s’il a un préfixe ou un suffixe connu."
+   ],
+   "example": {
+    "question": "When was the Green Belt Movement founded?",
+    "steps": [
+     "Scan : je cherche une date près de « Green Belt Movement »."
+    ],
+    "answer": "In 1977."
+   },
+   "hint": "Les dates et les majuscules te guident.",
+   "passage": "Wangari Maathai was born in Kenya in 1940. She was a brilliant student and became a university professor.\n\nWhen she visited the countryside, she saw that women had to walk further and further to find firewood, because so many trees had been cut down. The soil was poor and the rivers were drying up.\n\nIn 1977 she founded the Green Belt Movement. Women planted young trees near their villages, and they were paid a little money for each tree that grew. Millions of trees were planted.\n\nShe was arrested several times because she defended public parks and democracy, but her fight was always peaceful. In 2004 she became the first African woman to win the Nobel Peace Prize.",
+   "questions": [
+    {
+     "q": "Where was Wangari Maathai born?",
+     "choices": [
+      "in Kenya",
+      "in Ghana",
+      "in Norway",
+      "in Congo"
+     ],
+     "answer": 0,
+     "because": "Texte : « was born in Kenya in 1940 »."
+    },
+    {
+     "q": "Why did women have to walk further for firewood?",
+     "choices": [
+      "there were too many trees",
+      "the schools were closed",
+      "trees had been cut down",
+      "the rivers were deep"
+     ],
+     "answer": 2,
+     "because": "Texte : « because so many trees had been cut down »."
+    },
+    {
+     "q": "What did the women receive for each tree that grew?",
+     "choices": [
+      "a small payment",
+      "a house",
+      "a school place",
+      "a medal"
+     ],
+     "answer": 0,
+     "because": "Texte : « they were paid a little money »."
+    },
+    {
+     "q": "Which prize did she win in 2004?",
+     "choices": [
+      "an Olympic medal",
+      "the Nobel Prize in Physics",
+      "the Nobel Peace Prize",
+      "a music award"
+     ],
+     "answer": 2,
+     "because": "Elle fut la première Africaine à le recevoir."
+    },
+    {
+     "q": "The word “peaceful” is formed from “peace” +…",
+     "choices": [
+      "a suffix",
+      "a prefix",
+      "a verb",
+      "an article"
+     ],
+     "answer": 0,
+     "because": "Le suffixe « -ful » veut dire « plein de »."
+    }
+   ]
+  },
+  {
+   "id": "text-jobs",
+   "subject": "anglais",
+   "title": "Texte : A job or a business?",
+   "goal": "Comprendre un texte sur l’emploi des jeunes.",
+   "steps": [
+    "Repère les opinions : I think, in my view, according to.",
+    "Sépare les faits et les opinions.",
+    "Reformule la phrase avec tes mots avant de choisir."
+   ],
+   "example": {
+    "question": "Fact or opinion: “Everybody should start a business.”",
+    "steps": [
+     "« Should » donne un avis."
+    ],
+    "answer": "Opinion"
+   },
+   "hint": "Qui parle : l’auteur, Brice ou sa sœur ?",
+   "passage": "Brice left university with a diploma in accounting. For two years, he sent letters to companies in Brazzaville and Pointe-Noire. Nobody offered him a job.\n\nOne day, he noticed that a lot of fruit was thrown away at the market every evening. He decided to do something about it. With his own savings and a loan from his sister, he bought a small machine. Today, his business dries mangoes and pineapples and sells them in shops and at the airport. He now employs six people.\n\n“My diploma taught me to count,” he says. “The rest I learned by trying. I lost money in the first year, but I did not give up.”",
+   "questions": [
+    {
+     "q": "What did Brice study?",
+     "choices": [
+      "farming",
+      "accounting",
+      "medicine",
+      "law"
+     ],
+     "answer": 1,
+     "because": "Texte : « with a diploma in accounting »."
+    },
+    {
+     "q": "What does his business sell?",
+     "choices": [
+      "phones",
+      "clothes",
+      "furniture",
+      "dried fruit"
+     ],
+     "answer": 3,
+     "because": "Texte : « dries mangoes and pineapples and sells them »."
+    },
+    {
+     "q": "How did he pay for his first machine?",
+     "choices": [
+      "the state gave him the money",
+      "he saved money and his sister helped",
+      "a company in Pointe-Noire paid for it",
+      "he sold fruit for two years"
+     ],
+     "answer": 1,
+     "because": "Texte : « his own savings and a loan from his sister »."
+    },
+    {
+     "q": "How many people does he employ now?",
+     "choices": [
+      "two",
+      "sixteen",
+      "sixty",
+      "six"
+     ],
+     "answer": 3,
+     "because": "Texte : « He now employs six people »."
+    },
+    {
+     "q": "What does Brice think?",
+     "choices": [
+      "School is useless if you want a business.",
+      "School helps, but you must also take risks.",
+      "Only the state can give young people jobs.",
+      "Business is easy when you have a diploma."
+     ],
+     "answer": 1,
+     "because": "Texte : « My diploma taught me to count. The rest I learned by trying. »"
+    }
+   ]
+  },
+  {
+   "id": "tenses",
+   "subject": "anglais",
+   "title": "Choisir le bon temps",
+   "goal": "Maîtriser présent, prétérit, present perfect et past perfect.",
+   "steps": [
+    "Present perfect (have + participe) : lien avec le présent. ever, never, already, yet, since, for.",
+    "Prétérit : date ou moment fini. yesterday, in 1960, ago.",
+    "Prétérit continu (was, were + -ing) : action en cours dans le passé.",
+    "Past perfect (had + participe) : une action avant une autre action passée."
+   ],
+   "example": {
+    "question": "When we arrived, the bus (already / leave).",
+    "steps": [
+     "Le bus est parti avant notre arrivée.",
+     "had + participe passé."
+    ],
+    "answer": "When we arrived, the bus had already left."
+   },
+   "hint": "Trace une ligne du temps.",
+   "questions": [
+    {
+     "q": "Congo ___ independent in 1960.",
+     "choices": [
+      "has become",
+      "had become",
+      "became",
+      "becomes"
+     ],
+     "answer": 2,
+     "because": "« In 1960 » : moment fini, donc prétérit."
+    },
+    {
+     "q": "I ___ never ___ to Kinshasa.",
+     "choices": [
+      "have / been",
+      "did / go",
+      "was / going",
+      "had / be"
+     ],
+     "answer": 0,
+     "because": "Une expérience de vie : present perfect."
+    },
+    {
+     "q": "She ___ dinner when the lights went out.",
+     "choices": [
+      "cooked",
+      "has cooked",
+      "was cooking",
+      "cooks"
+     ],
+     "answer": 2,
+     "because": "Action en cours, interrompue par une autre."
+    },
+    {
+     "q": "He was sad because he ___ his exam.",
+     "choices": [
+      "had failed",
+      "has failed",
+      "fails",
+      "was failing"
+     ],
+     "answer": 0,
+     "because": "L’échec est arrivé avant la tristesse passée : had + participe."
+    },
+    {
+     "q": "We ___ English for seven years, and we still study it.",
+     "choices": [
+      "studied",
+      "had studied",
+      "have studied",
+      "are studying"
+     ],
+     "answer": 2,
+     "because": "« Still » : l’action continue, donc present perfect avec « for »."
+    }
+   ]
+  },
+  {
+   "id": "passive-voice",
+   "subject": "anglais",
+   "title": "Le passif à tous les temps",
+   "goal": "Transformer des phrases à la voix passive.",
+   "steps": [
+    "Le complément d’objet devient sujet. Be prend le temps du verbe actif.",
+    "Présent : is made. Prétérit : was made. Present perfect : has been made.",
+    "Futur et modaux : will be made, can be made, must be made.",
+    "On oublie « by people » ou « by somebody »."
+   ],
+   "example": {
+    "question": "They will build a hospital. (passive)",
+    "steps": [
+     "« A hospital » devient sujet.",
+     "will + be + built."
+    ],
+    "answer": "A hospital will be built."
+   },
+   "hint": "Trouve d’abord le temps du verbe actif.",
+   "questions": [
+    {
+     "q": "“Somebody has stolen my phone.” Which passive sentence is right?",
+     "choices": [
+      "My phone was stealing.",
+      "My phone is stolen by me.",
+      "My phone has stolen.",
+      "My phone has been stolen."
+     ],
+     "answer": 3,
+     "because": "Has stolen → has been stolen."
+    },
+    {
+     "q": "“People must protect forests.” Which passive sentence is right?",
+     "choices": [
+      "Forests must protect.",
+      "Forests must be protected.",
+      "Forests must protected.",
+      "Forests are must protected."
+     ],
+     "answer": 1,
+     "because": "Modal + be + participe passé."
+    },
+    {
+     "q": "The vaccine ___ by millions of children every year.",
+     "choices": [
+      "receives",
+      "is receiving",
+      "has receive",
+      "is received"
+     ],
+     "answer": 3,
+     "because": "Présent passif : is + participe passé."
+    },
+    {
+     "q": "The meeting ___ next week.",
+     "choices": [
+      "will hold",
+      "will be held",
+      "was held",
+      "holds"
+     ],
+     "answer": 1,
+     "because": "Hold, held, held. Futur passif : will be held."
+    },
+    {
+     "q": "“Achebe wrote this novel.” Which passive sentence is right?",
+     "choices": [
+      "This novel is written by Achebe.",
+      "This novel wrote by Achebe.",
+      "This novel has written Achebe.",
+      "This novel was written by Achebe."
+     ],
+     "answer": 3,
+     "because": "Wrote est au prétérit : was written."
+    }
+   ]
+  },
+  {
+   "id": "reported-speech",
+   "subject": "anglais",
+   "title": "Discours indirect : questions et ordres",
+   "goal": "Rapporter phrases, questions et ordres.",
+   "steps": [
+    "Phrase : said (that) + un temps en arrière. is → was, has → had, will → would, can → could.",
+    "Question oui / non : asked if + sujet + verbe.",
+    "Question avec un mot en wh- : asked where + sujet + verbe. Pas d’inversion, pas de « do ».",
+    "Ordre : told him to go, told him not to go.",
+    "today → that day, yesterday → the day before, tomorrow → the next day."
+   ],
+   "example": {
+    "question": "He asked me, “Where do you live?”",
+    "steps": [
+     "On enlève « do ».",
+     "live → lived, you → I."
+    ],
+    "answer": "He asked me where I lived."
+   },
+   "hint": "Dans une question rapportée, l’ordre est celui d’une phrase normale.",
+   "questions": [
+    {
+     "q": "“Are you ready?” she asked. → She asked me ___ ready.",
+     "choices": [
+      "if I was",
+      "was I",
+      "if am I",
+      "that I was"
+     ],
+     "answer": 0,
+     "because": "Question oui / non : if + sujet + verbe."
+    },
+    {
+     "q": "“What time is it?” he asked. → He asked what time ___ .",
+     "choices": [
+      "was it",
+      "is it",
+      "it was",
+      "it is being"
+     ],
+     "answer": 2,
+     "because": "Pas d’inversion dans la question rapportée."
+    },
+    {
+     "q": "“Don’t be late,” the teacher told us. → The teacher told us ___ late.",
+     "choices": [
+      "not to be",
+      "to not being",
+      "don’t be",
+      "not be"
+     ],
+     "answer": 0,
+     "because": "Ordre négatif : not to + verbe."
+    },
+    {
+     "q": "“I have lost my key,” he said. → He said that he ___ his key.",
+     "choices": [
+      "has lost",
+      "lose",
+      "had lost",
+      "was lost"
+     ],
+     "answer": 2,
+     "because": "Have lost → had lost."
+    },
+    {
+     "q": "“I will phone tomorrow,” Ruth said. → Ruth said that she would phone ___ .",
+     "choices": [
+      "the next day",
+      "tomorrow morning",
+      "yesterday",
+      "the day before"
+     ],
+     "answer": 0,
+     "because": "Tomorrow → the next day."
+    }
+   ]
+  },
+  {
+   "id": "conditionals",
+   "subject": "anglais",
+   "title": "Les phrases avec if",
+   "goal": "Employer les trois conditionnels.",
+   "steps": [
+    "Type 1, possible : If + présent, will + verbe.",
+    "Type 2, imaginaire : If + prétérit, would + verbe. « If I were you, I would… »",
+    "Type 3, passé impossible à changer : If + had + participe, would have + participe.",
+    "Unless = if … not."
+   ],
+   "example": {
+    "question": "If I had known, I (come).",
+    "steps": [
+     "If + had + participe : type 3.",
+     "would have + participe."
+    ],
+    "answer": "If I had known, I would have come."
+   },
+   "hint": "Regarde le verbe après « if » : il annonce l’autre.",
+   "questions": [
+    {
+     "q": "If I ___ rich, I would build a clinic.",
+     "choices": [
+      "am",
+      "were",
+      "will be",
+      "would be"
+     ],
+     "answer": 1,
+     "because": "Situation imaginaire : prétérit après « if »."
+    },
+    {
+     "q": "If they had left earlier, they ___ the plane.",
+     "choices": [
+      "will catch",
+      "would catch",
+      "caught",
+      "would have caught"
+     ],
+     "answer": 3,
+     "because": "Type 3 : would have + participe passé."
+    },
+    {
+     "q": "If you ___ water, it boils.",
+     "choices": [
+      "heated",
+      "heat",
+      "will heat",
+      "had heated"
+     ],
+     "answer": 1,
+     "because": "Vérité générale : présent dans les deux parties."
+    },
+    {
+     "q": "You won’t succeed ___ you work.",
+     "choices": [
+      "if",
+      "because",
+      "so",
+      "unless"
+     ],
+     "answer": 3,
+     "because": "Unless = « à moins que », « si… ne pas »."
+    },
+    {
+     "q": "If we protect the rivers, future generations ___ clean water.",
+     "choices": [
+      "would have",
+      "will have",
+      "had",
+      "would have had"
+     ],
+     "answer": 1,
+     "because": "Type 1 : if + présent, will + verbe."
+    }
+   ]
+  },
+  {
+   "id": "modals",
+   "subject": "anglais",
+   "title": "Les modaux",
+   "goal": "Exprimer obligation, conseil, capacité et probabilité.",
+   "steps": [
+    "Must : obligation forte. Mustn’t : interdiction. Needn’t et don’t have to : ce n’est pas nécessaire.",
+    "Should : conseil. Can, could : capacité ou permission. May, might : peut-être.",
+    "Après un modal : verbe sans « to » et sans -s.",
+    "Must have + participe : déduction sur le passé. « He must have forgotten. »"
+   ],
+   "example": {
+    "question": "The light is on. She (must / can’t) be at home.",
+    "steps": [
+     "La lumière allumée est un indice fort."
+    ],
+    "answer": "must"
+   },
+   "hint": "Obligation, conseil, possibilité ou déduction ?",
+   "questions": [
+    {
+     "q": "You ___ drive without a licence. It is forbidden.",
+     "choices": [
+      "needn’t",
+      "should",
+      "mustn’t",
+      "might"
+     ],
+     "answer": 2,
+     "because": "« Forbidden » = interdit."
+    },
+    {
+     "q": "Tomorrow is a holiday. You ___ get up early.",
+     "choices": [
+      "don’t have to",
+      "mustn’t",
+      "must",
+      "have to"
+     ],
+     "answer": 0,
+     "because": "Ce n’est pas interdit, seulement inutile."
+    },
+    {
+     "q": "It ___ rain later. I am not sure.",
+     "choices": [
+      "must",
+      "can’t",
+      "might",
+      "has to"
+     ],
+     "answer": 2,
+     "because": "« I am not sure » : peut-être."
+    },
+    {
+     "q": "She can ___ three languages.",
+     "choices": [
+      "speak",
+      "speaks",
+      "to speak",
+      "speaking"
+     ],
+     "answer": 0,
+     "because": "Après un modal, le verbe est sans « to » ni -s."
+    },
+    {
+     "q": "The road is wet. It must ___ during the night.",
+     "choices": [
+      "rained",
+      "raining",
+      "have rained",
+      "has rained"
+     ],
+     "answer": 2,
+     "because": "Déduction sur le passé : must have + participe."
+    }
+   ]
+  },
+  {
+   "id": "word-building",
+   "subject": "anglais",
+   "title": "Préfixes, suffixes et familles de mots",
+   "goal": "Trouver la bonne forme d’un mot.",
+   "steps": [
+    "Noms : -tion (protection), -ment (development), -ity (security), -ness (illness), -ship (friendship).",
+    "Adjectifs : -ful, -less, -able, -ous, -al.",
+    "Contraires : un-, in-, im- devant p et m, il- devant l, ir- devant r, dis-.",
+    "Avant un nom : adjectif. Après un verbe : adverbe, souvent en -ly."
+   ],
+   "example": {
+    "question": "The (develop) of the country depends on education.",
+    "steps": [
+     "Après « the », il faut un nom.",
+     "develop + -ment."
+    ],
+    "answer": "development"
+   },
+   "hint": "Nom, adjectif ou adverbe ? Regarde la place.",
+   "questions": [
+    {
+     "q": "Doctors work for the ___ of malaria. (prevent)",
+     "choices": [
+      "prevented",
+      "preventive",
+      "prevent",
+      "prevention"
+     ],
+     "answer": 3,
+     "because": "Après « the », il faut un nom : -tion."
+    },
+    {
+     "q": "What is the opposite of “responsible”?",
+     "choices": [
+      "unresponsible",
+      "irresponsible",
+      "disresponsible",
+      "inresponsible"
+     ],
+     "answer": 1,
+     "because": "Devant r : ir-."
+    },
+    {
+     "q": "What is the opposite of “legal”?",
+     "choices": [
+      "unlegal",
+      "dislegal",
+      "inlegal",
+      "illegal"
+     ],
+     "answer": 3,
+     "because": "Devant l : il-."
+    },
+    {
+     "q": "Smoking is ___ to your health. (harm)",
+     "choices": [
+      "harmless",
+      "harmful",
+      "harmed",
+      "harmfully"
+     ],
+     "answer": 1,
+     "because": "« Harmful » = nuisible. « Harmless » = sans danger."
+    },
+    {
+     "q": "The population is growing ___ . (rapid)",
+     "choices": [
+      "rapid",
+      "rapidity",
+      "rapidness",
+      "rapidly"
+     ],
+     "answer": 3,
+     "because": "Avec un verbe : adverbe en -ly."
+    }
+   ]
+  },
+  {
+   "id": "linking",
+   "subject": "anglais",
+   "title": "Relier ses idées",
+   "goal": "Employer les connecteurs logiques.",
+   "steps": [
+    "Opposition : but, however, although + sujet + verbe, despite + nom.",
+    "Cause : because + phrase, because of + nom. Conséquence : so, therefore.",
+    "Ajout : also, moreover, besides. Exemple : for example, such as.",
+    "But : to, in order to, so that."
+   ],
+   "example": {
+    "question": "___ the rain, they played. (Despite / Although)",
+    "steps": [
+     "« The rain » est un nom, sans verbe."
+    ],
+    "answer": "Despite"
+   },
+   "hint": "Après le mot : un nom ou une phrase ?",
+   "questions": [
+    {
+     "q": "___ he was ill, he went to work.",
+     "choices": [
+      "Although",
+      "Despite",
+      "Because of",
+      "Therefore"
+     ],
+     "answer": 0,
+     "because": "Although + sujet + verbe."
+    },
+    {
+     "q": "The match was cancelled ___ the storm.",
+     "choices": [
+      "because",
+      "although",
+      "because of",
+      "so that"
+     ],
+     "answer": 2,
+     "because": "« The storm » est un nom : because of."
+    },
+    {
+     "q": "Many roads are bad. ___ , transport is expensive.",
+     "choices": [
+      "Therefore",
+      "However",
+      "Although",
+      "For example"
+     ],
+     "answer": 0,
+     "because": "La deuxième phrase est la conséquence."
+    },
+    {
+     "q": "She saves money ___ start a business.",
+     "choices": [
+      "so that",
+      "because",
+      "in order to",
+      "despite"
+     ],
+     "answer": 2,
+     "because": "In order to + verbe = afin de."
+    },
+    {
+     "q": "Some diseases, ___ malaria and cholera, can be prevented.",
+     "choices": [
+      "such as",
+      "therefore",
+      "unless",
+      "despite"
+     ],
+     "answer": 0,
+     "because": "« Such as » introduit des exemples."
+    }
+   ]
+  },
+  {
+   "id": "tags",
+   "subject": "anglais",
+   "title": "Question tags, so do I, neither do I",
+   "goal": "Réagir et demander une confirmation.",
+   "steps": [
+    "Phrase affirmative → tag négatif : « You are tired, aren’t you? »",
+    "Phrase négative → tag affirmatif : « He can’t swim, can he? »",
+    "Sans auxiliaire : do, does, did. « She works here, doesn’t she? »",
+    "Moi aussi : So do I. Moi non plus : Neither do I. On reprend l’auxiliaire."
+   ],
+   "example": {
+    "question": "They went home, ___ ?",
+    "steps": [
+     "Phrase affirmative au prétérit.",
+     "Tag négatif avec did."
+    ],
+    "answer": "didn’t they?"
+   },
+   "hint": "Reprends l’auxiliaire et change le signe.",
+   "questions": [
+    {
+     "q": "It is hot today, ___ ?",
+     "choices": [
+      "is it",
+      "isn’t it",
+      "doesn’t it",
+      "wasn’t it"
+     ],
+     "answer": 1,
+     "because": "Affirmatif avec is → isn’t it."
+    },
+    {
+     "q": "You don’t smoke, ___ ?",
+     "choices": [
+      "don’t you",
+      "are you",
+      "did you",
+      "do you"
+     ],
+     "answer": 3,
+     "because": "Négatif → tag affirmatif."
+    },
+    {
+     "q": "She speaks Kituba, ___ ?",
+     "choices": [
+      "isn’t she",
+      "doesn’t she",
+      "does she",
+      "didn’t she"
+     ],
+     "answer": 1,
+     "because": "Présent simple → does, au négatif."
+    },
+    {
+     "q": "“I like jazz.” – “___ .”",
+     "choices": [
+      "So am I",
+      "Neither do I",
+      "So I like",
+      "So do I"
+     ],
+     "answer": 3,
+     "because": "Phrase affirmative au présent simple : So do I."
+    },
+    {
+     "q": "“I can’t drive.” – “___ .”",
+     "choices": [
+      "So can I",
+      "Neither can I",
+      "Neither do I",
+      "So can’t I"
+     ],
+     "answer": 1,
+     "because": "Phrase négative avec can : Neither can I."
+    }
+   ]
+  },
+  {
+   "id": "quantifiers",
+   "subject": "anglais",
+   "title": "Much, many, a few : les quantités",
+   "goal": "Distinguer dénombrable et indénombrable.",
+   "steps": [
+    "Dénombrable (on compte) : many books, a few books, few books.",
+    "Indénombrable : much water, a little water, little water. Advice, information, news et money sont indénombrables.",
+    "Some en phrase affirmative, any en négation et en question.",
+    "Pluriels irréguliers : child → children, foot → feet, woman → women. People est pluriel."
+   ],
+   "example": {
+    "question": "How ___ money do you need? (much / many)",
+    "steps": [
+     "« Money » est indénombrable en anglais."
+    ],
+    "answer": "much"
+   },
+   "hint": "Peux-tu mettre un nombre devant le mot ?",
+   "questions": [
+    {
+     "q": "There are too ___ cars in the city centre.",
+     "choices": [
+      "much",
+      "little",
+      "many",
+      "a lot"
+     ],
+     "answer": 2,
+     "because": "On compte les voitures : many."
+    },
+    {
+     "q": "We have ___ time left. Hurry up!",
+     "choices": [
+      "little",
+      "few",
+      "many",
+      "a few"
+     ],
+     "answer": 0,
+     "because": "« Time » est indénombrable. Little = presque pas."
+    },
+    {
+     "q": "I haven’t got ___ brothers.",
+     "choices": [
+      "some",
+      "no",
+      "any",
+      "a"
+     ],
+     "answer": 2,
+     "because": "Phrase négative : any."
+    },
+    {
+     "q": "What is the plural of “woman”?",
+     "choices": [
+      "women",
+      "womans",
+      "womens",
+      "woman"
+     ],
+     "answer": 0,
+     "because": "C’est un pluriel irrégulier."
+    },
+    {
+     "q": "She gave me ___ .",
+     "choices": [
+      "a good advice",
+      "many good advices",
+      "some good advice",
+      "few good advices"
+     ],
+     "answer": 2,
+     "because": "« Advice » n’a ni « a » ni pluriel."
+    }
+   ]
+  },
+  {
+   "id": "conversation-bac",
+   "subject": "anglais",
+   "title": "Compléter un dialogue",
+   "goal": "Trouver la question à partir de la réponse.",
+   "steps": [
+    "Lis tout le dialogue avant d’écrire.",
+    "La réponse donne le mot : a place → Where? a time → When? a reason → Why? a person → Who?",
+    "Durée → How long? Prix → How much? Fréquence → How often?",
+    "Question : mot en wh- + auxiliaire + sujet + verbe."
+   ],
+   "example": {
+    "question": "A: ___ ? B: By bus.",
+    "steps": [
+     "La réponse donne un moyen.",
+     "How + did + you + come."
+    ],
+    "answer": "How did you come?"
+   },
+   "hint": "La réponse contient la clé.",
+   "questions": [
+    {
+     "q": "A: ___ ? B: For three weeks.",
+     "choices": [
+      "When did you stay",
+      "How often do you stay",
+      "Why did you stay",
+      "How long did you stay"
+     ],
+     "answer": 3,
+     "because": "« For three weeks » est une durée."
+    },
+    {
+     "q": "A: ___ ? B: Because the train was late.",
+     "choices": [
+      "Where was the meeting",
+      "Why did you miss the meeting",
+      "Who missed the meeting",
+      "When was the meeting"
+     ],
+     "answer": 1,
+     "because": "« Because » répond à « why »."
+    },
+    {
+     "q": "A: ___ ? B: Twice a week.",
+     "choices": [
+      "How long do you train",
+      "Where do you train",
+      "Who trains you",
+      "How often do you train"
+     ],
+     "answer": 3,
+     "because": "« Twice a week » est une fréquence."
+    },
+    {
+     "q": "A: Would you mind opening the window? B: ___",
+     "choices": [
+      "Yes, I am.",
+      "Not at all.",
+      "See you soon.",
+      "It is a window."
+     ],
+     "answer": 1,
+     "because": "« Not at all » : cela ne me dérange pas."
+    },
+    {
+     "q": "A: I passed my exam! B: ___",
+     "choices": [
+      "What a pity!",
+      "Get well soon!",
+      "You’re welcome.",
+      "Congratulations!"
+     ],
+     "answer": 3,
+     "because": "On félicite quelqu’un pour un succès."
+    }
+   ]
+  },
+  {
+   "id": "writing-bac",
+   "subject": "anglais",
+   "title": "L’expression écrite au bac",
+   "goal": "Organiser un paragraphe, un essai ou une lettre.",
+   "steps": [
+    "Phrases mélangées : cherche first, then, after that, finally, et les pronoms qui renvoient à un nom.",
+    "Essai : introduction, deux idées avec exemples, conclusion.",
+    "Pour donner ton avis : In my opinion, I believe that, On the one hand, on the other hand.",
+    "Lettre officielle : adresse, date, objet, « Dear Sir or Madam », « Yours faithfully ».",
+    "Relis : -s à la troisième personne, temps, majuscules."
+   ],
+   "example": {
+    "question": "Order: (a) Then she boiled it. (b) First, Anna fetched some water. (c) Finally, she let it cool.",
+    "steps": [
+     "First → Then → Finally.",
+     "« She » renvoie à Anna, « it » à l’eau."
+    ],
+    "answer": "b, a, c"
+   },
+   "hint": "Les pronoms viennent après le nom qu’ils remplacent.",
+   "questions": [
+    {
+     "q": "Order: (a) Finally, he posted it. (b) First, Luc wrote the letter. (c) Then he put it in an envelope.",
+     "choices": [
+      "b, c, a",
+      "a, b, c",
+      "c, b, a",
+      "b, a, c"
+     ],
+     "answer": 0,
+     "because": "First, then, finally."
+    },
+    {
+     "q": "Which phrase introduces an opinion?",
+     "choices": [
+      "For example,",
+      "First of all,",
+      "In my opinion,",
+      "As a result,"
+     ],
+     "answer": 2,
+     "because": "« In my opinion » = à mon avis."
+    },
+    {
+     "q": "Which sentence is the best start for an essay about sport?",
+     "choices": [
+      "Sport plays an important part in young people’s lives.",
+      "To sum up, I hope that you enjoyed my essay about sport.",
+      "Dear Sir or Madam, I am writing to apply for the job.",
+      "On the other hand, football can be very expensive."
+     ],
+     "answer": 0,
+     "because": "Elle présente le sujet clairement."
+    },
+    {
+     "q": "“On the one hand, tourism creates jobs. ___ , it can damage nature.”",
+     "choices": [
+      "For example",
+      "Because",
+      "On the other hand",
+      "In order to"
+     ],
+     "answer": 2,
+     "because": "Les deux expressions vont ensemble pour opposer."
+    },
+    {
+     "q": "Find the correct sentence.",
+     "choices": [
+      "My brother works in a hospital.",
+      "My brother work in a hospital.",
+      "My brother working in hospital.",
+      "My brother he work at hospital."
+     ],
+     "answer": 0,
+     "because": "Avec « my brother » (he), le verbe prend -s."
     }
    ]
   }

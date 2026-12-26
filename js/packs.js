@@ -20,7 +20,7 @@ export function checkPack(raw) {
   if (errors.length) return { pack: null, errors };
 
   const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'pack';
-  const subjects = new Map((Array.isArray(p.subjects) ? p.subjects : []).filter((s) => s && str(s.id, 60) && str(s.name, 80)).map((s) => [s.id, { id: s.id, name: s.name, icon: str(s.icon, 8) ? s.icon : '📘' }]));
+  const subjects = new Map((Array.isArray(p.subjects) ? p.subjects : []).filter((s) => s && str(s.id, 60) && str(s.name, 80)).map((s) => [s.id, { id: s.id, name: s.name, icon: str(s.icon, 8) ? s.icon : '📘', ...(['en', 'fr'].includes(s.language) ? { language: s.language } : {}) }]));
   const ids = new Set(); const lessons = [];
   p.lessons.forEach((l, i) => {
     const at = `Lesson ${i + 1}${l && str(l.title, 160) ? ` ("${l.title}")` : ''}`;
@@ -53,14 +53,17 @@ function chart(v) {
   return null;
 }
 
+/** A subject can have its own language: English lessons for a French-speaking class have questions in English and help in French. */
+export const languageOf = (pack, lesson) => pack.subjects.find((s) => s.id === lesson.subject)?.language || pack.language;
+
 /** Questions for one lesson, in the same shape as the ones made by skills.js. */
 export function lessonRound(pack, lesson, size, seed, { choices = 4 } = {}) {
-  const rng = makeRng(seed); const fr = pack.language === 'fr';
+  const rng = makeRng(seed); const fr = pack.language === 'fr'; const lang = languageOf(pack, lesson);
   return shuffle(rng, lesson.questions).slice(0, size).map((q) => {
     const right = q.choices[q.answer]; const others = shuffle(rng, q.choices.filter((_, i) => i !== q.answer)).slice(0, Math.max(1, choices - 1));
     const opts = shuffle(rng, [right, ...others]);
     const cross = fr ? 'Barre les réponses que tu sais fausses. Que reste-t-il ?' : 'Cross out the answers you know are wrong. What is left?';
-    return { key: q.q, skill: lessonKey(pack, lesson), lang: pack.language, title: q.q, passage: lesson.passage, visual: lesson.visual, options: opts.map((t) => ({ id: 't:' + t, text: t })), answer: opts.indexOf(right),
+    return { key: q.q, skill: lessonKey(pack, lesson), lang, helpLang: pack.language, title: q.q, passage: lesson.passage, visual: lesson.visual, options: opts.map((t) => ({ id: 't:' + t, text: t })), answer: opts.indexOf(right),
       hints: [q.hint || lesson.hint || cross, lesson.anotherWay || lesson.steps[0] || cross, q.because || cross], solution: q.because || right };
   });
 }

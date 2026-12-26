@@ -52,7 +52,7 @@ export function h(tag, props, ...children) {
   return el;
 }
 /** French puts a space before ? ! : ; and a sum has one before its ?. This stops the mark from dropping alone onto a new line. */
-export const keepMarks = (s) => s.replace(/ (?=[?!:;»])/g, '\u00a0');
+export const keepMarks = (s) => s.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0');
 function add(el, kids) {
   for (const c of kids) {
     if (c == null || c === false) continue;

@@ -9,7 +9,7 @@
  ],
  "author": "Tailor-Made Tutor",
  "licence": "MIT",
- "about": "Leçons et questions originales. Les maths suivent le guide INRAP du collège (2018). La physique-chimie et la SVT suivent les thèmes des sujets de BEPC passés, car nous n’avons pas trouvé la liste officielle. Aucun professeur ne les a encore relues.",
+ "about": "Leçons et questions originales. Les maths, l’histoire et l’anglais suivent les guides INRAP du collège (2018 et 2009). La physique-chimie et la SVT suivent les thèmes des sujets de BEPC passés, car nous n’avons pas trouvé la liste officielle. Aucun professeur ne les a encore relues.",
  "subjects": [
   {
    "id": "maths",
@@ -32,9 +32,20 @@
    "icon": "✍️"
   },
   {
+   "id": "histoire",
+   "name": "Histoire",
+   "icon": "🏛️"
+  },
+  {
    "id": "geo",
    "name": "Géographie",
    "icon": "🌍"
+  },
+  {
+   "id": "anglais",
+   "name": "Anglais",
+   "icon": "💬",
+   "language": "en"
   }
  ],
  "lessons": [
@@ -3330,6 +3341,2341 @@
      ],
      "answer": 2,
      "because": "Elle s’étend sur plusieurs pays d’Afrique centrale."
+    }
+   ]
+  },
+  {
+   "id": "empires-coloniaux",
+   "subject": "histoire",
+   "title": "Les empires coloniaux",
+   "goal": "Situer les empires européens au début du XXe siècle.",
+   "steps": [
+    "Vers 1900, des pays d’Europe dominent une grande partie de l’Afrique et de l’Asie.",
+    "Une colonie est un territoire dominé. La métropole est le pays qui le domine.",
+    "Les deux plus grands empires sont ceux de la Grande-Bretagne et de la France.",
+    "Les métropoles cherchent des matières premières, des marchés et du prestige."
+   ],
+   "example": {
+    "question": "Le Congo belge et le Moyen-Congo avaient-ils la même métropole ?",
+    "steps": [
+     "Le Congo belge dépend de la Belgique.",
+     "Le Moyen-Congo dépend de la France."
+    ],
+    "answer": "Non"
+   },
+   "hint": "Demande-toi quel pays d’Europe commandait.",
+   "questions": [
+    {
+     "q": "Quel pays avait le plus grand empire colonial vers 1914 ?",
+     "choices": [
+      "la Belgique",
+      "la Grande-Bretagne",
+      "l’Italie",
+      "le Portugal"
+     ],
+     "answer": 1,
+     "because": "L’empire britannique s’étendait sur tous les continents."
+    },
+    {
+     "q": "Quelle était la métropole de l’Angola et du Mozambique ?",
+     "choices": [
+      "la France",
+      "l’Allemagne",
+      "l’Italie",
+      "le Portugal"
+     ],
+     "answer": 3,
+     "because": "Ces deux pays parlent encore portugais."
+    },
+    {
+     "q": "Comment appelle-t-on le pays qui possède des colonies ?",
+     "choices": [
+      "la fédération",
+      "la métropole",
+      "le protectorat",
+      "la concession"
+     ],
+     "answer": 1,
+     "because": "La métropole gouverne la colonie depuis l’Europe."
+    },
+    {
+     "q": "Que cherchaient surtout les métropoles dans leurs colonies ?",
+     "choices": [
+      "des ouvriers pour leurs écoles",
+      "des alliés à égalité",
+      "des modèles de gouvernement",
+      "des matières premières et des marchés"
+     ],
+     "answer": 3,
+     "because": "Les usines d’Europe avaient besoin de caoutchouc, de bois, de minerais et d’acheteurs."
+    },
+    {
+     "q": "Avant 1914, quel pays dominait le Cameroun et le Togo ?",
+     "choices": [
+      "l’Espagne",
+      "l’Allemagne",
+      "la Belgique",
+      "le Portugal"
+     ],
+     "answer": 1,
+     "because": "Elle les a perdus pendant la Première Guerre mondiale."
+    }
+   ]
+  },
+  {
+   "id": "systemes-coloniaux",
+   "subject": "histoire",
+   "title": "Administration directe ou indirecte",
+   "goal": "Distinguer deux façons de gouverner une colonie.",
+   "steps": [
+    "Administration directe : les colons commandent eux-mêmes. C’est le système français.",
+    "Administration indirecte : les chefs locaux gardent un rôle, sous le contrôle des colons. C’est surtout le système britannique.",
+    "Dans les deux cas, la décision finale appartient à la métropole."
+   ],
+   "example": {
+    "question": "Un gouverneur français nomme et commande les chefs. Quel système ?",
+    "steps": [
+     "Les colons décident de tout."
+    ],
+    "answer": "L’administration directe"
+   },
+   "hint": "Qui commande chaque jour : le colon ou le chef local ?",
+   "questions": [
+    {
+     "q": "En anglais, on dit « indirect rule ». Quel pays l’a surtout utilisée ?",
+     "choices": [
+      "la France",
+      "le Portugal",
+      "la Grande-Bretagne",
+      "la Belgique"
+     ],
+     "answer": 2,
+     "because": "Les Britanniques s’appuyaient sur les chefs locaux."
+    },
+    {
+     "q": "Dans l’administration directe, qui gouverne ?",
+     "choices": [
+      "les fonctionnaires de la métropole",
+      "un parlement africain élu par le peuple",
+      "les rois locaux, sans les colons",
+      "la Société des Nations"
+     ],
+     "answer": 0,
+     "because": "Le pouvoir est aux mains des colons."
+    },
+    {
+     "q": "Quel système la France appliquait-elle au Moyen-Congo ?",
+     "choices": [
+      "l’administration indirecte",
+      "l’autonomie",
+      "l’administration directe",
+      "l’indépendance"
+     ],
+     "answer": 2,
+     "because": "Un lieutenant-gouverneur et des administrateurs français commandaient."
+    },
+    {
+     "q": "Quel point commun ont les deux systèmes ?",
+     "choices": [
+      "la métropole garde le dernier mot",
+      "les colonisés votent les lois",
+      "il n’y a pas d’impôt",
+      "les chefs choisissent le gouverneur"
+     ],
+     "answer": 0,
+     "because": "Dans les deux cas, le territoire n’est pas libre."
+    }
+   ]
+  },
+  {
+   "id": "aef",
+   "subject": "histoire",
+   "title": "L’Afrique équatoriale française",
+   "goal": "Connaître les territoires et l’exploitation de l’AEF.",
+   "steps": [
+    "L’AEF est créée en 1910. Sa capitale est Brazzaville.",
+    "Elle regroupe quatre territoires : Gabon, Moyen-Congo, Oubangui-Chari et Tchad.",
+    "Un gouverneur général dirige l’ensemble. Un lieutenant-gouverneur dirige chaque territoire.",
+    "La population paie l’impôt de capitation et subit le travail obligatoire."
+   ],
+   "example": {
+    "question": "Quel pays actuel correspond à l’Oubangui-Chari ?",
+    "steps": [
+     "Sa capitale est Bangui."
+    ],
+    "answer": "La République centrafricaine"
+   },
+   "hint": "Quatre territoires, une capitale au bord du fleuve.",
+   "questions": [
+    {
+     "q": "En quelle année l’AEF est-elle créée ?",
+     "choices": [
+      "1885",
+      "1930",
+      "1960",
+      "1910"
+     ],
+     "answer": 3,
+     "because": "Le décret date de janvier 1910."
+    },
+    {
+     "q": "Quelle ville était la capitale de l’AEF ?",
+     "choices": [
+      "Libreville",
+      "Brazzaville",
+      "Bangui",
+      "Fort-Lamy"
+     ],
+     "answer": 1,
+     "because": "Le gouverneur général y habitait."
+    },
+    {
+     "q": "Quel territoire ne faisait pas partie de l’AEF ?",
+     "choices": [
+      "le Gabon",
+      "le Tchad",
+      "l’Oubangui-Chari",
+      "le Sénégal"
+     ],
+     "answer": 3,
+     "because": "Le Sénégal était en Afrique occidentale française (AOF)."
+    },
+    {
+     "q": "Qu’est-ce que l’impôt de capitation ?",
+     "choices": [
+      "une taxe sur les bateaux",
+      "un impôt payé par personne",
+      "un impôt payé par les colons seulement",
+      "une amende"
+     ],
+     "answer": 1,
+     "because": "« Capitation » vient du mot « tête » en latin."
+    },
+    {
+     "q": "Pourquoi cet impôt poussait-il les gens à travailler pour les colons ?",
+     "choices": [
+      "il servait à acheter leurs terres",
+      "il finançait les salaires des ouvriers",
+      "il donnait le droit de voter en France",
+      "il fallait gagner de l’argent pour le payer"
+     ],
+     "answer": 3,
+     "because": "Sans argent, il fallait vendre des produits ou sa force de travail."
+    }
+   ]
+  },
+  {
+   "id": "moyen-congo",
+   "subject": "histoire",
+   "title": "Le Moyen-Congo exploité",
+   "goal": "Expliquer le rôle des compagnies et du chemin de fer.",
+   "steps": [
+    "À partir de 1899, la France confie d’immenses terres à des compagnies concessionnaires.",
+    "Elles prennent le caoutchouc, l’ivoire et le bois, et paient très peu les habitants.",
+    "Le chemin de fer Congo-Océan (CFCO) est construit de 1921 à 1934 par le travail forcé. Des milliers d’ouvriers en meurent.",
+    "Les missions et l’école répandent la religion chrétienne et la langue française."
+   ],
+   "example": {
+    "question": "À quoi sert le CFCO pour les colons ?",
+    "steps": [
+     "Il relie Brazzaville à la mer."
+    ],
+    "answer": "À exporter les produits par Pointe-Noire"
+   },
+   "hint": "Qui gagne ? Qui travaille ?",
+   "questions": [
+    {
+     "q": "Qu’est-ce qu’une compagnie concessionnaire ?",
+     "choices": [
+      "une société privée qui exploite un grand territoire",
+      "une troupe de soldats africains au service du roi",
+      "une école tenue par des missionnaires",
+      "un parti politique qui réclame l’indépendance"
+     ],
+     "answer": 0,
+     "because": "L’État colonial lui donnait le droit d’exploiter la terre."
+    },
+    {
+     "q": "Quelles deux villes le CFCO relie-t-il ?",
+     "choices": [
+      "Brazzaville et Ouesso",
+      "Dolisie et Libreville",
+      "Brazzaville et Pointe-Noire",
+      "Pointe-Noire et Bangui"
+     ],
+     "answer": 2,
+     "because": "Il relie le fleuve à l’océan Atlantique."
+    },
+    {
+     "q": "Combien d’années a duré la construction du CFCO, de 1921 à 1934 ?",
+     "choices": [
+      "13 ans",
+      "3 ans",
+      "23 ans",
+      "34 ans"
+     ],
+     "answer": 0,
+     "because": "1934 − 1921 = 13."
+    },
+    {
+     "q": "Comment les ouvriers du CFCO étaient-ils souvent recrutés ?",
+     "choices": [
+      "par concours",
+      "par petites annonces",
+      "de force",
+      "parmi les colons"
+     ],
+     "answer": 2,
+     "because": "Des hommes venaient de toute l’AEF, sans avoir le choix."
+    },
+    {
+     "q": "Quel produit de la forêt était récolté pour les compagnies ?",
+     "choices": [
+      "le caoutchouc",
+      "le café soluble",
+      "le blé",
+      "le coton du Nil"
+     ],
+     "answer": 0,
+     "because": "On le tirait de lianes et d’arbres, au prix de grandes violences."
+    }
+   ]
+  },
+  {
+   "id": "resistances",
+   "subject": "histoire",
+   "title": "Résistances et révoltes au Moyen-Congo",
+   "goal": "Expliquer pourquoi et comment les populations ont résisté.",
+   "steps": [
+    "Causes : portage forcé, impôt, travail obligatoire, violences des compagnies.",
+    "Sur la piste des caravanes, entre Loango et Brazzaville, Mabiala Ma Nganga combat les colons. Il est tué en 1896.",
+    "Il y a des révoltes dans la Bouenza de 1908 à 1912, puis dans la Sangha et la Likouala.",
+    "En 1926, André Matsoua fonde à Paris une amicale. Elle réclame l’égalité des droits, sans armes."
+   ],
+   "example": {
+    "question": "La résistance de Matsoua est-elle militaire ?",
+    "steps": [
+     "Il crée une association.",
+     "Il écrit et réclame des droits."
+    ],
+    "answer": "Non, elle est politique"
+   },
+   "hint": "Cherche la cause : qu’est-ce que les gens refusaient ?",
+   "questions": [
+    {
+     "q": "Qui a combattu les colons sur la piste des caravanes ?",
+     "choices": [
+      "André Matsoua",
+      "Mabiala Ma Nganga",
+      "Fulbert Youlou",
+      "Félix Éboué"
+     ],
+     "answer": 1,
+     "because": "Il est mort en 1896."
+    },
+    {
+     "q": "Qu’était le portage ?",
+     "choices": [
+      "la construction de ports sur la côte",
+      "un impôt payé en argent ou en ivoire",
+      "la garde des frontières de la colonie",
+      "le transport de charges à dos d’homme"
+     ],
+     "answer": 3,
+     "because": "Des milliers de porteurs marchaient entre la côte et Brazzaville."
+    },
+    {
+     "q": "Quelle organisation André Matsoua a-t-il fondée en 1926 ?",
+     "choices": [
+      "une armée",
+      "une amicale",
+      "une compagnie concessionnaire",
+      "un royaume"
+     ],
+     "answer": 1,
+     "because": "L’Amicale des originaires de l’AEF aidait les Africains et réclamait l’égalité."
+    },
+    {
+     "q": "Quelle est une cause directe des révoltes ?",
+     "choices": [
+      "le droit de vote",
+      "la fin du commerce",
+      "l’arrivée du football",
+      "l’impôt et le travail forcé"
+     ],
+     "answer": 3,
+     "because": "Ces charges rendaient la vie très dure."
+    },
+    {
+     "q": "Quelle différence y a-t-il entre Mabiala Ma Nganga et Matsoua ?",
+     "choices": [
+      "le premier défend les compagnies, le second les combat",
+      "le premier combat par les armes, le second par la politique",
+      "le premier vit au Tchad, le second au Gabon",
+      "le premier réclame des droits en France, le second fait la guerre"
+     ],
+     "answer": 1,
+     "because": "Il y a eu plusieurs formes de résistance."
+    }
+   ]
+  },
+  {
+   "id": "grande-guerre-causes",
+   "subject": "histoire",
+   "title": "Les causes de la Première Guerre mondiale",
+   "goal": "Séparer les causes lointaines et la cause immédiate.",
+   "steps": [
+    "Causes lointaines : rivalités de territoires, de colonies et de commerce, et nationalismes.",
+    "Deux blocs se font face : Triple Alliance (Allemagne, Autriche-Hongrie, Italie) et Triple Entente (France, Royaume-Uni, Russie).",
+    "Cause immédiate : l’archiduc François-Ferdinand est assassiné à Sarajevo le 28 juin 1914.",
+    "Par le jeu des alliances, la guerre s’étend en quelques semaines."
+   ],
+   "example": {
+    "question": "L’attentat de Sarajevo est-il une cause lointaine ?",
+    "steps": [
+     "Il arrive juste avant la guerre."
+    ],
+    "answer": "Non, c’est la cause immédiate"
+   },
+   "hint": "Lointaine = longtemps avant. Immédiate = juste avant.",
+   "questions": [
+    {
+     "q": "Quel pays faisait partie de la Triple Entente ?",
+     "choices": [
+      "l’Allemagne",
+      "l’Autriche-Hongrie",
+      "la Russie",
+      "l’Italie"
+     ],
+     "answer": 2,
+     "because": "La Triple Entente : France, Royaume-Uni, Russie."
+    },
+    {
+     "q": "Où l’archiduc François-Ferdinand a-t-il été assassiné ?",
+     "choices": [
+      "à Sarajevo",
+      "à Berlin",
+      "à Versailles",
+      "à Vienne"
+     ],
+     "answer": 0,
+     "because": "C’était le 28 juin 1914, en Bosnie."
+    },
+    {
+     "q": "Laquelle est une cause lointaine de la guerre ?",
+     "choices": [
+      "l’attentat de Sarajevo",
+      "le traité de Versailles",
+      "les rivalités coloniales",
+      "la crise de 1929"
+     ],
+     "answer": 2,
+     "because": "Les puissances se disputaient des territoires depuis longtemps."
+    },
+    {
+     "q": "Pourquoi les alliances ont-elles étendu la guerre ?",
+     "choices": [
+      "chaque pays devait aider ses alliés",
+      "elles interdisaient les armées",
+      "elles étaient signées en Afrique",
+      "elles réduisaient les frontières"
+     ],
+     "answer": 0,
+     "because": "Un conflit entre deux pays en a entraîné d’autres."
+    }
+   ]
+  },
+  {
+   "id": "grande-guerre-etapes",
+   "subject": "histoire",
+   "title": "La Première Guerre mondiale, 1914-1918",
+   "goal": "Raconter les étapes et le rôle de l’Afrique.",
+   "steps": [
+    "1914 : guerre de mouvement. L’armée allemande est arrêtée sur la Marne.",
+    "1915-1917 : guerre de tranchées. Verdun, en 1916, est une bataille terrible.",
+    "1917 : les États-Unis entrent en guerre. La Russie fait la révolution, puis quitte la guerre.",
+    "L’armistice est signé le 11 novembre 1918.",
+    "L’Afrique fournit des soldats, des porteurs et des vivres. On se bat aussi au Togo et au Cameroun."
+   ],
+   "example": {
+    "question": "Classe : Verdun, la Marne, l’armistice.",
+    "steps": [
+     "Marne : 1914. Verdun : 1916. Armistice : 1918."
+    ],
+    "answer": "La Marne, Verdun, l’armistice"
+   },
+   "hint": "Mouvement, tranchées, puis victoire de l’Entente.",
+   "questions": [
+    {
+     "q": "Quand l’armistice a-t-il été signé ?",
+     "choices": [
+      "le 8 mai 1945",
+      "le 28 juin 1914",
+      "le 15 août 1960",
+      "le 11 novembre 1918"
+     ],
+     "answer": 3,
+     "because": "Les combats s’arrêtent ce jour-là à 11 heures."
+    },
+    {
+     "q": "Quel pays entre en guerre en 1917 aux côtés de l’Entente ?",
+     "choices": [
+      "la Suisse",
+      "les États-Unis",
+      "l’Espagne",
+      "l’Autriche-Hongrie"
+     ],
+     "answer": 1,
+     "because": "Leur aide a pesé dans la victoire."
+    },
+    {
+     "q": "Comment appelle-t-on la guerre où les soldats restent face à face dans des fossés ?",
+     "choices": [
+      "la guerre éclair",
+      "la guerre froide",
+      "la guerre navale",
+      "la guerre de tranchées"
+     ],
+     "answer": 3,
+     "because": "Le front bougeait très peu."
+    },
+    {
+     "q": "Comment l’Afrique a-t-elle participé ?",
+     "choices": [
+      "elle est restée hors du conflit",
+      "par des soldats, des porteurs et des vivres",
+      "par des avions fabriqués sur place",
+      "en signant l’armistice"
+     ],
+     "answer": 1,
+     "because": "Beaucoup ont été recrutés de force."
+    },
+    {
+     "q": "Dans quel territoire d’Afrique centrale s’est-on battu contre les Allemands ?",
+     "choices": [
+      "le Gabon",
+      "l’Angola",
+      "le Tchad",
+      "le Cameroun"
+     ],
+     "answer": 3,
+     "because": "Le Cameroun était une colonie allemande."
+    }
+   ]
+  },
+  {
+   "id": "grande-guerre-bilan",
+   "subject": "histoire",
+   "title": "Les conséquences de la guerre",
+   "goal": "Expliquer le bilan humain, matériel et politique.",
+   "steps": [
+    "Bilan humain : environ 10 millions de soldats morts, et des millions de blessés.",
+    "Bilan matériel : villes, usines et champs détruits, et des pays endettés.",
+    "Le traité de Versailles (28 juin 1919) punit l’Allemagne : territoires perdus, armée réduite, réparations.",
+    "La Société des Nations (SDN) est créée pour garder la paix. Les colonies allemandes passent sous mandat."
+   ],
+   "example": {
+    "question": "Qui administre une grande partie du Cameroun après 1919 ?",
+    "steps": [
+     "L’Allemagne perd ses colonies.",
+     "La SDN confie des mandats."
+    ],
+    "answer": "La France"
+   },
+   "hint": "Range chaque conséquence : humaine, matérielle, politique.",
+   "questions": [
+    {
+     "q": "Quel traité punit l’Allemagne en 1919 ?",
+     "choices": [
+      "le traité de Versailles",
+      "l’acte de Berlin",
+      "la charte de l’ONU",
+      "le traité de Rome"
+     ],
+     "answer": 0,
+     "because": "Il est signé le 28 juin 1919."
+    },
+    {
+     "q": "À quoi devait servir la SDN ?",
+     "choices": [
+      "à organiser le commerce des colonies",
+      "à fabriquer des armes",
+      "à garder la paix entre les pays",
+      "à diriger l’Allemagne"
+     ],
+     "answer": 2,
+     "because": "Elle n’a pas réussi à empêcher la guerre suivante."
+    },
+    {
+     "q": "« Des villes et des usines sont détruites. » Quel type de conséquence ?",
+     "choices": [
+      "matérielle",
+      "humaine",
+      "religieuse",
+      "diplomatique"
+     ],
+     "answer": 0,
+     "because": "Il s’agit de biens, pas de personnes."
+    },
+    {
+     "q": "Que deviennent les colonies allemandes ?",
+     "choices": [
+      "des pays indépendants",
+      "des colonies russes",
+      "des territoires sous mandat",
+      "des provinces d’Italie"
+     ],
+     "answer": 2,
+     "because": "La SDN les confie surtout à la France et au Royaume-Uni."
+    },
+    {
+     "q": "Pourquoi le traité a-t-il créé de la colère en Allemagne ?",
+     "choices": [
+      "il était jugé trop dur et humiliant",
+      "il donnait trop de colonies",
+      "il supprimait les impôts",
+      "il était secret"
+     ],
+     "answer": 0,
+     "because": "Hitler s’est servi de cette colère."
+    }
+   ]
+  },
+  {
+   "id": "crise-1929",
+   "subject": "histoire",
+   "title": "La crise de 1929",
+   "goal": "Expliquer les causes, les effets et les solutions.",
+   "steps": [
+    "Causes : on produit trop, et on joue en Bourse avec de l’argent emprunté.",
+    "Le jeudi 24 octobre 1929, la Bourse de New York (Wall Street) s’effondre.",
+    "Effets : banques et usines ferment, prix et salaires baissent, le chômage explose. La crise gagne le monde, colonies comprises.",
+    "Solutions : aux États-Unis, Roosevelt lance le New Deal en 1933. En Allemagne, la misère aide les nazis."
+   ],
+   "example": {
+    "question": "Pourquoi les prix baissent-ils quand on produit trop ?",
+    "steps": [
+     "Il y a plus de produits que d’acheteurs."
+    ],
+    "answer": "Les vendeurs baissent les prix pour vendre"
+   },
+   "hint": "Suis la chaîne : Bourse → banques → usines → chômage.",
+   "questions": [
+    {
+     "q": "Dans quel pays la crise a-t-elle commencé ?",
+     "choices": [
+      "en Allemagne",
+      "aux États-Unis",
+      "au Japon",
+      "en Italie"
+     ],
+     "answer": 1,
+     "because": "Elle a commencé à la Bourse de New York."
+    },
+    {
+     "q": "Qu’est-ce que la surproduction ?",
+     "choices": [
+      "vendre plus cher que ses concurrents",
+      "produire moins que l’année d’avant",
+      "manquer d’ouvriers dans les usines",
+      "produire plus que ce que l’on peut vendre"
+     ],
+     "answer": 3,
+     "because": "Les stocks s’entassent et les prix tombent."
+    },
+    {
+     "q": "Comment s’appelle la politique de Roosevelt contre la crise ?",
+     "choices": [
+      "le plan Marshall",
+      "le New Deal",
+      "la détente",
+      "l’apaisement"
+     ],
+     "answer": 1,
+     "because": "L’État finance de grands travaux pour donner des emplois."
+    },
+    {
+     "q": "Quel effet politique la crise a-t-elle eu en Allemagne ?",
+     "choices": [
+      "elle a renforcé la démocratie",
+      "elle a rendu ses colonies au pays",
+      "elle a mis fin au traité de Versailles",
+      "elle a aidé Hitler à arriver au pouvoir"
+     ],
+     "answer": 3,
+     "because": "Les chômeurs ont cru à ses promesses. Il devient chancelier en 1933."
+    },
+    {
+     "q": "Pourquoi les colonies ont-elles souffert aussi ?",
+     "choices": [
+      "elles avaient trop d’usines modernes",
+      "on achetait leurs produits beaucoup moins cher",
+      "leurs habitants jouaient en Bourse",
+      "elles ne vendaient rien à l’étranger"
+     ],
+     "answer": 1,
+     "because": "Le prix du caoutchouc, du bois et du coton s’est effondré."
+    }
+   ]
+  },
+  {
+   "id": "guerre-2-causes",
+   "subject": "histoire",
+   "title": "Les causes de la Deuxième Guerre mondiale",
+   "goal": "Expliquer la marche vers la guerre.",
+   "steps": [
+    "Hitler rejette le traité de Versailles : il réarme et annexe des territoires.",
+    "L’Italie attaque l’Éthiopie en 1935. Le Japon attaque la Chine en 1937.",
+    "La France et le Royaume-Uni laissent faire à Munich en 1938 : c’est la politique d’apaisement.",
+    "Cause immédiate : l’Allemagne envahit la Pologne le 1er septembre 1939."
+   ],
+   "example": {
+    "question": "Pourquoi dit-on que la SDN a été impuissante ?",
+    "steps": [
+     "Elle a condamné des agressions.",
+     "Elle n’avait pas d’armée."
+    ],
+    "answer": "Elle n’a pas pu arrêter les agresseurs"
+   },
+   "hint": "Qui attaque ? Qui laisse faire ?",
+   "questions": [
+    {
+     "q": "Quel événement déclenche la guerre en Europe ?",
+     "choices": [
+      "l’attentat de Sarajevo",
+      "la bataille de Verdun",
+      "l’invasion de la Pologne",
+      "la crise de Cuba"
+     ],
+     "answer": 2,
+     "because": "Le 3 septembre 1939, le Royaume-Uni et la France déclarent la guerre."
+    },
+    {
+     "q": "Quel pays africain l’Italie attaque-t-elle en 1935 ?",
+     "choices": [
+      "l’Éthiopie",
+      "le Ghana",
+      "le Tchad",
+      "le Kenya"
+     ],
+     "answer": 0,
+     "because": "La SDN n’a pas su la protéger."
+    },
+    {
+     "q": "Qu’est-ce que la politique d’apaisement ?",
+     "choices": [
+      "attaquer le premier",
+      "fermer les usines d’armes",
+      "céder à Hitler pour éviter la guerre",
+      "aider la Pologne à se défendre"
+     ],
+     "answer": 2,
+     "because": "À Munich, en 1938, on lui abandonne une partie de la Tchécoslovaquie."
+    },
+    {
+     "q": "Quels pays forment l’Axe ?",
+     "choices": [
+      "l’Allemagne, l’Italie et le Japon",
+      "la France, l’URSS et l’Italie",
+      "les États-Unis et le Japon",
+      "l’Allemagne et la Pologne"
+     ],
+     "answer": 0,
+     "because": "Leurs ennemis sont les Alliés."
+    }
+   ]
+  },
+  {
+   "id": "guerre-2-etapes",
+   "subject": "histoire",
+   "title": "La Deuxième Guerre mondiale, 1939-1945",
+   "goal": "Raconter les étapes et le rôle de Brazzaville.",
+   "steps": [
+    "1939-1941 : l’Allemagne gagne vite. La France est battue en juin 1940.",
+    "1941 : l’URSS est envahie en juin. Le Japon attaque Pearl Harbor en décembre, et les États-Unis entrent en guerre.",
+    "1942-1943 : le tournant, avec Stalingrad et l’Afrique du Nord.",
+    "1944-1945 : débarquement du 6 juin 1944. L’Allemagne capitule le 8 mai 1945, le Japon le 2 septembre 1945.",
+    "Brazzaville devient en 1940 la capitale de la France libre du général de Gaulle."
+   ],
+   "example": {
+    "question": "Quel événement fait entrer les États-Unis dans la guerre ?",
+    "steps": [
+     "En décembre 1941, le Japon attaque leur flotte."
+    ],
+    "answer": "L’attaque de Pearl Harbor"
+   },
+   "hint": "Trois temps : victoires de l’Axe, tournant, victoire des Alliés.",
+   "questions": [
+    {
+     "q": "Quelle ville africaine fut la capitale de la France libre ?",
+     "choices": [
+      "Dakar",
+      "Lomé",
+      "Tunis",
+      "Brazzaville"
+     ],
+     "answer": 3,
+     "because": "L’AEF a rejoint de Gaulle en août 1940."
+    },
+    {
+     "q": "Quand l’Allemagne capitule-t-elle ?",
+     "choices": [
+      "le 11 novembre 1918",
+      "le 8 mai 1945",
+      "le 6 juin 1944",
+      "le 1er septembre 1939"
+     ],
+     "answer": 1,
+     "because": "C’est la fin de la guerre en Europe."
+    },
+    {
+     "q": "Quelle bataille gagnée par l’URSS marque un tournant ?",
+     "choices": [
+      "Verdun",
+      "la Marne",
+      "Diên Biên Phu",
+      "Stalingrad"
+     ],
+     "answer": 3,
+     "because": "Elle s’achève en février 1943."
+    },
+    {
+     "q": "Sur quelles villes les bombes atomiques sont-elles tombées en août 1945 ?",
+     "choices": [
+      "Tokyo et Pékin",
+      "Hiroshima et Nagasaki",
+      "Berlin et Rome",
+      "Séoul et Osaka"
+     ],
+     "answer": 1,
+     "because": "Le Japon capitule peu après."
+    },
+    {
+     "q": "Où les Alliés débarquent-ils le 6 juin 1944 ?",
+     "choices": [
+      "en Sicile",
+      "au Japon",
+      "au Cameroun",
+      "en Normandie"
+     ],
+     "answer": 3,
+     "because": "Cette région se trouve dans le nord-ouest de la France."
+    }
+   ]
+  },
+  {
+   "id": "guerre-2-bilan",
+   "subject": "histoire",
+   "title": "Les conséquences de la Deuxième Guerre mondiale",
+   "goal": "Expliquer un monde transformé.",
+   "steps": [
+    "Bilan humain : plus de 50 millions de morts, surtout des civils.",
+    "Les nazis ont assassiné environ 6 millions de Juifs. C’est un génocide, la Shoah. Ils ont aussi tué des Tsiganes.",
+    "L’Europe est ruinée. Les États-Unis et l’URSS deviennent les deux grandes puissances.",
+    "Les peuples colonisés, qui ont aidé à la victoire, réclament la liberté. L’ONU est créée."
+   ],
+   "example": {
+    "question": "Pourquoi la guerre a-t-elle aidé les nationalismes africains ?",
+    "steps": [
+     "Des Africains se sont battus pour la liberté de l’Europe.",
+     "Ils la demandent pour eux."
+    ],
+    "answer": "Ils réclament la même liberté"
+   },
+   "hint": "Compare le monde d’avant et celui d’après.",
+   "questions": [
+    {
+     "q": "Comment appelle-t-on le fait de vouloir détruire tout un peuple ?",
+     "choices": [
+      "un génocide",
+      "un armistice",
+      "un mandat",
+      "un blocus"
+     ],
+     "answer": 0,
+     "because": "Les nazis l’ont organisé contre les Juifs et les Tsiganes."
+    },
+    {
+     "q": "Quelles sont les deux grandes puissances après 1945 ?",
+     "choices": [
+      "la France et l’Italie",
+      "le Japon et l’Allemagne",
+      "les États-Unis et l’URSS",
+      "la Chine et l’Inde"
+     ],
+     "answer": 2,
+     "because": "L’Europe, ruinée, passe au second plan."
+    },
+    {
+     "q": "Quelle conférence de 1945 crée l’ONU ?",
+     "choices": [
+      "San Francisco",
+      "Versailles",
+      "Munich",
+      "Bandung"
+     ],
+     "answer": 0,
+     "because": "Yalta et Potsdam ont réglé d’autres questions."
+    },
+    {
+     "q": "Quel effet la guerre a-t-elle eu dans les colonies ?",
+     "choices": [
+      "les empires se sont agrandis",
+      "le travail a disparu",
+      "les nationalismes se sont renforcés",
+      "la SDN a pris le pouvoir"
+     ],
+     "answer": 2,
+     "because": "L’idée d’indépendance a grandi."
+    },
+    {
+     "q": "Quel type de conséquence est la création de l’ONU ?",
+     "choices": [
+      "politique et diplomatique",
+      "humaine et sociale",
+      "matérielle et financière",
+      "scientifique et technique"
+     ],
+     "answer": 0,
+     "because": "Elle concerne les relations entre États."
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "subject": "histoire",
+   "title": "L’Organisation des Nations unies",
+   "goal": "Connaître les buts, les organes et les limites de l’ONU.",
+   "steps": [
+    "La Charte est signée à San Francisco le 26 juin 1945. L’ONU naît le 24 octobre 1945. Son siège est à New York.",
+    "Buts : maintenir la paix, faire respecter les droits, aider les pays à coopérer.",
+    "À l’Assemblée générale, chaque État a une voix.",
+    "Le Conseil de sécurité a 15 membres. Cinq sont permanents et ont un droit de veto : Chine, États-Unis, France, Royaume-Uni, Russie.",
+    "Institutions liées à l’ONU : OMS (santé), UNESCO (éducation), FAO (alimentation), UNICEF (enfance)."
+   ],
+   "example": {
+    "question": "Un membre permanent vote non au Conseil de sécurité. Que se passe-t-il ?",
+    "steps": [
+     "Il utilise son veto."
+    ],
+    "answer": "La décision est bloquée"
+   },
+   "hint": "Un sigle = un métier : santé, école, nourriture, enfance.",
+   "questions": [
+    {
+     "q": "Combien de membres permanents compte le Conseil de sécurité ?",
+     "choices": [
+      "10",
+      "5",
+      "15",
+      "193"
+     ],
+     "answer": 1,
+     "because": "Chine, États-Unis, France, Royaume-Uni et Russie."
+    },
+    {
+     "q": "Quelle institution s’occupe de la santé dans le monde ?",
+     "choices": [
+      "la FAO",
+      "l’UNESCO",
+      "le FMI",
+      "l’OMS"
+     ],
+     "answer": 3,
+     "because": "OMS : Organisation mondiale de la santé."
+    },
+    {
+     "q": "Quelle institution s’occupe de l’alimentation et de l’agriculture ?",
+     "choices": [
+      "l’UNICEF",
+      "la FAO",
+      "l’OMS",
+      "la CIJ"
+     ],
+     "answer": 1,
+     "because": "Elle aide à lutter contre la faim."
+    },
+    {
+     "q": "Que permet le droit de veto ?",
+     "choices": [
+      "envoyer seul une armée de l’ONU",
+      "exclure un pays de l’Assemblée générale",
+      "nommer les présidents des pays membres",
+      "bloquer une décision du Conseil de sécurité"
+     ],
+     "answer": 3,
+     "because": "Un seul « non » d’un membre permanent suffit."
+    },
+    {
+     "q": "Quel organe réunit tous les États, avec une voix chacun ?",
+     "choices": [
+      "le Conseil de sécurité",
+      "l’Assemblée générale",
+      "le Secrétariat",
+      "la Cour internationale de justice"
+     ],
+     "answer": 1,
+     "because": "Petits et grands pays y ont la même voix."
+    }
+   ]
+  },
+  {
+   "id": "decolonisation-af",
+   "subject": "histoire",
+   "title": "La décolonisation de l’Afrique noire française",
+   "goal": "Suivre les étapes de 1944 à 1960.",
+   "steps": [
+    "1944 : à la conférence de Brazzaville, de Gaulle promet des réformes, mais pas l’indépendance.",
+    "1946 : l’Union française remplace l’empire. Les Africains élisent des députés.",
+    "1956 : la loi-cadre donne à chaque territoire un gouvernement local.",
+    "1958 : référendum sur la Communauté. La Guinée vote non et devient aussitôt indépendante.",
+    "1960 : l’« année de l’Afrique ». La plupart des colonies françaises deviennent indépendantes."
+   ],
+   "example": {
+    "question": "Classe : loi-cadre, conférence de Brazzaville, référendum.",
+    "steps": [
+     "Conférence : 1944. Loi-cadre : 1956. Référendum : 1958."
+    ],
+    "answer": "Conférence, loi-cadre, référendum"
+   },
+   "hint": "Une étape tous les deux à dix ans : 1944, 1946, 1956, 1958, 1960.",
+   "questions": [
+    {
+     "q": "En quelle année a lieu la conférence de Brazzaville ?",
+     "choices": [
+      "1958",
+      "1960",
+      "1944",
+      "1930"
+     ],
+     "answer": 2,
+     "because": "Elle se tient avant la fin de la guerre."
+    },
+    {
+     "q": "Quel pays a voté non au référendum de 1958 ?",
+     "choices": [
+      "la Guinée",
+      "le Gabon",
+      "le Congo",
+      "le Sénégal"
+     ],
+     "answer": 0,
+     "because": "Sékou Touré la dirigeait."
+    },
+    {
+     "q": "Que donne la loi-cadre de 1956 ?",
+     "choices": [
+      "l’indépendance immédiate de l’AEF",
+      "une armée commune à toute l’Afrique",
+      "un gouvernement local dans chaque territoire",
+      "une monnaie propre à chaque territoire"
+     ],
+     "answer": 2,
+     "because": "C’est une autonomie partielle."
+    },
+    {
+     "q": "Pourquoi appelle-t-on 1960 l’« année de l’Afrique » ?",
+     "choices": [
+      "de nombreux pays deviennent indépendants",
+      "l’OUA naît cette année-là",
+      "l’AEF est créée cette année-là",
+      "l’Afrique entre à l’ONU d’un seul bloc"
+     ],
+     "answer": 0,
+     "because": "17 pays d’Afrique deviennent indépendants cette année-là."
+    },
+    {
+     "q": "La conférence de Brazzaville a-t-elle promis l’indépendance ?",
+     "choices": [
+      "oui, dès 1945",
+      "oui, pour le Congo seul",
+      "non, seulement des réformes",
+      "oui, pour toute l’Afrique"
+     ],
+     "answer": 2,
+     "because": "Elle a tout de même ouvert la voie aux changements."
+    }
+   ]
+  },
+  {
+   "id": "independance-congo",
+   "subject": "histoire",
+   "title": "L’indépendance du Congo",
+   "goal": "Raconter la marche du Moyen-Congo vers l’indépendance.",
+   "steps": [
+    "Le nationalisme naît avec l’Amicale de Matsoua et des Églises africaines, comme le kimbanguisme.",
+    "Trois grands partis après 1946 : le PPC de Jean-Félix Tchicaya, le MSA de Jacques Opangault et l’UDDIA de Fulbert Youlou.",
+    "La République du Congo est proclamée le 28 novembre 1958, dans la Communauté.",
+    "L’indépendance est proclamée le 15 août 1960. Fulbert Youlou est le premier président."
+   ],
+   "example": {
+    "question": "Que fête le Congo chaque 15 août ?",
+    "steps": [
+     "C’est la date de 1960."
+    ],
+    "answer": "Son indépendance"
+   },
+   "hint": "République en 1958, indépendance en 1960.",
+   "questions": [
+    {
+     "q": "Quand le Congo devient-il indépendant ?",
+     "choices": [
+      "le 28 novembre 1958",
+      "le 30 juin 1960",
+      "le 11 novembre 1918",
+      "le 15 août 1960"
+     ],
+     "answer": 3,
+     "because": "Le 30 juin 1960 est la date du Congo belge."
+    },
+    {
+     "q": "Qui est le premier président du Congo ?",
+     "choices": [
+      "André Matsoua",
+      "Fulbert Youlou",
+      "Jacques Opangault",
+      "Jean-Félix Tchicaya"
+     ],
+     "answer": 1,
+     "because": "C’était un abbé et le chef de l’UDDIA."
+    },
+    {
+     "q": "Que se passe-t-il le 28 novembre 1958 ?",
+     "choices": [
+      "le chemin de fer Congo-Océan est inauguré",
+      "l’Afrique équatoriale française est créée",
+      "l’indépendance du Congo est proclamée",
+      "la République du Congo est proclamée"
+     ],
+     "answer": 3,
+     "because": "Le pays est autonome, mais pas encore indépendant."
+    },
+    {
+     "q": "Qui dirigeait le MSA ?",
+     "choices": [
+      "Fulbert Youlou",
+      "Jacques Opangault",
+      "Simon Kimbangu",
+      "Charles de Gaulle"
+     ],
+     "answer": 1,
+     "because": "MSA : Mouvement socialiste africain."
+    },
+    {
+     "q": "Quel rôle ont joué les Églises africaines comme le kimbanguisme ?",
+     "choices": [
+      "elles ont dirigé les travaux du CFCO",
+      "elles ont écrit la loi-cadre de 1956",
+      "elles ont aidé à lever les impôts",
+      "elles ont nourri la résistance aux colons"
+     ],
+     "answer": 3,
+     "because": "La foi servait aussi à refuser la domination."
+    }
+   ]
+  },
+  {
+   "id": "union-africaine",
+   "subject": "histoire",
+   "title": "De l’OUA à l’Union africaine",
+   "goal": "Expliquer comment l’Afrique s’unit.",
+   "steps": [
+    "L’Organisation de l’unité africaine (OUA) naît à Addis-Abeba le 25 mai 1963.",
+    "Ses buts : unir les pays, finir la décolonisation, lutter contre l’apartheid.",
+    "L’Union africaine (UA) la remplace en 2002. Son siège reste à Addis-Abeba, en Éthiopie.",
+    "L’UA veut la paix, le développement et le commerce entre pays africains."
+   ],
+   "example": {
+    "question": "Pourquoi fête-t-on la Journée de l’Afrique le 25 mai ?",
+    "steps": [
+     "C’est la date de naissance de l’OUA."
+    ],
+    "answer": "En souvenir de 1963"
+   },
+   "hint": "Deux noms, une même ville : Addis-Abeba.",
+   "questions": [
+    {
+     "q": "En quelle année l’OUA est-elle créée ?",
+     "choices": [
+      "1963",
+      "1945",
+      "1960",
+      "2002"
+     ],
+     "answer": 0,
+     "because": "Le 25 mai 1963."
+    },
+    {
+     "q": "Dans quelle ville se trouve le siège de l’Union africaine ?",
+     "choices": [
+      "Brazzaville",
+      "Le Caire",
+      "Addis-Abeba",
+      "Dakar"
+     ],
+     "answer": 2,
+     "because": "C’est la capitale de l’Éthiopie."
+    },
+    {
+     "q": "Quelle organisation a remplacé l’OUA en 2002 ?",
+     "choices": [
+      "l’Union africaine",
+      "l’Union française",
+      "la Ligue arabe",
+      "la Société des Nations"
+     ],
+     "answer": 0,
+     "because": "Elle veut aller plus loin dans l’intégration."
+    },
+    {
+     "q": "Qu’était l’apartheid, que l’OUA combattait ?",
+     "choices": [
+      "un impôt colonial au Moyen-Congo",
+      "une guerre civile en Asie du Sud-Est",
+      "la séparation raciale en Afrique du Sud",
+      "un accord de commerce avec l’Europe"
+     ],
+     "answer": 2,
+     "because": "Il a pris fin au début des années 1990."
+    },
+    {
+     "q": "À quoi sert l’intégration africaine ?",
+     "choices": [
+      "à coopérer et à commercer plus facilement",
+      "à revenir au temps des colonies",
+      "à fermer les frontières entre voisins",
+      "à imposer une seule langue au continent"
+     ],
+     "answer": 0,
+     "because": "Ensemble, les pays pèsent davantage dans le monde."
+    }
+   ]
+  },
+  {
+   "id": "document-histoire",
+   "subject": "histoire",
+   "title": "Étudier un document d’histoire",
+   "goal": "Présenter et expliquer un texte, une carte ou une photo.",
+   "steps": [
+    "Présente : la nature, l’auteur, la date, le sujet.",
+    "Situe : que se passe-t-il à cette date ?",
+    "Explique les idées importantes, avec ce que tu as appris en classe.",
+    "Donne l’intérêt du document : que nous apprend-il ? Que ne dit-il pas ?"
+   ],
+   "example": {
+    "question": "Une affiche de 1915 demande des soldats. Quelle est sa nature ?",
+    "steps": [
+     "Nature = le type de document."
+    ],
+    "answer": "Une affiche de propagande"
+   },
+   "hint": "Nature, auteur, date, sujet : dans cet ordre.",
+   "questions": [
+    {
+     "q": "Que veut dire « nature du document » ?",
+     "choices": [
+      "le paysage que l’on voit dessiné",
+      "le type : lettre, carte, photo, loi",
+      "la couleur et l’âge du papier",
+      "le sujet principal du document"
+     ],
+     "answer": 1,
+     "because": "On la donne en premier."
+    },
+    {
+     "q": "Pourquoi faut-il regarder qui est l’auteur ?",
+     "choices": [
+      "pour copier son style",
+      "pour changer la date",
+      "cela ne sert à rien",
+      "il peut avoir un parti pris"
+     ],
+     "answer": 3,
+     "because": "Un gouverneur et un ouvrier du CFCO ne racontent pas la même chose."
+    },
+    {
+     "q": "Une lettre d’un porteur date de 1916. Quel contexte ?",
+     "choices": [
+      "l’indépendance du Congo",
+      "la Première Guerre mondiale",
+      "la crise de 1929",
+      "la création de l’UA"
+     ],
+     "answer": 1,
+     "because": "1916 se trouve entre 1914 et 1918."
+    },
+    {
+     "q": "Sur une frise, quel événement place-t-on entre 1929 et 1945 ?",
+     "choices": [
+      "la création de l’AEF",
+      "la création de l’OUA",
+      "l’indépendance du Congo",
+      "l’invasion de la Pologne"
+     ],
+     "answer": 3,
+     "because": "Elle a lieu en 1939."
+    }
+   ]
+  },
+  {
+   "id": "present",
+   "subject": "anglais",
+   "title": "Présent simple ou continu",
+   "goal": "Choisir entre « I play » et « I am playing ».",
+   "steps": [
+    "Présent simple : une habitude ou une vérité. « She sells fish every day. »",
+    "À he, she, it, le verbe prend -s.",
+    "Présent continu (am, is, are + -ing) : maintenant. « She is selling fish now. »",
+    "Mots indices : every day, always, often → simple. Now, at the moment, look! → continu."
+   ],
+   "example": {
+    "question": "Look! The boat (come).",
+    "steps": [
+     "« Look! » montre que cela se passe maintenant.",
+     "Il faut is + verbe en -ing."
+    ],
+    "answer": "Look! The boat is coming."
+   },
+   "hint": "Cherche le mot qui donne le moment.",
+   "questions": [
+    {
+     "q": "My mother ___ to the market every Saturday.",
+     "choices": [
+      "go",
+      "is going",
+      "goes",
+      "going"
+     ],
+     "answer": 2,
+     "because": "« Every Saturday » = habitude. Avec « my mother » (she), le verbe prend -s ou -es."
+    },
+    {
+     "q": "Be quiet! The baby ___ .",
+     "choices": [
+      "is sleeping",
+      "sleeps",
+      "sleep",
+      "slept"
+     ],
+     "answer": 0,
+     "because": "« Be quiet! » montre que cela se passe maintenant."
+    },
+    {
+     "q": "Water ___ at 100 degrees.",
+     "choices": [
+      "is boiling",
+      "boil",
+      "boils",
+      "boiling"
+     ],
+     "answer": 2,
+     "because": "Une vérité générale se met au présent simple."
+    },
+    {
+     "q": "___ you like football?",
+     "choices": [
+      "Do",
+      "Does",
+      "Are",
+      "Is"
+     ],
+     "answer": 0,
+     "because": "Au présent simple, la question avec « you » commence par « Do »."
+    },
+    {
+     "q": "He ___ eat meat.",
+     "choices": [
+      "don’t",
+      "isn’t",
+      "doesn’t",
+      "aren’t"
+     ],
+     "answer": 2,
+     "because": "Avec he, she, it, la négation est « doesn’t » + verbe sans -s."
+    }
+   ]
+  },
+  {
+   "id": "past-simple",
+   "subject": "anglais",
+   "title": "Le prétérit (past simple)",
+   "goal": "Raconter une action finie.",
+   "steps": [
+    "On l’emploie avec yesterday, last week, in 2019, two days ago.",
+    "Verbes réguliers : on ajoute -ed. « play → played ».",
+    "Verbes irréguliers : à apprendre. go → went, see → saw, buy → bought, eat → ate.",
+    "Question et négation : did, et le verbe reprend sa forme de base. « Did you see? I didn’t see. »"
+   ],
+   "example": {
+    "question": "We (go) to Pointe-Noire last year.",
+    "steps": [
+     "« Last year » : l’action est finie.",
+     "go est irrégulier."
+    ],
+    "answer": "We went to Pointe-Noire last year."
+   },
+   "hint": "Après « did », le verbe ne change pas.",
+   "questions": [
+    {
+     "q": "Yesterday I ___ a letter from my uncle.",
+     "choices": [
+      "receive",
+      "am receiving",
+      "have receive",
+      "received"
+     ],
+     "answer": 3,
+     "because": "« Yesterday » demande le prétérit. Receive est régulier."
+    },
+    {
+     "q": "She ___ a new dress two days ago.",
+     "choices": [
+      "buyed",
+      "bought",
+      "buys",
+      "buy"
+     ],
+     "answer": 1,
+     "because": "Buy est irrégulier : buy, bought, bought."
+    },
+    {
+     "q": "Did you ___ the match last night?",
+     "choices": [
+      "saw",
+      "seen",
+      "seeing",
+      "see"
+     ],
+     "answer": 3,
+     "because": "Après « did », on garde la forme de base."
+    },
+    {
+     "q": "We ___ go to school yesterday. It was Sunday.",
+     "choices": [
+      "don’t",
+      "didn’t",
+      "weren’t",
+      "aren’t"
+     ],
+     "answer": 1,
+     "because": "La négation au passé est « didn’t » + verbe."
+    },
+    {
+     "q": "What is the past simple of “eat”?",
+     "choices": [
+      "eated",
+      "eaten",
+      "eats",
+      "ate"
+     ],
+     "answer": 3,
+     "because": "Eat, ate, eaten."
+    }
+   ]
+  },
+  {
+   "id": "since-for-ago",
+   "subject": "anglais",
+   "title": "Since, for et ago",
+   "goal": "Dire depuis quand ou il y a combien de temps.",
+   "steps": [
+    "For + une durée : for two years.",
+    "Since + un point de départ : since 2020, since Monday.",
+    "Avec une action qui continue : have ou has + participe passé. « I have lived here for ten years. »",
+    "Une durée + ago = il y a. Avec le prétérit : « I arrived two hours ago. »"
+   ],
+   "example": {
+    "question": "I have known her ___ 2021. (since / for)",
+    "steps": [
+     "2021 est un point de départ."
+    ],
+    "answer": "since"
+   },
+   "hint": "Durée ou point de départ ?",
+   "questions": [
+    {
+     "q": "They have lived in Dolisie ___ five years.",
+     "choices": [
+      "for",
+      "since",
+      "ago",
+      "during"
+     ],
+     "answer": 0,
+     "because": "« Five years » est une durée."
+    },
+    {
+     "q": "He has been ill ___ Monday.",
+     "choices": [
+      "for",
+      "ago",
+      "since",
+      "while"
+     ],
+     "answer": 2,
+     "because": "« Monday » est un point de départ."
+    },
+    {
+     "q": "The train left ten minutes ___ .",
+     "choices": [
+      "ago",
+      "since",
+      "for",
+      "before"
+     ],
+     "answer": 0,
+     "because": "« Ten minutes ago » veut dire « il y a dix minutes »."
+    },
+    {
+     "q": "She ___ here since 2019.",
+     "choices": [
+      "works",
+      "is working",
+      "has worked",
+      "work"
+     ],
+     "answer": 2,
+     "because": "L’action a commencé en 2019 et continue : has + participe passé."
+    },
+    {
+     "q": "I ___ my homework. Can I go out now?",
+     "choices": [
+      "have finished",
+      "finish",
+      "am finishing",
+      "has finished"
+     ],
+     "answer": 0,
+     "because": "Le résultat compte maintenant : present perfect. Avec I : have."
+    }
+   ]
+  },
+  {
+   "id": "future-plans",
+   "subject": "anglais",
+   "title": "Parler du futur",
+   "goal": "Utiliser will, be going to et if.",
+   "steps": [
+    "Will + verbe : une décision ou une prévision. « It will rain. »",
+    "Am, is, are + going to + verbe : un projet. « I am going to study medicine. »",
+    "If + présent, puis will : « If it rains, we will stay at home. »",
+    "Jamais « will » juste après « if » dans ces phrases."
+   ],
+   "example": {
+    "question": "If you (work) hard, you will pass.",
+    "steps": [
+     "Après « if », on met le présent."
+    ],
+    "answer": "If you work hard, you will pass."
+   },
+   "hint": "Projet, prévision ou condition ?",
+   "questions": [
+    {
+     "q": "If I pass my exam, I ___ to the lycée.",
+     "choices": [
+      "went",
+      "will go",
+      "gone",
+      "going"
+     ],
+     "answer": 1,
+     "because": "If + présent, puis will + verbe."
+    },
+    {
+     "q": "She has bought the bricks. She ___ build a house.",
+     "choices": [
+      "is going",
+      "go to",
+      "will to",
+      "is going to"
+     ],
+     "answer": 3,
+     "because": "C’est un projet déjà préparé : be going to + verbe."
+    },
+    {
+     "q": "If it ___ tomorrow, we won’t play.",
+     "choices": [
+      "will rain",
+      "rains",
+      "rained",
+      "raining"
+     ],
+     "answer": 1,
+     "because": "Après « if », on met le présent."
+    },
+    {
+     "q": "What does “won’t” mean?",
+     "choices": [
+      "want",
+      "was not",
+      "would not",
+      "will not"
+     ],
+     "answer": 3,
+     "because": "« Won’t » est la forme courte de « will not »."
+    },
+    {
+     "q": "I want ___ a nurse.",
+     "choices": [
+      "be",
+      "to be",
+      "being",
+      "to being"
+     ],
+     "answer": 1,
+     "because": "Want + to + verbe."
+    }
+   ]
+  },
+  {
+   "id": "comparatives",
+   "subject": "anglais",
+   "title": "Comparer",
+   "goal": "Former les comparatifs et les superlatifs.",
+   "steps": [
+    "Adjectif court : -er than. « The Congo is longer than the Niari. »",
+    "Adjectif long : more … than. « more expensive than ».",
+    "Égalité : as … as. Infériorité : less … than.",
+    "Superlatif : the …-est ou the most … .",
+    "Irréguliers : good → better → the best ; bad → worse → the worst."
+   ],
+   "example": {
+    "question": "A plane is (fast) than a train.",
+    "steps": [
+     "« Fast » est court : on ajoute -er."
+    ],
+    "answer": "A plane is faster than a train."
+   },
+   "hint": "Compte les syllabes de l’adjectif.",
+   "questions": [
+    {
+     "q": "Brazzaville is ___ than Dolisie.",
+     "choices": [
+      "more big",
+      "biggest",
+      "bigger",
+      "as big"
+     ],
+     "answer": 2,
+     "because": "Adjectif court : big → bigger, avec deux g."
+    },
+    {
+     "q": "This book is ___ than that one.",
+     "choices": [
+      "more interesting",
+      "interestinger",
+      "most interesting",
+      "as interesting"
+     ],
+     "answer": 0,
+     "because": "« Interesting » est long : more … than."
+    },
+    {
+     "q": "My sister is as ___ as my brother.",
+     "choices": [
+      "taller",
+      "tallest",
+      "tall",
+      "more tall"
+     ],
+     "answer": 2,
+     "because": "Entre « as » et « as », l’adjectif ne change pas."
+    },
+    {
+     "q": "She is the ___ student in the class.",
+     "choices": [
+      "best",
+      "better",
+      "goodest",
+      "most good"
+     ],
+     "answer": 0,
+     "because": "Good, better, the best."
+    },
+    {
+     "q": "Malaria is ___ than a cold.",
+     "choices": [
+      "badder",
+      "worst",
+      "worse",
+      "more bad"
+     ],
+     "answer": 2,
+     "because": "Bad, worse, the worst."
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "subject": "anglais",
+   "title": "La voix passive",
+   "goal": "Passer de l’actif au passif.",
+   "steps": [
+    "Actif : le sujet fait l’action. « People speak French. »",
+    "Passif : le sujet subit l’action. « French is spoken. »",
+    "Formule : be (au bon temps) + participe passé.",
+    "On dit qui fait l’action avec « by »."
+   ],
+   "example": {
+    "question": "The teacher corrects the exercises. (passive)",
+    "steps": [
+     "Le complément « the exercises » devient sujet.",
+     "Présent, pluriel : are + corrected."
+    ],
+    "answer": "The exercises are corrected by the teacher."
+   },
+   "hint": "Be se met au même temps que le verbe actif.",
+   "questions": [
+    {
+     "q": "Lingala ___ in Congo.",
+     "choices": [
+      "is speaking",
+      "speaks",
+      "is spoke",
+      "is spoken"
+     ],
+     "answer": 3,
+     "because": "Be + participe passé : speak, spoke, spoken."
+    },
+    {
+     "q": "The railway ___ in 1934.",
+     "choices": [
+      "finished by",
+      "was finished",
+      "is finished",
+      "was finishing"
+     ],
+     "answer": 1,
+     "because": "Action passée et passive : was + participe passé."
+    },
+    {
+     "q": "“Marie wrote this letter.” Which passive sentence is right?",
+     "choices": [
+      "This letter is written by Marie.",
+      "This letter wrote Marie.",
+      "Marie was written by this letter.",
+      "This letter was written by Marie."
+     ],
+     "answer": 3,
+     "because": "« Wrote » est au passé : was written."
+    },
+    {
+     "q": "The houses were destroyed ___ the storm.",
+     "choices": [
+      "with",
+      "by",
+      "from",
+      "at"
+     ],
+     "answer": 1,
+     "because": "« By » introduit ce qui fait l’action."
+    },
+    {
+     "q": "Which sentence is active?",
+     "choices": [
+      "Cassava is grown.",
+      "Fish is sold here.",
+      "The road was built in 2010.",
+      "Farmers grow cassava."
+     ],
+     "answer": 3,
+     "because": "Le sujet « farmers » fait l’action."
+    }
+   ]
+  },
+  {
+   "id": "reported",
+   "subject": "anglais",
+   "title": "Le discours indirect",
+   "goal": "Rapporter les paroles de quelqu’un.",
+   "steps": [
+    "Direct : Paul said, “I am tired.”",
+    "Indirect : Paul said that he was tired.",
+    "Après « said », le présent devient passé, et will devient would.",
+    "Les pronoms changent : I → he ou she. Les mots de temps aussi : tomorrow → the next day."
+   ],
+   "example": {
+    "question": "She said, “I like music.” → She said that she ___ music.",
+    "steps": [
+     "« Like » passe au prétérit."
+    ],
+    "answer": "liked"
+   },
+   "hint": "Recule le verbe d’un temps.",
+   "questions": [
+    {
+     "q": "He said, “I am ill.” → He said that he ___ ill.",
+     "choices": [
+      "was",
+      "is",
+      "were",
+      "be"
+     ],
+     "answer": 0,
+     "because": "« Am » devient « was »."
+    },
+    {
+     "q": "Anne said, “I will come.” → Anne said that she ___ come.",
+     "choices": [
+      "will",
+      "can",
+      "would",
+      "is"
+     ],
+     "answer": 2,
+     "because": "« Will » devient « would »."
+    },
+    {
+     "q": "They said, “We play football.” → They said that ___ football.",
+     "choices": [
+      "they played",
+      "we played",
+      "they play",
+      "we play"
+     ],
+     "answer": 0,
+     "because": "We → they, et play → played."
+    },
+    {
+     "q": "The teacher said, “Open your books!” → The teacher told us ___ our books.",
+     "choices": [
+      "open",
+      "opened",
+      "to open",
+      "that open"
+     ],
+     "answer": 2,
+     "because": "Un ordre devient : told + personne + to + verbe."
+    }
+   ]
+  },
+  {
+   "id": "affixes",
+   "subject": "anglais",
+   "title": "Former des mots",
+   "goal": "Utiliser les préfixes et les suffixes.",
+   "steps": [
+    "Préfixes qui donnent le contraire : un- (unhappy), im- (impossible), dis- (dislike).",
+    "Verbe + -er = la personne : teach → teacher.",
+    "Adjectif + -ness = nom : kind → kindness. Adjectif + -ly = adverbe : slow → slowly.",
+    "-ful = plein de. -less = sans : careful, careless."
+   ],
+   "example": {
+    "question": "Someone who drives is a…",
+    "steps": [
+     "Drive + -r."
+    ],
+    "answer": "driver"
+   },
+   "hint": "Coupe le mot : préfixe, racine, suffixe.",
+   "questions": [
+    {
+     "q": "What is the opposite of “happy”?",
+     "choices": [
+      "dishappy",
+      "unhappy",
+      "imhappy",
+      "happiless"
+     ],
+     "answer": 1,
+     "because": "Le préfixe « un- » donne le contraire."
+    },
+    {
+     "q": "A person who farms is a ___ .",
+     "choices": [
+      "farming",
+      "farmness",
+      "farmly",
+      "farmer"
+     ],
+     "answer": 3,
+     "because": "Verbe + -er : la personne qui fait."
+    },
+    {
+     "q": "He speaks very ___ . (slow)",
+     "choices": [
+      "slow",
+      "slowly",
+      "slowness",
+      "slower"
+     ],
+     "answer": 1,
+     "because": "Avec un verbe, il faut un adverbe : -ly."
+    },
+    {
+     "q": "“Homeless” means…",
+     "choices": [
+      "with a big home",
+      "at home",
+      "near home",
+      "without a home"
+     ],
+     "answer": 3,
+     "because": "Le suffixe « -less » veut dire « sans »."
+    },
+    {
+     "q": "Thank you for your ___ . (kind)",
+     "choices": [
+      "kindly",
+      "kindness",
+      "kinder",
+      "unkind"
+     ],
+     "answer": 1,
+     "because": "Après « your », il faut un nom : -ness."
+    }
+   ]
+  },
+  {
+   "id": "synonyms",
+   "subject": "anglais",
+   "title": "Synonymes, contraires et faux amis",
+   "goal": "Enrichir ton vocabulaire et éviter les pièges.",
+   "steps": [
+    "Synonyme = même sens : big = large, begin = start.",
+    "Antonyme = sens contraire : rich ≠ poor, cheap ≠ expensive.",
+    "Faux ami : il ressemble au français, mais veut dire autre chose.",
+    "Library = bibliothèque (pas librairie). Actually = en fait. Sensible = raisonnable."
+   ],
+   "example": {
+    "question": "At the library, you (borrow / buy) books.",
+    "steps": [
+     "Library = bibliothèque, pas librairie.",
+     "On y emprunte les livres."
+    ],
+    "answer": "borrow"
+   },
+   "hint": "Le mot te rappelle un mot français ? Vérifie avec la phrase.",
+   "questions": [
+    {
+     "q": "Which word means the same as “begin”?",
+     "choices": [
+      "stop",
+      "bring",
+      "start",
+      "finish"
+     ],
+     "answer": 2,
+     "because": "Begin et start veulent dire « commencer »."
+    },
+    {
+     "q": "What is the opposite of “cheap”?",
+     "choices": [
+      "expensive",
+      "small",
+      "good",
+      "free"
+     ],
+     "answer": 0,
+     "because": "« Cheap » : pas cher. « Expensive » : cher."
+    },
+    {
+     "q": "In French, “library” is…",
+     "choices": [
+      "librairie",
+      "liberté",
+      "bibliothèque",
+      "livre"
+     ],
+     "answer": 2,
+     "because": "Une librairie se dit « bookshop »."
+    },
+    {
+     "q": "In French, “actually” is…",
+     "choices": [
+      "en fait",
+      "actuellement",
+      "activement",
+      "bientôt"
+     ],
+     "answer": 0,
+     "because": "« Actuellement » se dit « now » ou « at the moment »."
+    },
+    {
+     "q": "What is the opposite of “healthy”?",
+     "choices": [
+      "strong",
+      "rich",
+      "ill",
+      "tall"
+     ],
+     "answer": 2,
+     "because": "« Healthy » : en bonne santé. « Ill » : malade."
+    }
+   ]
+  },
+  {
+   "id": "pronouns",
+   "subject": "anglais",
+   "title": "Each other et myself",
+   "goal": "Employer les pronoms réfléchis et réciproques.",
+   "steps": [
+    "Réfléchi : l’action revient sur soi. myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.",
+    "Réciproque : l’un à l’autre. « They help each other. »",
+    "« By myself » veut dire « tout seul »."
+   ],
+   "example": {
+    "question": "She looked at ___ in the mirror.",
+    "steps": [
+     "« She » se regarde elle-même."
+    ],
+    "answer": "herself"
+   },
+   "hint": "Soi-même, ou l’un l’autre ?",
+   "questions": [
+    {
+     "q": "I cut ___ with a knife.",
+     "choices": [
+      "me self",
+      "himself",
+      "each other",
+      "myself"
+     ],
+     "answer": 3,
+     "because": "Avec I : myself."
+    },
+    {
+     "q": "Paul and Marie love ___ . (Paul loves Marie and Marie loves Paul.)",
+     "choices": [
+      "themself",
+      "each other",
+      "himself",
+      "ourselves"
+     ],
+     "answer": 1,
+     "because": "L’un aime l’autre : each other."
+    },
+    {
+     "q": "The children washed ___ .",
+     "choices": [
+      "theirself",
+      "himself",
+      "ourselves",
+      "themselves"
+     ],
+     "answer": 3,
+     "because": "The children = they : themselves."
+    },
+    {
+     "q": "“He did it by himself” means…",
+     "choices": [
+      "he did it badly",
+      "he did it alone",
+      "he did it twice",
+      "he did it for a friend"
+     ],
+     "answer": 1,
+     "because": "« By himself » : tout seul."
+    }
+   ]
+  },
+  {
+   "id": "conversation",
+   "subject": "anglais",
+   "title": "Dialoguer poliment",
+   "goal": "Demander, conseiller, donner son avis.",
+   "steps": [
+    "Permission : « May I…? », « Can I…? »",
+    "Conseil : « You should see a doctor. »",
+    "Accord : « I agree with you. » Désaccord : « I don’t agree. » (Pas « I am agree ».)",
+    "Faire répéter : « Sorry, could you repeat that, please? »",
+    "Au téléphone : « Hello, this is Dorcas speaking. May I speak to…? »"
+   ],
+   "example": {
+    "question": "A friend has a headache. Give advice with “should”.",
+    "steps": [
+     "You should + verbe."
+    ],
+    "answer": "You should rest."
+   },
+   "hint": "Que veut faire la personne : demander, conseiller, répondre ?",
+   "questions": [
+    {
+     "q": "You did not understand. What do you say?",
+     "choices": [
+      "Could you repeat that, please?",
+      "What a terrible noise, sir!",
+      "I completely agree with you.",
+      "See you tomorrow morning."
+     ],
+     "answer": 0,
+     "because": "C’est la façon polie de faire répéter."
+    },
+    {
+     "q": "“I have toothache.” What is the best advice?",
+     "choices": [
+      "You may open the window.",
+      "You are welcome.",
+      "You should see a dentist.",
+      "You should eat more sweets."
+     ],
+     "answer": 2,
+     "because": "« Should » donne un conseil, et le dentiste soigne les dents."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "choices": [
+      "I agree with you.",
+      "I am agree with you.",
+      "I agreeing with you.",
+      "I agrees with you."
+     ],
+     "answer": 0,
+     "because": "« Agree » est un verbe : pas de « am » devant."
+    },
+    {
+     "q": "“___ I go out, please, sir?”",
+     "choices": [
+      "Am",
+      "Did",
+      "May",
+      "Will"
+     ],
+     "answer": 2,
+     "because": "« May I…? » demande la permission."
+    },
+    {
+     "q": "“Thank you very much!” What do you answer?",
+     "choices": [
+      "You’re welcome.",
+      "Yes, please.",
+      "Me too.",
+      "How do you do?"
+     ],
+     "answer": 0,
+     "because": "C’est la réponse à un merci."
+    }
+   ]
+  },
+  {
+   "id": "reading-water",
+   "subject": "anglais",
+   "title": "Lire un texte : clean water",
+   "goal": "Trouver les idées d’un texte sur la santé.",
+   "steps": [
+    "Lis d’abord le titre et la première phrase : de quoi parle le texte ?",
+    "Lis les questions, puis cherche les mots clés dans le texte.",
+    "Un mot inconnu ? Aide-toi de la phrase autour.",
+    "Réponds avec le texte, pas avec ton opinion."
+   ],
+   "example": {
+    "question": "Why is dirty water dangerous?",
+    "steps": [
+     "Je cherche « dirty » ou « ill » dans le texte."
+    ],
+    "answer": "It can carry germs."
+   },
+   "hint": "Souligne la phrase qui répond.",
+   "passage": "Five years ago, the people of a small village near Owando had no clean water. Every morning, girls walked for an hour because they took their water from the river. The water was dirty, and many children were often ill.\n\nThen the villagers dug a well with the help of a health worker. She also taught families to boil water and to wash their hands with soap.\n\nToday, the well is in the middle of the village. Fewer children are ill, and the girls arrive at school on time.",
+   "questions": [
+    {
+     "q": "What did people drink before the well was built?",
+     "choices": [
+      "water from the well",
+      "river water",
+      "rain from the roof",
+      "bottled water"
+     ],
+     "answer": 1,
+     "because": "Texte : « they took their water from the river »."
+    },
+    {
+     "q": "Why were many children ill?",
+     "choices": [
+      "the food was cold",
+      "there was no school",
+      "they worked too much",
+      "the water was dirty"
+     ],
+     "answer": 3,
+     "because": "Texte : « The water was dirty, and many children were often ill. »"
+    },
+    {
+     "q": "Who built the well?",
+     "choices": [
+      "the children alone",
+      "the villagers and a health worker",
+      "a company from Owando",
+      "the girls and their teacher"
+     ],
+     "answer": 1,
+     "because": "Texte : « the villagers dug a well with the help of a health worker »."
+    },
+    {
+     "q": "In the text, “fewer” means…",
+     "choices": [
+      "more",
+      "very ill",
+      "the same number",
+      "not as many"
+     ],
+     "answer": 3,
+     "because": "« Fewer children are ill » : moins d’enfants sont malades."
+    },
+    {
+     "q": "Choose the best title.",
+     "choices": [
+      "How to catch fish",
+      "A well that changed a village",
+      "A dangerous journey",
+      "The history of a school"
+     ],
+     "answer": 1,
+     "because": "Le texte raconte ce que le puits a changé."
+    }
+   ]
+  },
+  {
+   "id": "reading-music",
+   "subject": "anglais",
+   "title": "Lire un texte : music and school",
+   "goal": "Comprendre une petite histoire et juger vrai ou faux.",
+   "steps": [
+    "Lis les phrases « true or false » avant de relire le texte.",
+    "Cherche les noms, les nombres et les dates.",
+    "Attention aux petits mots : but, never, only."
+   ],
+   "example": {
+    "question": "True or false? Grace hates music.",
+    "steps": [
+     "Texte : « Grace loves music »."
+    ],
+    "answer": "False"
+   },
+   "hint": "Compare chaque phrase au texte, mot par mot.",
+   "passage": "Grace is fifteen and lives in Pointe-Noire. Grace loves music. She plays the guitar and writes her own songs. At first, her father was worried. “Music will not help you at school,” he said.\n\nGrace made him a promise. She practises every evening, but only after her homework. This year, her marks are better than last year.\n\nIn June, she played at the school concert. Two hundred people came. At the end, her father smiled and took her in his arms. He was very proud.",
+   "questions": [
+    {
+     "q": "Which instrument does Grace play?",
+     "choices": [
+      "the drums",
+      "the piano",
+      "the guitar",
+      "the flute"
+     ],
+     "answer": 2,
+     "because": "Texte : « She plays the guitar »."
+    },
+    {
+     "q": "When does she practise?",
+     "choices": [
+      "after her homework",
+      "before breakfast",
+      "during lessons",
+      "only at the weekend"
+     ],
+     "answer": 0,
+     "because": "Texte : « but only after her homework »."
+    },
+    {
+     "q": "How many people came to the concert?",
+     "choices": [
+      "twenty",
+      "two thousand",
+      "two hundred",
+      "twelve"
+     ],
+     "answer": 2,
+     "because": "Texte : « Two hundred people came »."
+    },
+    {
+     "q": "Which sentence is true?",
+     "choices": [
+      "Her father changed his mind.",
+      "Her father plays the guitar.",
+      "Grace left school.",
+      "The concert was cancelled."
+     ],
+     "answer": 0,
+     "because": "Il était inquiet au début, puis il était fier."
+    },
+    {
+     "q": "What does “proud” mean here?",
+     "choices": [
+      "angry with her",
+      "tired",
+      "very pleased with her",
+      "afraid"
+     ],
+     "answer": 2,
+     "because": "Il a souri et l’a serrée dans ses bras."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "subject": "anglais",
+   "title": "Écrire une lettre ou un paragraphe",
+   "goal": "Choisir le bon ton et relier les idées.",
+   "steps": [
+    "Lettre à un ami (informal) : « Dear Paul, … Love, … » ou « Best wishes, … ». Les formes courtes sont permises.",
+    "Lettre officielle (formal) : « Dear Sir or Madam, … Yours faithfully, … ». Pas de forme courte.",
+    "Un paragraphe = une idée, un exemple.",
+    "Relie : first, then, because, but, so, finally."
+   ],
+   "example": {
+    "question": "Begin a letter to a headmaster you do not know.",
+    "steps": [
+     "C’est une lettre officielle."
+    ],
+    "answer": "Dear Sir or Madam,"
+   },
+   "hint": "À qui écris-tu ?",
+   "questions": [
+    {
+     "q": "You write to a friend. How do you end the letter?",
+     "choices": [
+      "Yours faithfully,",
+      "Dear Sir,",
+      "To whom it may concern,",
+      "Best wishes,"
+     ],
+     "answer": 3,
+     "because": "C’est une fin amicale."
+    },
+    {
+     "q": "Which sentence is formal?",
+     "choices": [
+      "Hi! What’s up?",
+      "I would like to apply for the job.",
+      "I wanna work with you guys.",
+      "Gimme the job!"
+     ],
+     "answer": 1,
+     "because": "Dans une lettre officielle, on écrit des phrases complètes et polies."
+    },
+    {
+     "q": "I was tired, ___ I went to bed.",
+     "choices": [
+      "but",
+      "because",
+      "although",
+      "so"
+     ],
+     "answer": 3,
+     "because": "« So » introduit la conséquence."
+    },
+    {
+     "q": "She stayed at home ___ she was ill.",
+     "choices": [
+      "so",
+      "because",
+      "but",
+      "then"
+     ],
+     "answer": 1,
+     "because": "« Because » introduit la cause."
+    },
+    {
+     "q": "Which sentence is written correctly?",
+     "choices": [
+      "on monday, we visited mr ngoma.",
+      "On monday we visited mr Ngoma",
+      "On Monday we visited. mr Ngoma",
+      "On Monday, we visited Mr Ngoma."
+     ],
+     "answer": 3,
+     "because": "En anglais, les jours prennent une majuscule, comme les noms."
     }
    ]
   }

@@ -74,7 +74,10 @@ export function buildPlan({ skills, state, focus = [], today }) {
   // On the first day we do not know yet, so take a topic from earlier school years.
   const warmup = rest.filter((r) => r.n > 0 && r.last !== today).sort((a, b) => b.p - a.p)[0] || rest.filter((r) => !r.n && r.level > main.level).sort((a, b) => b.level - a.level)[0] || null;
   const others = rest.filter((r) => r !== warmup);
-  const extra = others.find((r) => r.subject !== main.subject) || others[0] || null;
+  // The third stop goes to a topic that is due, or else to the subject practised least, so no subject is forgotten.
+  const done = {}; rows.forEach((r) => { done[r.subject] = (done[r.subject] || 0) + r.n; });
+  const elsewhere = others.filter((r) => r.subject !== main.subject && r.why !== 'again');
+  const extra = elsewhere.find((r) => r.why === 'due') || elsewhere.sort((a, b) => done[a.subject] - done[b.subject] || b.score - a.score)[0] || others[0] || null;
   const slim = (r) => (r ? { id: r.id, why: r.why } : null);
   return { warmup: warmup && { id: warmup.id, why: 'warmup' }, main: slim(main), extra: slim(extra) };
 }

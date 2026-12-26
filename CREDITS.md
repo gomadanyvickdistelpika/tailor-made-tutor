@@ -28,8 +28,15 @@ The lessons and questions in the three `data/packs/congo-*.json` files and in `j
 | CP2 | [Edutech Congo library](https://www.edutech-congo-bibliotheque.com/) (private site) | Maths and science topics. We did not find the official guide. |
 | 3e | [INRAP, maths programme and guide for collège, 2018](https://www.scribd.com/document/605249660/INRAP-Programme-et-guide-de-math-college-2018-074353) | Maths topics |
 | 3e | [Past BEPC papers](https://www.scribd.com/document/733245273/Sujets-d-examens-BEPC-Maths-physique-SVT-franc-ais-Littearts) | Physics-chemistry and SVT topics. We did not find the official lists. |
+| 3e | [INRAP, history programme and guide for collège, 2009](https://unesdoc.unesco.org/ark:/48223/pf0000231970) (UNESCO library) | History topics |
+| 3e | [INRAP, English programme and guide for collège, 2009](https://fr.readkong.com/page/anglais-ministere-de-l-enseignement-3903449) (copy on a private site) | English topics |
 | 3e | [Edutech Congo library](https://www.edutech-congo-bibliotheque.com/) | French and geography topics |
+| 3e | [Ministry timetable, BEPC June 2026](https://ecolesaucongo.com/article-104-calendrier-du-deroulement-des-epreuves-ecrites-du-bepc-session-de-juin-2026.html) (copy on Écoles au Congo) | Which subjects are examined |
 | Terminale D | [Ministry of secondary education, physics and chemistry year plan, 2023](https://www.scribd.com/document/776029354/Programme-Physique-Chimie-Au-Lycee-Congo-brazza) | Physics and chemistry topics (we could read the first two terms) |
-| Terminale D | [Edutech Congo library, Terminale D](https://www.edutech-congo-bibliotheque.com/niveaux/terminale/d/index.html) | Maths and SVT chapters, rest of physics |
+| Terminale D | [Edutech Congo library, Terminale D](https://www.edutech-congo-bibliotheque.com/niveaux/terminale/d/index.html) | Maths and SVT chapters, rest of physics, French, philosophy, history, geography and English topics |
+| Terminale D | [Past Bac English paper, 2018](https://www.scribd.com/document/559902925/BAC-ROUGE-2018-ANGLAIS-SERIE-D-ET-C) | The parts of the English paper |
+| Terminale D | [Ministry timetable, Bac June 2026](https://ecolesaucongo.com/article-106-calendrier-du-deroulement-des-epreuves-ecrites-du-baccalaureat-de-l-enseignement-general-session-de-juin-2026.html), and the draws between [history and geography](https://ecolesaucongo.com/article-103-tirage.html) and between [French and philosophy](https://ecolesaucongo.com/article-102-tirage.html) (copies on Écoles au Congo) | Which subjects are examined |
+
+The reading texts and the poem were written for this project. *Le Pleurer-rire* by Henri Lopes is presented, not quoted: pupils need the book itself.
 
 And thank you to Daniel and Zion, who had the idea first by being themselves.

@@ -81,11 +81,11 @@ export function checkReply(reply, { answer, title = '', finished = false } = {})
 }
 
 export function systemPrompt(learner, q, className, finished) {
-  const lang = q.lang === 'fr' ? 'French' : 'English'; const o = q.options[q.answer]; const right = o.text || o.say;
+  const lang = (q.helpLang || q.lang) === 'fr' ? 'French' : 'English'; const o = q.options[q.answer]; const right = o.text || o.say;
   return [
     `You are ${learner.buddy.name || 'Buddy'}, a kind study buddy for a child. Class or age: ${className}. Style: ${STYLES[learner.tutor.style].about.en}. The child likes: ${learner.learning.interests.join(', ') || 'many things'}.`,
     `Always reply in simple ${lang}. ${learner.tutor.length === 'short' ? 'Use 1 to 3 short sentences.' : 'Use at most 5 short sentences.'} No lists, no links, no symbols for formatting.`,
-    `The question on screen: "${q.title}"${q.visual && q.visual.text ? ` Sentence: "${q.visual.text}"` : ''}. Choices: ${q.options.map((x) => x.text || x.say).join(' | ')}. Right answer (already checked, never doubt it): "${right}". Why: ${q.solution}`,
+    `The question on screen: "${q.title}"${q.visual && q.visual.text ? ` Sentence: "${q.visual.text}"` : ''}${q.passage ? ` The child is reading this text: "${q.passage.slice(0, 1500)}"` : ''}. Choices: ${q.options.map((x) => x.text || x.say).join(' | ')}. Right answer (already checked, never doubt it): "${right}". Why: ${q.solution}`,
     // Small models invent wrong methods when left alone, so they only reword clues the app knows are right.
     `Correct clues, in order: ${(q.hints || []).map((x, i) => `(${i + 1}) ${x}`).join(' ')} Base your help only on these clues, in other words. Never invent another method, and never do a sum that is not in them.`,
     finished ? 'The child has finished this question. You may explain the answer.' : 'The child has not answered yet. Never say the right answer or which choice to pick. Give one small clue or ask one small question that helps them think.',

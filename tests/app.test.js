@@ -44,6 +44,12 @@ test('learning: the plan puts due topics first, starts easy, and mixes subjects'
   assert.equal(buildPlan({ skills: [], state: {}, today: TODAY }).main, null);
 });
 
+test('learning: no subject is forgotten, even when a grown-up asked for more of another', () => {
+  const skills = ['maths', 'physics', 'history', 'english'].flatMap((subject) => [1, 2, 3, 4, 5].map((i) => ({ id: subject + i, subject, level: 1 }))); const state = {}, seen = new Set();
+  for (let d = 1; d <= 12; d++) { const today = `2026-01-${String(d).padStart(2, '0')}`; const p = buildPlan({ skills, state, focus: ['maths'], today }); for (const x of [p.main, p.extra]) { seen.add(skills.find((s) => s.id === x.id).subject); state[x.id] = { n: 5, p: 0.9, last: today, due: '2026-03-01' }; } }
+  assert.equal(seen.size, 4);
+});
+
 test('every world is readable, also with any colour the child picks', () => {
   const tries = ['#ffffff', '#000000', '#ffff00', '#d93a45', '#2f6fe0', '#777777', '#00ff88', null];
   for (const world of Object.keys(WORLDS)) for (const primary of tries) for (const accent of tries) {
@@ -93,6 +99,15 @@ test('built-in lesson packs are valid and every question has its right answer on
     const { pack, errors } = checkPack(json('data/packs/' + f)); assert.deepEqual(errors, []); const raw = json('data/packs/' + f);
     pack.lessons.forEach((l, i) => { for (const choices of [2, 3, 4]) for (const q of lessonRound(pack, l, 10, i + 1, { choices })) { const src = raw.lessons[i].questions.find((x) => x.q === q.title); assert.equal(q.options[q.answer].text, src.choices[src.answer]); assert.equal(q.hints.length, 3); assert.ok(q.hints.every(Boolean)); } });
   }
+});
+test('a subject can have its own language: questions in English, help in French', () => {
+  const { pack } = checkPack(json('data/packs/congo-bepc.json')); const of = (s) => lessonRound(pack, pack.lessons.find((l) => l.subject === s), 1, 1)[0];
+  assert.deepEqual([of('anglais').lang, of('anglais').helpLang], ['en', 'fr']); assert.deepEqual([of('histoire').lang, of('histoire').helpLang], ['fr', 'fr']);
+  assert.equal(checkPack(pack).pack.subjects.find((s) => s.id === 'anglais').language, 'en', 'kept when a pack is checked again');
+});
+test('the exam packs cover every written paper on the 2026 timetables', () => {
+  const ids = (f) => json(`data/packs/${f}.json`).subjects.map((s) => s.id).sort().join();
+  assert.equal(ids('congo-bepc'), 'anglais,francais,geo,histoire,maths,physique,svt'); assert.equal(ids('congo-bac-d'), 'anglais,chimie,francais,geo,histoire,maths,philo,physique,svt');
 });
 test('lesson packs: broken parts are explained, good parts are kept', () => {
   assert.equal(checkPack('hello').pack, null);
