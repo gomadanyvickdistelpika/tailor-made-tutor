@@ -105,6 +105,12 @@ test('a subject can have its own language: questions in English, help in French'
   assert.deepEqual([of('anglais').lang, of('anglais').helpLang], ['en', 'fr']); assert.deepEqual([of('histoire').lang, of('histoire').helpLang], ['fr', 'fr']);
   assert.equal(checkPack(pack).pack.subjects.find((s) => s.id === 'anglais').language, 'en', 'kept when a pack is checked again');
 });
+test('the CP2 pack covers the eight subjects of the 2018 national programme', () => {
+  const { pack, errors } = checkPack(json('data/packs/congo-cp2.json')); assert.deepEqual(errors, []);
+  // French is split into three: reading, speaking, writing and poetry.
+  assert.equal(pack.subjects.map((s) => s.id).sort().join(), 'arts,civisme,ecriture,eps,langage,lecture,maths,musique,sante,sciences');
+  for (const s of pack.subjects) assert.ok(pack.lessons.filter((l) => l.subject === s.id).length >= 5, s.id);
+});
 test('the exam packs cover every written paper on the 2026 timetables', () => {
   const ids = (f) => json(`data/packs/${f}.json`).subjects.map((s) => s.id).sort().join();
   assert.equal(ids('congo-bepc'), 'anglais,francais,geo,histoire,maths,physique,svt'); assert.equal(ids('congo-bac-d'), 'anglais,chimie,francais,geo,histoire,maths,philo,physique,svt');

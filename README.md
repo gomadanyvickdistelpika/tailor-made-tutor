@@ -37,17 +37,17 @@ The app speaks English and French.
 3. **It adapts**: it estimates what your child knows, moves the level up or down, and brings topics back after a few days so they stick.
 4. **Grown-ups can see it**: a simple page shows what was practised, what was done alone, and what needed help.
 
-It makes its own practice questions for 33 topics, mostly for ages 4 to 13, and 22 more in French for exam classes. It comes with 50 lessons for the Irish Junior Cycle and 216 lessons in French for Congo (Brazzaville).
+It makes its own practice questions for 33 topics, mostly for ages 4 to 13, and 22 more in French for exam classes. It comes with 50 lessons for the Irish Junior Cycle and 272 lessons in French for Congo (Brazzaville).
 
 ### Congo (Brazzaville)
 
 | Class | Try it | What is inside |
 |---|---|---|
-| **CP2** (age 7) | [Exaucé's app](https://gomadanyvickdistelpika.github.io/tailor-made-tutor/?try=congo-cp2) | 39 lessons: reading, speaking, maths, first science. Reading follows the order of the ministry's 2022 guide. |
+| **CP2** (age 7) | [Exaucé's app](https://gomadanyvickdistelpika.github.io/tailor-made-tutor/?try=congo-cp2) | 95 lessons in the eight subjects of the 2018 national programme: French (reading, speaking, writing and poetry), maths, discovery, health, civics and peace, music, art, sport. Reading follows the order of the ministry's 2022 guide. |
 | **3e, BEPC** (like the Irish Junior Cert) | [Dorcas's app](https://gomadanyvickdistelpika.github.io/tailor-made-tutor/?try=congo-bepc) | 80 lessons: maths, physics and chemistry, SVT (biology and geology), French, history, geography, English. |
 | **Terminale D, Bac D** (like the Leaving Cert, science side) | [Merveille's app](https://gomadanyvickdistelpika.github.io/tailor-made-tutor/?try=congo-bac-d) | 97 lessons: maths, physics, chemistry, SVT, French, philosophy, history, geography, English. |
 
-The three names are invented. The lessons are original, and [the programmes they follow are listed here](CREDITS.md#congo-brazzaville). They cover every subject on the ministry's 2026 exam timetables except sport (EPS). For the Bac C and D, the ministry draws lots each year between French and philosophy, and between history and geography, so pupils prepare all four.
+The three names are invented. The lessons are original, and [the programmes they follow are listed here](CREDITS.md#congo-brazzaville). The BEPC and Bac D apps cover every subject on the ministry's 2026 exam timetables except sport (EPS). In CP2, music, art and sport lessons give the words and an activity to do away from the screen. For the Bac C and D, the ministry draws lots each year between French and philosophy, and between history and geography, so pupils prepare all four.
 
 ## Make one for your child
 

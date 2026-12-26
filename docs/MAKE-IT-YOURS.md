@@ -50,7 +50,7 @@ It now shows on the first page, and `?try=sami` opens it directly. This file is 
 
 `answer` counts from 0, so 0 is the first choice. Paste the pack in **Grown-ups → Lessons**, or put it in `data/packs/` and name it in a class (see below) so every child in that class gets it.
 
-Two extras are optional. A lesson can have a `"passage"`: a text shown above every question. A subject can have its own `"language"` (`en` or `fr`), for lessons in a foreign language: the questions are then read aloud in that language, and the help stays in the language of the pack. The English lessons in `data/packs/congo-bepc.json` do this.
+Some extras are optional. A lesson can have a `"passage"`: a text shown above every question. Put ` | ` between the parts of a line to make a table; its first line is the heading. A lesson about something dangerous can have a `"safety"` note: it is shown first, and the tutor drops its jokes for that lesson. A subject can have its own `"language"` (`en` or `fr`), for lessons in a foreign language: the questions are then read aloud in that language, and the help stays in the language of the pack. The English lessons in `data/packs/congo-bepc.json` do this.
 
 Write your own words. Do not copy pages from a school book into a public pack.
 

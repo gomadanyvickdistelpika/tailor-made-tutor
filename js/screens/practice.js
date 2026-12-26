@@ -21,6 +21,8 @@ export function practice({ learner: l, topicId, go, session }) {
   const sample = topic.pack ? null : made.length > L.questions ? made.pop() : null;
   const qs = made; const results = []; let i = 0, levelUp = false;
   const root = h('div', { class: 'practice' });
+  // No jokes in a lesson about danger: the tutor speaks calmly when a lesson has a safety note.
+  const speaker = topic.lesson && topic.lesson.safety ? { ...l, tutor: { ...l.tutor, style: 'calm' } } : l;
   const className = l.school.className || tr(classOf(l).name);
 
   /* ---------- lesson or worked example ---------- */
@@ -37,7 +39,7 @@ export function practice({ learner: l, topicId, go, session }) {
     let shown = L.oneAtATime ? 1 : blocks.length;
     const paint = (first) => {
       const done = shown >= blocks.length;
-      root.replaceChildren(bar(), h('div', { class: 'desk' }, side(line(l, 'hint'), 'think'), h('section', { class: 'card' },
+      root.replaceChildren(bar(), h('div', { class: 'desk' }, side(line(speaker, 'hint'), 'think'), h('section', { class: 'card' },
         h('div', { class: 'card-top' }, h('h1', { tabindex: '-1' }, topic.pack ? x.title : t('q_example')), sayButton(l, blocks.slice(0, shown).flatMap((b) => (Array.isArray(b[1]) ? b[1] : [[b[1], help]])), qLang)),
         h('div', { class: 'steps' }, blocks.slice(0, shown).map((b) => b[0])),
         h('div', { class: 'row end nextbar' }, h('button', { type: 'button', class: 'btn go', onclick: () => { if (done) ask(); else { shown++; paint(); } } }, done ? t('q_try') : t('q_step'))))));
@@ -57,7 +59,7 @@ export function practice({ learner: l, topicId, go, session }) {
     const voice = voiceFor(l, q.lang), helpLang = q.helpLang || q.lang, helpVoice = voiceFor(l, helpLang); const typed = L.answer === 'type' && q.number != null; const right = q.options[q.answer];
     const readAll = () => [q.say || q.title, q.visual && q.visual.type === 'sentence' ? q.visual.text : '', ...(typed ? [] : q.options.map((o) => o.say || o.text))].filter(Boolean).join('. ');
 
-    const say = h('div', { class: 'bubble', 'aria-live': 'polite' }, i === 0 ? line(l, 'hello') : '…'); const who = h('div', { class: 'who' }); const mood = (m) => who.replaceChildren(buddy(l.buddy, m)); mood('happy');
+    const say = h('div', { class: 'bubble', 'aria-live': 'polite' }, i === 0 ? line(speaker, 'hello') : '…'); const who = h('div', { class: 'who' }); const mood = (m) => who.replaceChildren(buddy(l.buddy, m)); mood('happy');
     if (i > 0) say.textContent = t('q_of', { n: i + 1, total: qs.length });
     const help = h('div', { class: 'hints' }); const after = h('div', { class: 'after' });
     const hintBtn = h('button', { type: 'button', class: 'btn quiet', onclick: hint }, t('q_hint'));
@@ -84,13 +86,13 @@ export function practice({ learner: l, topicId, go, session }) {
     function miss(why) {
       tries++; const left = typed ? 3 - tries : q.options.length - out.size;
       if (tries >= 2 || left <= 1) return finish('shown');
-      say.textContent = [line(l, 'wrong'), why].filter(Boolean).join(' '); mood('kind');
+      say.textContent = [line(speaker, 'wrong'), why].filter(Boolean).join(' '); mood('kind');
       if (L.readAloud) speak(say.textContent, helpVoice);
     }
     function hint() {
       if (over) return;
       if (hints >= q.hints.length) return finish('shown');
-      const text = q.hints[hints++]; mood('think'); say.textContent = line(l, 'hint');
+      const text = q.hints[hints++]; mood('think'); say.textContent = line(speaker, 'hint');
       help.append(h('p', { class: 'hint' }, h('span', { class: 'pip', 'aria-hidden': 'true' }, String(hints)), text));
       hintBtn.textContent = hints >= q.hints.length ? t('q_show') : t('q_hint_more');
       if (L.readAloud) speak(text, helpVoice);
@@ -103,7 +105,7 @@ export function practice({ learner: l, topicId, go, session }) {
       choose.forEach((b, k) => { b.setAttribute('aria-disabled', 'true'); if (k === q.answer) b.classList.add('yes'); else b.classList.add('rest'); });
       if (typed) { input.readOnly = true; form.querySelectorAll('button').forEach((b) => { b.hidden = true; }); }
       hintBtn.hidden = true;
-      const cheer = result !== 'shown'; mood(cheer ? 'cheer' : 'kind'); say.textContent = line(l, cheer ? 'right' : 'shown');
+      const cheer = result !== 'shown'; mood(cheer ? 'cheer' : 'kind'); say.textContent = line(speaker, cheer ? 'right' : 'shown');
       const last = i === qs.length - 1; const go2 = h('button', { type: 'button', class: 'btn go', onclick: () => { hush(); i++; if (last) close(); else ask(); } }, last ? t('q_finish') : t('q_next'));
       after.replaceChildren(h('div', { class: 'why ' + (cheer ? 'good' : 'calmly') }, !cheer && h('p', {}, t('q_right_is'), ' ', h('b', { lang: q.lang }, optionFace(right))), h('p', {}, q.solution)), h('div', { class: 'row end nextbar' }, go2));
       go2.focus({ preventScroll: true }); after.scrollIntoView({ block: 'nearest', behavior: L.calm ? 'auto' : 'smooth' });
@@ -133,7 +135,7 @@ export function practice({ learner: l, topicId, go, session }) {
     root.replaceChildren(bar(), h('div', { class: 'desk' }, h('aside', { class: 'side' }, who, say),
       h('section', { class: 'card', lang: helpLang },
         h('div', { class: 'card-top' }, h('h1', { class: 'qtitle', tabindex: '-1', lang: q.lang }, q.title), sayButton(l, readAll(), q.lang)),
-        q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, t('q_read_first')), h('p', { lang: q.lang }, q.passage), sayButton(l, q.passage, q.lang)),
+        q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, t('q_read_first')), passageView(q.passage, q.lang), sayButton(l, q.passage, q.lang)),
         visual(q.visual), typed ? form : h('div', { lang: q.lang, class: 'opts n' + q.options.length + (q.options.some((o) => (o.text || '').length > 22) ? ' long' : q.options.some((o) => /[^\s-]{8}/.test(o.text || '')) ? ' wide' : '') }, choose),
         help, h('div', { class: 'row' }, hintBtn), after, chatBox)));
     root.querySelector('h1').focus({ preventScroll: true }); scrollTo({ top: 0 });
@@ -147,7 +149,7 @@ export function practice({ learner: l, topicId, go, session }) {
     const world = WORLDS[l.look.world]; const found = l.progress.rounds % 12; l.progress.treasures.push(found); l.progress.rounds++; session.rounds++;
     const saved = store.put(l);
     const rest = L.breakEvery && session.rounds % L.breakEvery === 0;
-    root.replaceChildren(h('div', { class: 'finish' }, scene(l.look.world), h('div', { class: 'finish-front' }, buddy(l.buddy, 'cheer', 'big'), h('section', { class: 'card' }, h('h1', { tabindex: '-1' }, line(l, 'done')),
+    root.replaceChildren(h('div', { class: 'finish' }, scene(l.look.world), h('div', { class: 'finish-front' }, buddy(l.buddy, 'cheer', 'big'), h('section', { class: 'card' }, h('h1', { tabindex: '-1' }, line(speaker, 'done')),
       h('div', { class: 'treasure-big', role: 'img', 'aria-label': t('d_found') }, world.treasures[found]), h('p', {}, t('d_found') + '. ' + t('d_tried', { n })),
       h('ul', { class: 'tally' }, count('first') > 0 && h('li', {}, t('d_first', { n: count('first') })), count('helped') > 0 && h('li', {}, t('d_help', { n: count('helped') })), count('shown') > 0 && h('li', {}, t('d_shown', { n: count('shown') }))),
       levelUp && h('p', { class: 'up' }, t('d_up')), !saved && h('p', { class: 'care' }, t('d_nosave')),
@@ -171,4 +173,13 @@ export function breakScreen({ learner: l, go }) {
   const el = h('div', { class: 'break' }, scene(l.look.world), h('div', { class: 'break-front' }, h('h1', { tabindex: '-1' }, t('br_t')), h('div', { class: 'breath' }, buddy(l.buddy, 'happy')), word, h('p', { class: 'idea' }, ideas[Math.floor(Math.random() * ideas.length)]), h('button', { type: 'button', class: 'btn go', onclick: () => go('home') }, t('br_go'))));
   if (!calm) { let inn = true; const timer = setInterval(() => { if (!el.isConnected) return clearInterval(timer); inn = !inn; word.textContent = t(inn ? 'br_in' : 'br_out'); }, 4000); }
   return el;
+}
+
+/** A text to read. Lines with " | " between their parts become a table; the first of them is its heading row. */
+function passageView(text, lang) {
+  const lines = text.split('\n'); const rows = lines.filter((x) => x.includes(' | ')).map((x) => x.split(' | ')); const from = lines.findIndex((x) => x.includes(' | '));
+  if (rows.length < 2) return h('p', { lang }, text);
+  const rest = (xs) => { const s = xs.join('\n').trim(); return s && h('p', { lang }, s); };
+  const row = (cells, i) => h('tr', {}, cells.map((c, k) => (!i || !k ? h('th', { scope: i ? 'row' : 'col' }, c) : h('td', {}, c))));
+  return h('div', { lang }, rest(lines.slice(0, from)), h('table', {}, h('thead', {}, row(rows[0], 0)), h('tbody', {}, rows.slice(1).map((r, i) => row(r, i + 1)))), rest(lines.slice(from).filter((x) => !x.includes(' | '))));
 }

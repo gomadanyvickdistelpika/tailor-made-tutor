@@ -9,7 +9,7 @@
  ],
  "author": "Tailor-Made Tutor",
  "licence": "MIT",
- "about": "Leçons originales. La lecture suit l’ordre du programme éducatif de français CP1-CP2 (ministère, 2022). Aucun professeur ne les a encore relues : comparez avec le livre de classe.",
+ "about": "Leçons originales. Les matières sont celles des programmes du primaire (INRAP, 2018). La lecture suit l’ordre du guide de français CP1-CP2 (ministère, 2022). La musique, les arts et le sport se pratiquent en vrai : l’application donne les idées et les mots. Aucun professeur ne les a encore relues : comparez avec le livre de classe.",
  "subjects": [
   {
    "id": "lecture",
@@ -22,14 +22,44 @@
    "icon": "💬"
   },
   {
+   "id": "ecriture",
+   "name": "Écriture et poésie",
+   "icon": "✏️"
+  },
+  {
    "id": "maths",
    "name": "Mathématiques",
    "icon": "🔢"
   },
   {
    "id": "sciences",
-   "name": "Éducation scientifique",
+   "name": "Observation et éveil",
    "icon": "🌱"
+  },
+  {
+   "id": "sante",
+   "name": "Santé",
+   "icon": "🏥"
+  },
+  {
+   "id": "civisme",
+   "name": "Civisme et paix",
+   "icon": "🤝"
+  },
+  {
+   "id": "musique",
+   "name": "Musique",
+   "icon": "🎵"
+  },
+  {
+   "id": "arts",
+   "name": "Arts plastiques",
+   "icon": "🎨"
+  },
+  {
+   "id": "eps",
+   "name": "Sport",
+   "icon": "⚽"
   }
  ],
  "lessons": [
@@ -1683,8 +1713,8 @@
      "q": "Des amis arrivent chez toi. Que dis-tu ?",
      "choices": [
       "Soyez les bienvenus !",
-      "Au revoir !",
-      "Au secours !"
+      "Au revoir, à demain !",
+      "Au secours, aidez-moi !"
      ],
      "answer": 0,
      "because": "On accueille avec bienvenue."
@@ -1692,8 +1722,8 @@
     {
      "q": "Tu veux de l’aide. Que dis-tu ?",
      "choices": [
-      "Va-t’en !",
-      "Bonne nuit.",
+      "Fais-le tout de suite, toi !",
+      "Bonne nuit, dors bien.",
       "Peux-tu m’aider, s’il te plaît ?"
      ],
      "answer": 2,
@@ -1913,6 +1943,736 @@
      ],
      "answer": 1,
      "because": "Mon veut dire à moi."
+    }
+   ]
+  },
+  {
+   "id": "presenter",
+   "subject": "langage",
+   "title": "Je me présente",
+   "goal": "Parler de moi et présenter quelqu’un.",
+   "steps": [
+    "Je dis mon nom : je m’appelle Exaucé.",
+    "Je dis où j’habite : j’habite à Dolisie.",
+    "Je présente un ami : voici Grâce. Elle a sept ans.",
+    "À toi : présente-toi à voix haute."
+   ],
+   "example": {
+    "question": "Comment présenter ton ami ?",
+    "steps": [
+     "Je le montre et je dis « voici »."
+    ],
+    "answer": "Voici Junior."
+   },
+   "hint": "Parles-tu de toi ou d’une autre personne ?",
+   "questions": [
+    {
+     "q": "Tu dis ton nom. Tu dis…",
+     "choices": [
+      "Je m’appelle Merveille.",
+      "Il s’appelle Merveille.",
+      "Tu t’appelles Merveille."
+     ],
+     "answer": 0,
+     "because": "Je sert à parler de moi."
+    },
+    {
+     "q": "On te demande : « Où habites-tu ? » Tu réponds…",
+     "choices": [
+      "J’ai sept ans.",
+      "Je vais bien.",
+      "J’habite à Ouesso."
+     ],
+     "answer": 2,
+     "because": "« Où » demande un lieu."
+    },
+    {
+     "q": "Tu présentes ta sœur. Tu dis…",
+     "choices": [
+      "Voici mon frère.",
+      "Voici ma sœur.",
+      "Voici mon père."
+     ],
+     "answer": 1,
+     "because": "Voici sert à présenter."
+    },
+    {
+     "q": "On te demande : « Comment vas-tu ? » Tu réponds…",
+     "choices": [
+      "Je vais bien, merci.",
+      "Je vais au marché.",
+      "Je m’appelle Paul."
+     ],
+     "answer": 0,
+     "because": "La question parle de ta santé."
+    },
+    {
+     "q": "Grâce est une fille. Quel mot la remplace ?",
+     "choices": [
+      "il",
+      "nous",
+      "elle"
+     ],
+     "answer": 2,
+     "because": "Pour une fille, on dit elle."
+    }
+   ]
+  },
+  {
+   "id": "chemin",
+   "subject": "langage",
+   "title": "Demander et montrer un chemin",
+   "goal": "Aider quelqu’un à trouver un lieu.",
+   "steps": [
+    "Je demande : où est l’école, s’il vous plaît ?",
+    "J’explique : va tout droit, puis tourne à gauche.",
+    "Je dis où m’arrêter : c’est devant le marché.",
+    "À toi : explique le chemin de la maison à l’école."
+   ],
+   "example": {
+    "question": "Comment demander où est la pharmacie ?",
+    "steps": [
+     "Je cherche un lieu : où.",
+     "Je reste poli."
+    ],
+    "answer": "Où est la pharmacie, s’il vous plaît ?"
+   },
+   "hint": "Imagine que tu marches sur ce chemin.",
+   "questions": [
+    {
+     "q": "Tu continues devant toi, sans tourner. Tu vas…",
+     "choices": [
+      "à gauche",
+      "tout droit",
+      "à droite"
+     ],
+     "answer": 1,
+     "because": "Tout droit, c’est sans tourner."
+    },
+    {
+     "q": "Où achètes-tu des médicaments ?",
+     "choices": [
+      "à la pharmacie",
+      "à la gare",
+      "au stade"
+     ],
+     "answer": 0,
+     "because": "La pharmacie vend des médicaments."
+    },
+    {
+     "q": "Tu ne tournes pas à gauche. Tu tournes…",
+     "choices": [
+      "en haut",
+      "sous la table",
+      "à droite"
+     ],
+     "answer": 2,
+     "because": "On tourne à gauche ou à droite."
+    },
+    {
+     "q": "Quel mot commence la question pour trouver un lieu ?",
+     "choices": [
+      "Qui",
+      "Où",
+      "Combien"
+     ],
+     "answer": 1,
+     "because": "Où sert à demander un lieu."
+    },
+    {
+     "q": "On t’a montré le chemin. Tu dis…",
+     "choices": [
+      "Merci beaucoup.",
+      "Bonne nuit.",
+      "Au secours !"
+     ],
+     "answer": 0,
+     "because": "On remercie la personne qui aide."
+    }
+   ]
+  },
+  {
+   "id": "comparer",
+   "subject": "langage",
+   "title": "Plus, moins, aussi",
+   "goal": "Comparer deux choses.",
+   "steps": [
+    "L’éléphant est plus grand que la chèvre.",
+    "La chèvre est moins grande que l’éléphant.",
+    "Aussi grand veut dire : la même taille.",
+    "À toi : compare deux objets de la maison."
+   ],
+   "example": {
+    "question": "Compare une fourmi et un chat.",
+    "steps": [
+     "La fourmi est toute petite.",
+     "Petite va avec « moins grande »."
+    ],
+    "answer": "La fourmi est moins grande que le chat."
+   },
+   "hint": "Imagine les deux choses côte à côte.",
+   "questions": [
+    {
+     "q": "Un camion est … lourd qu’un vélo.",
+     "choices": [
+      "moins",
+      "aussi",
+      "plus"
+     ],
+     "answer": 2,
+     "because": "Le camion pèse beaucoup plus."
+    },
+    {
+     "q": "Une tortue est … rapide qu’un chien.",
+     "choices": [
+      "plus",
+      "moins",
+      "aussi"
+     ],
+     "answer": 1,
+     "because": "La tortue marche lentement."
+    },
+    {
+     "q": "Ali et Rose ont tous les deux 7 ans. Ali est … âgé que Rose.",
+     "choices": [
+      "aussi",
+      "plus",
+      "moins"
+     ],
+     "answer": 0,
+     "because": "Ils ont le même âge : aussi."
+    },
+    {
+     "q": "Je suis arrivé avant tout le monde. Je suis…",
+     "choices": [
+      "le dernier",
+      "le deuxième",
+      "le premier"
+     ],
+     "answer": 2,
+     "because": "Avant tous les autres : le premier."
+    },
+    {
+     "q": "Qui vient juste après le premier ?",
+     "choices": [
+      "le dernier",
+      "le deuxième",
+      "le dixième"
+     ],
+     "answer": 1,
+     "because": "Premier, deuxième, troisième."
+    }
+   ]
+  },
+  {
+   "id": "hier-demain",
+   "subject": "langage",
+   "title": "Hier, aujourd’hui, demain",
+   "goal": "Raconter ce qui est passé et ce qui va venir.",
+   "steps": [
+    "Hier, c’est fini : hier, j’ai joué.",
+    "Aujourd’hui, c’est maintenant : aujourd’hui, je joue.",
+    "Demain, ce n’est pas encore arrivé : demain, je vais jouer.",
+    "À toi : raconte ta journée d’hier."
+   ],
+   "example": {
+    "question": "Complète : …, j’ai mangé du poisson.",
+    "steps": [
+     "« J’ai mangé » : c’est fini."
+    ],
+    "answer": "Hier"
+   },
+   "hint": "Est-ce déjà fini, ou pas encore ?",
+   "questions": [
+    {
+     "q": "… , je vais aller chez ma grand-mère.",
+     "choices": [
+      "Demain",
+      "Hier",
+      "Avant-hier"
+     ],
+     "answer": 0,
+     "because": "« Je vais aller » : ce n’est pas encore fait."
+    },
+    {
+     "q": "Hier, j’… au ballon.",
+     "choices": [
+      "jouerai",
+      "vais jouer",
+      "ai joué"
+     ],
+     "answer": 2,
+     "because": "Hier est passé : j’ai joué."
+    },
+    {
+     "q": "Quelle phrase parle de maintenant ?",
+     "choices": [
+      "J’ai lu un livre.",
+      "Je suis en train de lire.",
+      "Je vais lire demain."
+     ],
+     "answer": 1,
+     "because": "« En train de » veut dire maintenant."
+    },
+    {
+     "q": "Aujourd’hui, c’est mardi. Demain, ce sera…",
+     "choices": [
+      "mercredi",
+      "lundi",
+      "samedi"
+     ],
+     "answer": 0,
+     "because": "Après mardi vient mercredi."
+    },
+    {
+     "q": "Combien y a-t-il de mois dans une année ?",
+     "choices": [
+      "7",
+      "30",
+      "12"
+     ],
+     "answer": 2,
+     "because": "De janvier à décembre : 12 mois."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "subject": "ecriture",
+   "title": "Une phrase bien écrite",
+   "goal": "Mettre la majuscule et le point.",
+   "steps": [
+    "Une phrase commence par une majuscule.",
+    "Elle finit par un point.",
+    "Pour une question, on met un point d’interrogation : ?",
+    "À toi : écris une phrase dans ton cahier."
+   ],
+   "example": {
+    "question": "Corrige : le chat dort",
+    "steps": [
+     "Le premier mot prend une majuscule : Le.",
+     "Je mets un point à la fin."
+    ],
+    "answer": "Le chat dort."
+   },
+   "hint": "Regarde le début, puis la fin.",
+   "questions": [
+    {
+     "q": "Quelle phrase est bien écrite ?",
+     "choices": [
+      "papa lit.",
+      "Papa lit.",
+      "Papa lit"
+     ],
+     "answer": 1,
+     "because": "Une majuscule au début, un point à la fin."
+    },
+    {
+     "q": "Que met-on à la fin d’une question ?",
+     "choices": [
+      "?",
+      ".",
+      ","
+     ],
+     "answer": 0,
+     "because": "Le point d’interrogation montre une question."
+    },
+    {
+     "q": "Quel mot prend toujours une majuscule ?",
+     "choices": [
+      "maison",
+      "mangue",
+      "Brazzaville"
+     ],
+     "answer": 2,
+     "because": "Le nom d’une ville prend une majuscule."
+    },
+    {
+     "q": "Quelle est la majuscule de b ?",
+     "choices": [
+      "D",
+      "B",
+      "P"
+     ],
+     "answer": 1,
+     "because": "b devient B."
+    },
+    {
+     "q": "Quelle phrase est une question ?",
+     "choices": [
+      "Où vas-tu ?",
+      "Je vais à l’école.",
+      "Quel beau jour !"
+     ],
+     "answer": 0,
+     "because": "Elle finit par un point d’interrogation."
+    }
+   ]
+  },
+  {
+   "id": "copier",
+   "subject": "ecriture",
+   "title": "Bien copier",
+   "goal": "Copier sans oublier de lettre.",
+   "steps": [
+    "Je lis le mot en entier.",
+    "Je le garde dans ma tête et je l’écris.",
+    "Je laisse un espace entre deux mots.",
+    "Je compare avec le modèle.",
+    "À toi : copie trois mots d’un livre."
+   ],
+   "example": {
+    "question": "Quel mot est copié comme « pirogue » ?",
+    "steps": [
+     "Je regarde lettre par lettre : p, i, r, o, g, u, e."
+    ],
+    "answer": "pirogue"
+   },
+   "hint": "Compare lettre par lettre.",
+   "questions": [
+    {
+     "q": "Quel mot est pareil que « tomate » ?",
+     "choices": [
+      "tamote",
+      "tomte",
+      "tomate"
+     ],
+     "answer": 2,
+     "because": "t, o, m, a, t, e."
+    },
+    {
+     "q": "Quel mot est pareil que « poisson » ?",
+     "choices": [
+      "poison",
+      "poisson",
+      "possion"
+     ],
+     "answer": 1,
+     "because": "Il y a deux s."
+    },
+    {
+     "q": "Où sont les bons espaces ?",
+     "choices": [
+      "le petit chat",
+      "lepetit chat",
+      "le pe tit chat"
+     ],
+     "answer": 0,
+     "because": "On met un espace entre les mots, pas dedans."
+    },
+    {
+     "q": "Il n’y a plus de place au bout de la ligne. Que fais-tu ?",
+     "choices": [
+      "j’écris dans la marge",
+      "j’écris par-dessus",
+      "je vais à la ligne suivante"
+     ],
+     "answer": 2,
+     "because": "On continue au début de la ligne d’en dessous."
+    },
+    {
+     "q": "Combien de mots dans « Maman vend des bananes » ?",
+     "choices": [
+      "3",
+      "4",
+      "20"
+     ],
+     "answer": 1,
+     "because": "Maman, vend, des, bananes."
+    }
+   ]
+  },
+  {
+   "id": "ordre-mots",
+   "subject": "ecriture",
+   "title": "Remettre les mots dans l’ordre",
+   "goal": "Faire une phrase qui a du sens.",
+   "steps": [
+    "Je cherche qui fait l’action.",
+    "Puis je cherche ce qu’il fait.",
+    "Je lis la phrase à voix haute.",
+    "À toi : découpe une phrase et remets-la en ordre."
+   ],
+   "example": {
+    "question": "mange / Léa / du riz",
+    "steps": [
+     "Qui ? Léa.",
+     "Que fait-elle ? Elle mange.",
+     "Quoi ? Du riz."
+    ],
+    "answer": "Léa mange du riz."
+   },
+   "hint": "Qui fait l’action ? Commence par lui.",
+   "questions": [
+    {
+     "q": "dort / le bébé",
+     "choices": [
+      "Le bébé dort.",
+      "Dort bébé le.",
+      "Bébé dort le."
+     ],
+     "answer": 0,
+     "because": "Le bébé, puis ce qu’il fait."
+    },
+    {
+     "q": "au ballon / Paul / joue",
+     "choices": [
+      "Joue ballon au Paul.",
+      "Au Paul joue ballon.",
+      "Paul joue au ballon."
+     ],
+     "answer": 2,
+     "because": "Paul, joue, au ballon."
+    },
+    {
+     "q": "Quel mot manque ? Le pêcheur … un poisson.",
+     "choices": [
+      "table",
+      "attrape",
+      "bleu"
+     ],
+     "answer": 1,
+     "because": "Il faut une action."
+    },
+    {
+     "q": "Quelle phrase dit « non » ?",
+     "choices": [
+      "Je ne mange pas.",
+      "Je mange bien.",
+      "Je vais manger."
+     ],
+     "answer": 0,
+     "because": "Ne… pas sert à dire non."
+    },
+    {
+     "q": "Quelle phrase a du sens ?",
+     "choices": [
+      "L’œuf mange la table.",
+      "Le riz court vite.",
+      "La poule pond un œuf."
+     ],
+     "answer": 2,
+     "because": "Une poule peut pondre un œuf."
+    }
+   ]
+  },
+  {
+   "id": "petite-lettre",
+   "subject": "ecriture",
+   "title": "Écrire une petite lettre",
+   "goal": "Écrire à quelqu’un qu’on aime.",
+   "steps": [
+    "Je commence par : Chère Mamie,",
+    "Je raconte quelque chose.",
+    "Je finis par : Je t’embrasse.",
+    "Je signe avec mon nom.",
+    "À toi : écris une lettre à quelqu’un de ta famille."
+   ],
+   "example": {
+    "question": "Quel mot vient en premier : « Cher Tonton » ou « Je t’embrasse » ?",
+    "steps": [
+     "On salue d’abord."
+    ],
+    "answer": "Cher Tonton"
+   },
+   "hint": "Cherche le début, le milieu ou la fin.",
+   "passage": "Chère Mamie,\nJe vais bien. À l’école, j’ai appris une chanson.\nJe viens te voir dimanche.\nJe t’embrasse.\nExaucé",
+   "questions": [
+    {
+     "q": "Qui a écrit cette lettre ?",
+     "choices": [
+      "Mamie",
+      "Exaucé",
+      "le maître"
+     ],
+     "answer": 1,
+     "because": "Le nom à la fin est celui de la personne qui écrit."
+    },
+    {
+     "q": "À qui écrit-il ?",
+     "choices": [
+      "à Mamie",
+      "à son ami",
+      "au docteur"
+     ],
+     "answer": 0,
+     "because": "La lettre commence par « Chère Mamie »."
+    },
+    {
+     "q": "Qu’a-t-il appris à l’école ?",
+     "choices": [
+      "la natation",
+      "la cuisine",
+      "une chanson"
+     ],
+     "answer": 2,
+     "because": "Il dit : « J’ai appris une chanson. »"
+    },
+    {
+     "q": "Quand va-t-il voir Mamie ?",
+     "choices": [
+      "lundi",
+      "dimanche",
+      "hier"
+     ],
+     "answer": 1,
+     "because": "Il dit : « Je viens te voir dimanche. »"
+    },
+    {
+     "q": "Où écrit-on son nom dans une lettre ?",
+     "choices": [
+      "à la fin",
+      "au milieu d’un mot",
+      "au dos du cahier"
+     ],
+     "answer": 0,
+     "because": "On signe à la fin."
+    }
+   ]
+  },
+  {
+   "id": "recette",
+   "subject": "ecriture",
+   "title": "Lire une recette",
+   "goal": "Suivre des étapes dans l’ordre.",
+   "steps": [
+    "Une recette dit ce qu’il faut.",
+    "Puis elle dit quoi faire, dans l’ordre.",
+    "Les numéros aident : 1, 2, 3.",
+    "À toi : raconte une recette de la maison."
+   ],
+   "example": {
+    "question": "Que faut-il faire en premier ?",
+    "steps": [
+     "Je cherche le numéro 1."
+    ],
+    "answer": "Laver les fruits"
+   },
+   "hint": "Relis le numéro de l’étape.",
+   "passage": "Salade de fruits\nIl faut : 2 mangues, 3 bananes, 1 orange.\n1. Laver les fruits.\n2. Un adulte coupe les fruits.\n3. Mélanger dans un bol.",
+   "questions": [
+    {
+     "q": "Que prépare-t-on ?",
+     "choices": [
+      "une soupe de poisson",
+      "du pain",
+      "une salade de fruits"
+     ],
+     "answer": 2,
+     "because": "C’est écrit dans le titre."
+    },
+    {
+     "q": "Combien de mangues faut-il ?",
+     "choices": [
+      "3",
+      "2",
+      "1"
+     ],
+     "answer": 1,
+     "because": "Il est écrit : 2 mangues."
+    },
+    {
+     "q": "Que fait-on juste après avoir lavé les fruits ?",
+     "choices": [
+      "un adulte les coupe",
+      "on les mange",
+      "on les jette"
+     ],
+     "answer": 0,
+     "because": "C’est l’étape 2."
+    },
+    {
+     "q": "Qui coupe les fruits ?",
+     "choices": [
+      "un bébé",
+      "le chat",
+      "un adulte"
+     ],
+     "answer": 2,
+     "because": "Le couteau est dangereux pour les enfants."
+    },
+    {
+     "q": "Quelle est la dernière étape ?",
+     "choices": [
+      "laver",
+      "mélanger",
+      "couper"
+     ],
+     "answer": 1,
+     "because": "C’est l’étape 3."
+    }
+   ]
+  },
+  {
+   "id": "comptine",
+   "subject": "ecriture",
+   "title": "Dire une comptine",
+   "goal": "Écouter les rimes et bien prononcer.",
+   "steps": [
+    "Une rime, c’est le même son à la fin.",
+    "« chaton » rime avec « ballon ».",
+    "Je dis la comptine lentement, puis plus vite.",
+    "À toi : apprends-la par cœur et dis-la avec des gestes."
+   ],
+   "example": {
+    "question": "Quel mot rime avec « lune » : prune ou soleil ?",
+    "steps": [
+     "lune, prune : on entend « une » deux fois."
+    ],
+    "answer": "prune"
+   },
+   "hint": "Écoute la fin du mot.",
+   "passage": "Petit lapin saute le matin.\nPetit crapaud se cache sous le seau.\nEt le mouton, devant la maison,\nchante pour tous une belle chanson.",
+   "questions": [
+    {
+     "q": "Quel mot rime avec « matin » ?",
+     "choices": [
+      "lapin",
+      "soir",
+      "soleil"
+     ],
+     "answer": 0,
+     "because": "Matin, lapin : on entend « in »."
+    },
+    {
+     "q": "Que fait le petit lapin ?",
+     "choices": [
+      "il dort",
+      "il nage",
+      "il saute"
+     ],
+     "answer": 2,
+     "because": "La comptine dit : « Petit lapin saute »."
+    },
+    {
+     "q": "Où est caché le crapaud ?",
+     "choices": [
+      "dans l’arbre",
+      "sous le seau",
+      "dans le lit"
+     ],
+     "answer": 1,
+     "because": "Crapaud rime avec seau."
+    },
+    {
+     "q": "Quel mot rime avec « maison » ?",
+     "choices": [
+      "chanson",
+      "fenêtre",
+      "table"
+     ],
+     "answer": 0,
+     "because": "Maison, chanson : on entend « on »."
+    },
+    {
+     "q": "Quel animal chante la chanson ?",
+     "choices": [
+      "le lapin",
+      "le crapaud",
+      "le mouton"
+     ],
+     "answer": 2,
+     "because": "La comptine dit : « Et le mouton »."
     }
    ]
   },
@@ -2443,6 +3203,442 @@
    ]
   },
   {
+   "id": "ranger",
+   "subject": "maths",
+   "title": "Comparer et ranger des nombres",
+   "goal": "Mettre des nombres dans l’ordre.",
+   "steps": [
+    "Je compare d’abord les dizaines.",
+    "Si elles sont pareilles, je compare les unités.",
+    "Croissant : du plus petit au plus grand.",
+    "Décroissant : du plus grand au plus petit."
+   ],
+   "example": {
+    "question": "Range 45, 12, 38 du plus petit au plus grand.",
+    "steps": [
+     "1 dizaine, 3 dizaines, 4 dizaines."
+    ],
+    "answer": "12, 38, 45"
+   },
+   "hint": "Regarde les dizaines.",
+   "questions": [
+    {
+     "q": "Du plus petit au plus grand :",
+     "choices": [
+      "61, 25, 9",
+      "9, 25, 61",
+      "25, 9, 61"
+     ],
+     "answer": 1,
+     "because": "9 n’a pas de dizaine, 25 en a 2, 61 en a 6."
+    },
+    {
+     "q": "Du plus grand au plus petit :",
+     "choices": [
+      "80, 47, 13",
+      "13, 47, 80",
+      "47, 80, 13"
+     ],
+     "answer": 0,
+     "because": "8 dizaines, 4 dizaines, 1 dizaine."
+    },
+    {
+     "q": "Quel nombre est entre 34 et 36 ?",
+     "choices": [
+      "33",
+      "37",
+      "35"
+     ],
+     "answer": 2,
+     "because": "34, 35, 36."
+    },
+    {
+     "q": "Quel est le plus petit ?",
+     "choices": [
+      "57",
+      "52",
+      "75"
+     ],
+     "answer": 1,
+     "because": "52 et 57 ont 5 dizaines. 2 unités, c’est moins que 7."
+    },
+    {
+     "q": "Compte de 10 en 10 : 20, 30, 40, …",
+     "choices": [
+      "50",
+      "41",
+      "60"
+     ],
+     "answer": 0,
+     "because": "40 et 10 font 50."
+    }
+   ]
+  },
+  {
+   "id": "nombre-manquant",
+   "subject": "maths",
+   "title": "Le nombre qui manque",
+   "goal": "Trouver ce qu’il faut ajouter.",
+   "steps": [
+    "6 + … = 10. Je pars de 6 et je compte jusqu’à 10.",
+    "7, 8, 9, 10 : j’ai compté 4.",
+    "On peut aussi faire 10 − 6."
+   ],
+   "example": {
+    "question": "8 + … = 12",
+    "steps": [
+     "9, 10, 11, 12 : 4 pas."
+    ],
+    "answer": "4"
+   },
+   "hint": "Pars du nombre que tu connais et compte.",
+   "questions": [
+    {
+     "q": "7 + … = 10",
+     "choices": [
+      "4",
+      "17",
+      "3"
+     ],
+     "answer": 2,
+     "because": "7 et 3 font 10."
+    },
+    {
+     "q": "5 + … = 11",
+     "choices": [
+      "5",
+      "6",
+      "16"
+     ],
+     "answer": 1,
+     "because": "5 et 6 font 11."
+    },
+    {
+     "q": "… + 20 = 50",
+     "choices": [
+      "30",
+      "70",
+      "20"
+     ],
+     "answer": 0,
+     "because": "3 dizaines et 2 dizaines font 5 dizaines."
+    },
+    {
+     "q": "12, c’est 6 et…",
+     "choices": [
+      "5",
+      "8",
+      "6"
+     ],
+     "answer": 2,
+     "because": "6 et 6 font 12."
+    },
+    {
+     "q": "4 + 3 + 6 = ?",
+     "choices": [
+      "12",
+      "13",
+      "14"
+     ],
+     "answer": 1,
+     "because": "4 et 6 font 10, puis 3 : 13."
+    }
+   ]
+  },
+  {
+   "id": "problemes",
+   "subject": "maths",
+   "title": "Résoudre un problème",
+   "goal": "Choisir entre ajouter et enlever.",
+   "steps": [
+    "Je lis l’histoire.",
+    "Je cherche la question.",
+    "On ajoute quand on met ensemble.",
+    "On enlève quand on donne, on perd ou on mange.",
+    "Je peux dessiner."
+   ],
+   "example": {
+    "question": "Léa a 8 billes. Elle en gagne 5. Combien en a-t-elle ?",
+    "steps": [
+     "Elle gagne : j’ajoute.",
+     "8 + 5 = 13."
+    ],
+    "answer": "13 billes"
+   },
+   "hint": "Y en a-t-il plus ou moins à la fin ?",
+   "questions": [
+    {
+     "q": "Paul a 12 mangues. Il en donne 4. Il lui en reste…",
+     "choices": [
+      "8",
+      "16",
+      "7"
+     ],
+     "answer": 0,
+     "because": "Il donne : j’enlève. 12 − 4 = 8."
+    },
+    {
+     "q": "Il y a 14 filles et 11 garçons. Combien d’élèves ?",
+     "choices": [
+      "3",
+      "24",
+      "25"
+     ],
+     "answer": 2,
+     "because": "Je mets ensemble : 14 + 11 = 25."
+    },
+    {
+     "q": "Un bus a 20 places. 13 personnes sont assises. Combien de places vides ?",
+     "choices": [
+      "33",
+      "7",
+      "8"
+     ],
+     "answer": 1,
+     "because": "20 − 13 = 7."
+    },
+    {
+     "q": "Maman achète 3 paquets de 5 bonbons. Combien de bonbons ?",
+     "choices": [
+      "15",
+      "8",
+      "35"
+     ],
+     "answer": 0,
+     "because": "5 + 5 + 5 = 15."
+    },
+    {
+     "q": "Tu avais 10 billes. Tu en as 6 maintenant. Que s’est-il passé ?",
+     "choices": [
+      "j’en ai gagné 4",
+      "j’en ai perdu 6",
+      "j’en ai perdu 4"
+     ],
+     "answer": 2,
+     "because": "10 − 6 = 4 : il en manque 4."
+    }
+   ]
+  },
+  {
+   "id": "solides",
+   "subject": "maths",
+   "title": "Cube, boule, cylindre",
+   "goal": "Reconnaître les solides.",
+   "steps": [
+    "Le cube ressemble à un dé.",
+    "La boule ressemble à un ballon.",
+    "Le cylindre ressemble à une boîte de lait.",
+    "Le pavé droit ressemble à une brique.",
+    "À toi : trouve un exemple de chacun à la maison."
+   ],
+   "example": {
+    "question": "Une orange ressemble à quel solide ?",
+    "steps": [
+     "Elle est ronde partout."
+    ],
+    "answer": "La boule"
+   },
+   "hint": "Est-ce que ça roule, est-ce que ça glisse ?",
+   "questions": [
+    {
+     "q": "Un dé a la forme d’…",
+     "choices": [
+      "une boule",
+      "un cube",
+      "un cylindre"
+     ],
+     "answer": 1,
+     "because": "Toutes ses faces sont des carrés."
+    },
+    {
+     "q": "Une brique a la forme d’…",
+     "choices": [
+      "un pavé droit",
+      "une boule",
+      "un cylindre"
+     ],
+     "answer": 0,
+     "because": "Ses faces sont des rectangles."
+    },
+    {
+     "q": "Quel solide roule dans tous les sens ?",
+     "choices": [
+      "le cube",
+      "le pavé droit",
+      "la boule"
+     ],
+     "answer": 2,
+     "because": "Elle est ronde partout."
+    },
+    {
+     "q": "Quel solide peut rouler et aussi glisser ?",
+     "choices": [
+      "le cube",
+      "le cylindre",
+      "la boule"
+     ],
+     "answer": 1,
+     "because": "Couché, il roule. Debout, il glisse."
+    },
+    {
+     "q": "Combien de faces a un cube ?",
+     "choices": [
+      "6",
+      "4",
+      "8"
+     ],
+     "answer": 0,
+     "because": "Dessus, dessous et 4 autour."
+    }
+   ]
+  },
+  {
+   "id": "symetrie",
+   "subject": "maths",
+   "title": "La symétrie",
+   "goal": "Reconnaître deux côtés pareils.",
+   "steps": [
+    "Je plie une feuille en deux.",
+    "Si les deux côtés se posent l’un sur l’autre, c’est symétrique.",
+    "Le pli s’appelle l’axe de symétrie.",
+    "À toi : plie une feuille, découpe avec un adulte, puis ouvre."
+   ],
+   "example": {
+    "question": "Un papillon est-il symétrique ?",
+    "steps": [
+     "L’aile gauche ressemble à l’aile droite."
+    ],
+    "answer": "Oui"
+   },
+   "hint": "Imagine que tu plies l’image en deux.",
+   "questions": [
+    {
+     "q": "Quelle lettre est pareille des deux côtés ?",
+     "choices": [
+      "F",
+      "L",
+      "A"
+     ],
+     "answer": 2,
+     "because": "On plie A au milieu : les deux côtés se touchent bien."
+    },
+    {
+     "q": "Le papillon a 2 dessins à gauche. À droite, il en a…",
+     "choices": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "because": "Les deux côtés sont pareils."
+    },
+    {
+     "q": "Comment vérifier une symétrie ?",
+     "choices": [
+      "je plie la feuille",
+      "je mouille la feuille",
+      "je compte les pages"
+     ],
+     "answer": 0,
+     "because": "Les deux côtés doivent se poser l’un sur l’autre."
+    },
+    {
+     "q": "Je plie un carré au milieu, de haut en bas. J’obtiens deux…",
+     "choices": [
+      "cercles",
+      "triangles",
+      "rectangles"
+     ],
+     "answer": 2,
+     "because": "Chaque moitié est un rectangle."
+    },
+    {
+     "q": "Quelle lettre n’est pas symétrique ?",
+     "choices": [
+      "M",
+      "F",
+      "T"
+     ],
+     "answer": 1,
+     "because": "F a ses barres d’un seul côté."
+    }
+   ]
+  },
+  {
+   "id": "tableau",
+   "subject": "maths",
+   "title": "Lire un tableau",
+   "goal": "Trouver une case avec une ligne et une colonne.",
+   "steps": [
+    "Une ligne va de gauche à droite.",
+    "Une colonne va de haut en bas.",
+    "Je pose un doigt sur la ligne, un doigt sur la colonne.",
+    "La réponse est là où ils se rencontrent."
+   ],
+   "example": {
+    "question": "Combien de mangues Léa a-t-elle ?",
+    "steps": [
+     "Je lis la ligne de Léa.",
+     "Je m’arrête à « mangues »."
+    ],
+    "answer": "3"
+   },
+   "hint": "Suis la ligne avec ton doigt.",
+   "passage": "Les fruits de Léa et de Paul\nNom | mangues | bananes\nLéa | 3 | 5\nPaul | 4 | 2",
+   "questions": [
+    {
+     "q": "Combien de bananes Léa a-t-elle ?",
+     "choices": [
+      "5",
+      "3",
+      "2"
+     ],
+     "answer": 0,
+     "because": "Ligne Léa : bananes, 5."
+    },
+    {
+     "q": "Combien de mangues Paul a-t-il ?",
+     "choices": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 2,
+     "because": "Ligne Paul : mangues, 4."
+    },
+    {
+     "q": "Qui a le plus de bananes ?",
+     "choices": [
+      "Paul",
+      "Léa",
+      "les deux pareil"
+     ],
+     "answer": 1,
+     "because": "Léa en a 5, Paul en a 2."
+    },
+    {
+     "q": "Combien de fruits Paul a-t-il en tout ?",
+     "choices": [
+      "6",
+      "2",
+      "7"
+     ],
+     "answer": 0,
+     "because": "4 + 2 = 6."
+    },
+    {
+     "q": "Combien de mangues en tout ?",
+     "choices": [
+      "4",
+      "8",
+      "7"
+     ],
+     "answer": 2,
+     "because": "3 + 4 = 7."
+    }
+   ]
+  },
+  {
    "id": "sens",
    "subject": "sciences",
    "title": "Mon corps et les cinq sens",
@@ -2501,69 +3697,6 @@
      ],
      "answer": 2,
      "because": "La peau sent le chaud et le froid. Demande à un adulte avant de toucher."
-    }
-   ]
-  },
-  {
-   "id": "hygiene",
-   "subject": "sciences",
-   "title": "Être propre pour rester en bonne santé",
-   "goal": "Connaître les bons gestes.",
-   "steps": [
-    "Je me lave les mains avec du savon.",
-    "Je me brosse les dents.",
-    "Je bois de l’eau propre.",
-    "Je dors sous une moustiquaire."
-   ],
-   "example": {
-    "question": "Quand faut-il se laver les mains ?",
-    "steps": [
-     "Avant de manger.",
-     "Après les toilettes."
-    ],
-    "answer": "Avant de manger et après les toilettes"
-   },
-   "hint": "Pense aux microbes, trop petits pour être vus.",
-   "questions": [
-    {
-     "q": "Avec quoi se lave-t-on les mains ?",
-     "choices": [
-      "de l’eau et du savon",
-      "du sable",
-      "rien"
-     ],
-     "answer": 0,
-     "because": "Le savon enlève les microbes."
-    },
-    {
-     "q": "La moustiquaire protège contre…",
-     "choices": [
-      "la pluie",
-      "le bruit",
-      "les moustiques"
-     ],
-     "answer": 2,
-     "because": "Certains moustiques donnent le paludisme."
-    },
-    {
-     "q": "Quelle eau faut-il boire ?",
-     "choices": [
-      "l’eau d’une flaque",
-      "de l’eau propre",
-      "l’eau du caniveau"
-     ],
-     "answer": 1,
-     "because": "L’eau sale peut rendre malade."
-    },
-    {
-     "q": "Combien de fois par jour se brosse-t-on les dents ?",
-     "choices": [
-      "deux fois",
-      "jamais",
-      "une fois par an"
-     ],
-     "answer": 0,
-     "because": "Le matin et le soir."
     }
    ]
   },
@@ -2696,6 +3829,2988 @@
      ],
      "answer": 2,
      "because": "La poubelle garde la nature propre."
+    }
+   ]
+  },
+  {
+   "id": "vivant",
+   "subject": "sciences",
+   "title": "Vivant ou pas vivant ?",
+   "goal": "Trier les êtres vivants et les objets.",
+   "steps": [
+    "Un être vivant naît, mange, grandit et meurt.",
+    "Les hommes, les animaux et les plantes sont vivants.",
+    "Un caillou, une marmite, un balai sont des objets.",
+    "La pluie et le vent sont des phénomènes naturels."
+   ],
+   "example": {
+    "question": "Le manguier est-il vivant ?",
+    "steps": [
+     "Il pousse et il boit de l’eau."
+    ],
+    "answer": "Oui, il est vivant"
+   },
+   "hint": "Est-ce que ça grandit ?",
+   "questions": [
+    {
+     "q": "Qu’est-ce qui est vivant ?",
+     "choices": [
+      "un caillou",
+      "une fourmi",
+      "une marmite"
+     ],
+     "answer": 1,
+     "because": "La fourmi naît, mange et grandit."
+    },
+    {
+     "q": "Qu’est-ce qui n’est pas vivant ?",
+     "choices": [
+      "un balai",
+      "une fleur",
+      "un poisson"
+     ],
+     "answer": 0,
+     "because": "Le balai est un objet."
+    },
+    {
+     "q": "Le vent est…",
+     "choices": [
+      "un animal sauvage",
+      "un objet fabriqué",
+      "un phénomène naturel"
+     ],
+     "answer": 2,
+     "because": "Le vent vient de la nature."
+    },
+    {
+     "q": "Que font tous les êtres vivants ?",
+     "choices": [
+      "ils volent",
+      "ils grandissent",
+      "ils parlent"
+     ],
+     "answer": 1,
+     "because": "Les plantes et les animaux grandissent."
+    },
+    {
+     "q": "Une graine de haricot peut…",
+     "choices": [
+      "devenir une plante",
+      "devenir un caillou",
+      "devenir un oiseau"
+     ],
+     "answer": 0,
+     "because": "La graine germe et donne une plante."
+    }
+   ]
+  },
+  {
+   "id": "familles-animaux",
+   "subject": "sciences",
+   "title": "Les familles d’animaux",
+   "goal": "Classer les animaux.",
+   "steps": [
+    "L’oiseau a des plumes et des ailes.",
+    "Le poisson vit dans l’eau et a des nageoires.",
+    "L’insecte a six pattes.",
+    "Le mammifère boit le lait de sa mère.",
+    "Le reptile a des écailles : le serpent, le lézard."
+   ],
+   "example": {
+    "question": "Dans quelle famille est la poule ?",
+    "steps": [
+     "Elle a des plumes et des ailes."
+    ],
+    "answer": "Les oiseaux"
+   },
+   "hint": "Regarde son corps : plumes, poils ou écailles ?",
+   "questions": [
+    {
+     "q": "Le moustique est…",
+     "choices": [
+      "un oiseau",
+      "un reptile",
+      "un insecte"
+     ],
+     "answer": 2,
+     "because": "Il a six pattes."
+    },
+    {
+     "q": "Le serpent est…",
+     "choices": [
+      "un poisson",
+      "un reptile",
+      "un insecte"
+     ],
+     "answer": 1,
+     "because": "Il a des écailles et vit surtout sur terre."
+    },
+    {
+     "q": "Le chat boit le lait de sa mère. C’est…",
+     "choices": [
+      "un mammifère",
+      "un oiseau",
+      "un poisson"
+     ],
+     "answer": 0,
+     "because": "Les petits mammifères boivent du lait."
+    },
+    {
+     "q": "Combien de pattes a un insecte ?",
+     "choices": [
+      "4",
+      "8",
+      "6"
+     ],
+     "answer": 2,
+     "because": "Un insecte a six pattes."
+    },
+    {
+     "q": "Quel animal a des plumes ?",
+     "choices": [
+      "le lézard",
+      "le perroquet",
+      "la chèvre"
+     ],
+     "answer": 1,
+     "because": "Le perroquet est un oiseau."
+    }
+   ]
+  },
+  {
+   "id": "germination",
+   "subject": "sciences",
+   "title": "La graine qui germe",
+   "goal": "Comprendre ce qu’il faut à une plante.",
+   "steps": [
+    "Je mets une graine de haricot dans du coton mouillé.",
+    "Une petite racine sort.",
+    "Puis une tige et des feuilles poussent.",
+    "La plante a besoin d’eau et de lumière.",
+    "À toi : essaie, et regarde chaque jour."
+   ],
+   "example": {
+    "question": "Ma plante est toute sèche. Que lui manque-t-il ?",
+    "steps": [
+     "La terre n’est plus mouillée."
+    ],
+    "answer": "De l’eau"
+   },
+   "hint": "Pense à ce qui se passe jour après jour.",
+   "questions": [
+    {
+     "q": "Que sort-il d’abord de la graine ?",
+     "choices": [
+      "la racine",
+      "la fleur",
+      "le fruit"
+     ],
+     "answer": 0,
+     "because": "La racine sort en premier et cherche l’eau."
+    },
+    {
+     "q": "Une plante enfermée dans un placard noir manque de…",
+     "choices": [
+      "bruit",
+      "sucre",
+      "lumière"
+     ],
+     "answer": 2,
+     "because": "Une plante a besoin de lumière."
+    },
+    {
+     "q": "Où mettre la graine pour qu’elle germe ?",
+     "choices": [
+      "dans un verre vide",
+      "dans du coton mouillé",
+      "dans le feu"
+     ],
+     "answer": 1,
+     "because": "La graine a besoin d’eau."
+    },
+    {
+     "q": "Mets dans l’ordre :",
+     "choices": [
+      "graine, racine, feuilles",
+      "feuilles, graine, racine",
+      "racine, feuilles, graine"
+     ],
+     "answer": 0,
+     "because": "Tout commence par la graine."
+    },
+    {
+     "q": "Trop d’eau dans le pot, tous les jours, peut…",
+     "choices": [
+      "la rendre bleue",
+      "la faire parler",
+      "abîmer la plante"
+     ],
+     "answer": 2,
+     "because": "Les racines pourrissent s’il y a trop d’eau."
+    }
+   ]
+  },
+  {
+   "id": "eau",
+   "subject": "sciences",
+   "title": "L’eau change",
+   "goal": "Connaître les trois états de l’eau.",
+   "steps": [
+    "L’eau du fleuve coule : elle est liquide.",
+    "La glace est dure : elle est solide.",
+    "Quand l’eau bout, elle devient de la vapeur : c’est un gaz.",
+    "L’eau propre n’a pas de couleur ni d’odeur."
+   ],
+   "example": {
+    "question": "Que devient un glaçon au soleil ?",
+    "steps": [
+     "La chaleur le fait fondre."
+    ],
+    "answer": "De l’eau liquide"
+   },
+   "hint": "Fait-il chaud ou froid ?",
+   "safety": "L’eau qui bout brûle. Seul un adulte s’en approche.",
+   "questions": [
+    {
+     "q": "L’eau mise au congélateur devient…",
+     "choices": [
+      "de la vapeur",
+      "de la glace",
+      "du sable"
+     ],
+     "answer": 1,
+     "because": "Le grand froid la rend solide."
+    },
+    {
+     "q": "La glace est de l’eau…",
+     "choices": [
+      "solide",
+      "liquide",
+      "gazeuse"
+     ],
+     "answer": 0,
+     "because": "Elle est dure, elle garde sa forme."
+    },
+    {
+     "q": "Au-dessus de la marmite qui bout, je vois…",
+     "choices": [
+      "de la glace qui tombe",
+      "de la terre qui vole",
+      "de la buée qui monte"
+     ],
+     "answer": 2,
+     "because": "L’eau chaude s’en va dans l’air."
+    },
+    {
+     "q": "De quelle couleur est l’eau propre ?",
+     "choices": [
+      "elle est toute rouge",
+      "elle n’a pas de couleur",
+      "elle est toute noire"
+     ],
+     "answer": 1,
+     "because": "On voit à travers."
+    },
+    {
+     "q": "Le linge mouillé sèche au soleil. Où va l’eau ?",
+     "choices": [
+      "dans l’air",
+      "dans la lune",
+      "elle reste dedans"
+     ],
+     "answer": 0,
+     "because": "L’eau devient de la vapeur."
+    }
+   ]
+  },
+  {
+   "id": "melanges",
+   "subject": "sciences",
+   "title": "Ce qui se mélange à l’eau",
+   "goal": "Savoir ce qui disparaît dans l’eau.",
+   "steps": [
+    "Le sucre disparaît dans l’eau : il est soluble.",
+    "Le sable reste au fond : il n’est pas soluble.",
+    "L’huile reste au-dessus de l’eau.",
+    "À toi : essaie avec un verre, une cuillère et un adulte."
+   ],
+   "example": {
+    "question": "Le sel dans l’eau : que se passe-t-il ?",
+    "steps": [
+     "Je remue, je ne le vois plus.",
+     "Mais l’eau est salée."
+    ],
+    "answer": "Le sel se dissout"
+   },
+   "hint": "Après avoir remué, le vois-tu encore ?",
+   "questions": [
+    {
+     "q": "Qu’est-ce qui disparaît dans l’eau ?",
+     "choices": [
+      "le caillou",
+      "le sable",
+      "le sucre"
+     ],
+     "answer": 2,
+     "because": "Le sucre se dissout."
+    },
+    {
+     "q": "Où va le sable dans un verre d’eau ?",
+     "choices": [
+      "il disparaît",
+      "au fond",
+      "il s’envole"
+     ],
+     "answer": 1,
+     "because": "Le sable ne se dissout pas."
+    },
+    {
+     "q": "L’huile versée dans l’eau…",
+     "choices": [
+      "reste au-dessus",
+      "disparaît",
+      "devient de la glace"
+     ],
+     "answer": 0,
+     "because": "L’huile ne se mélange pas à l’eau."
+    },
+    {
+     "q": "« Soluble » veut dire…",
+     "choices": [
+      "qui flotte sur l’eau",
+      "qui est très dur",
+      "qui se dissout dans l’eau"
+     ],
+     "answer": 2,
+     "because": "Le sel et le sucre sont solubles."
+    },
+    {
+     "q": "Je ne vois plus le sucre. Est-il encore là ?",
+     "choices": [
+      "non, il est parti",
+      "oui, l’eau est sucrée",
+      "non, il a brûlé"
+     ],
+     "answer": 1,
+     "because": "On le sent au goût."
+    }
+   ]
+  },
+  {
+   "id": "ombre-miroir",
+   "subject": "sciences",
+   "title": "L’ombre, le vent, le miroir",
+   "goal": "Expliquer trois petites choses de la nature.",
+   "steps": [
+    "L’ombre se forme quand un objet arrête la lumière.",
+    "Le vent, c’est de l’air qui bouge.",
+    "Le miroir renvoie la lumière : je m’y vois.",
+    "À toi : regarde ton ombre le matin, puis à midi."
+   ],
+   "example": {
+    "question": "Pourquoi as-tu une ombre au soleil ?",
+    "steps": [
+     "Mon corps arrête la lumière."
+    ],
+    "answer": "Parce que mon corps cache la lumière"
+   },
+   "hint": "Où est la lumière ?",
+   "safety": "Ne regarde jamais le soleil en face, même dans un miroir.",
+   "questions": [
+    {
+     "q": "Le soleil est devant toi. Ton ombre est…",
+     "choices": [
+      "derrière toi",
+      "devant toi",
+      "sur ta tête"
+     ],
+     "answer": 0,
+     "because": "L’ombre est du côté opposé à la lumière."
+    },
+    {
+     "q": "Le vent est fait…",
+     "choices": [
+      "d’eau",
+      "de sable",
+      "d’air"
+     ],
+     "answer": 2,
+     "because": "Le vent est de l’air qui bouge."
+    },
+    {
+     "q": "Qu’est-ce que le vent fait bouger ?",
+     "choices": [
+      "la montagne",
+      "le moulinet",
+      "la maison"
+     ],
+     "answer": 1,
+     "because": "Le vent fait tourner le moulinet."
+    },
+    {
+     "q": "À quoi sert un miroir ?",
+     "choices": [
+      "à se voir",
+      "à couper",
+      "à écouter"
+     ],
+     "answer": 0,
+     "because": "Il renvoie la lumière."
+    },
+    {
+     "q": "Dans le noir complet, as-tu une ombre ?",
+     "choices": [
+      "oui, une grande",
+      "oui, une rouge",
+      "non"
+     ],
+     "answer": 2,
+     "because": "Sans lumière, pas d’ombre."
+    }
+   ]
+  },
+  {
+   "id": "outils",
+   "subject": "sciences",
+   "title": "Les outils et les matériaux",
+   "goal": "Dire à quoi sert un outil et de quoi est fait un objet.",
+   "steps": [
+    "Le pinceau sert à peindre.",
+    "Le marteau sert à taper.",
+    "La truelle sert à étaler le ciment.",
+    "La clé sert à serrer.",
+    "Les objets sont en bois, en métal, en verre, en argile, en raphia…"
+   ],
+   "example": {
+    "question": "En quoi est faite une marmite ?",
+    "steps": [
+     "Elle est dure et va sur le feu."
+    ],
+    "answer": "En métal"
+   },
+   "hint": "Imagine l’outil dans ta main.",
+   "safety": "Un outil n’est pas un jouet. Demande à un adulte.",
+   "questions": [
+    {
+     "q": "Pour peindre, je prends…",
+     "choices": [
+      "un marteau",
+      "un pinceau",
+      "une clé"
+     ],
+     "answer": 1,
+     "because": "Le pinceau étale la peinture."
+    },
+    {
+     "q": "Le maçon étale le ciment avec…",
+     "choices": [
+      "une truelle",
+      "un crayon",
+      "des ciseaux"
+     ],
+     "answer": 0,
+     "because": "La truelle est l’outil du maçon."
+    },
+    {
+     "q": "Pour enfoncer un clou, il faut…",
+     "choices": [
+      "un pinceau",
+      "une éponge",
+      "un marteau"
+     ],
+     "answer": 2,
+     "because": "Le marteau tape sur le clou."
+    },
+    {
+     "q": "Quel objet se casse facilement ?",
+     "choices": [
+      "une cuillère en métal",
+      "un verre",
+      "un ballon"
+     ],
+     "answer": 1,
+     "because": "Le verre est fragile."
+    },
+    {
+     "q": "Une table est souvent faite en…",
+     "choices": [
+      "bois",
+      "papier",
+      "raphia"
+     ],
+     "answer": 0,
+     "because": "Le bois est solide."
+    }
+   ]
+  },
+  {
+   "id": "codes",
+   "subject": "sciences",
+   "title": "Les signes et les codes",
+   "goal": "Lire un message sans mots.",
+   "steps": [
+    "Un signe veut dire quelque chose.",
+    "Le feu rouge veut dire : arrête-toi.",
+    "Un code remplace des lettres par des signes.",
+    "À toi : invente un code secret avec un ami."
+   ],
+   "example": {
+    "question": "Code : ★ = a, ● = m. Que veut dire ●★ ?",
+    "steps": [
+     "● c’est m.",
+     "★ c’est a."
+    ],
+    "answer": "ma"
+   },
+   "hint": "Remplace un signe à la fois.",
+   "questions": [
+    {
+     "q": "Code : ★ = a, ● = p. Que lis-tu ? ●★●★",
+     "choices": [
+      "pipi",
+      "apap",
+      "papa"
+     ],
+     "answer": 2,
+     "because": "p, a, p, a."
+    },
+    {
+     "q": "Le feu rouge veut dire…",
+     "choices": [
+      "cours",
+      "arrête-toi",
+      "chante"
+     ],
+     "answer": 1,
+     "because": "Au rouge, on s’arrête."
+    },
+    {
+     "q": "Code : 1 = a, 2 = b, 3 = c. Quel mot est 2-1-3 ?",
+     "choices": [
+      "bac",
+      "cab",
+      "abc"
+     ],
+     "answer": 0,
+     "because": "2 c’est b, 1 c’est a, 3 c’est c."
+    },
+    {
+     "q": "Le maître met un doigt sur sa bouche. Il veut dire…",
+     "choices": [
+      "venez manger",
+      "levez-vous",
+      "silence"
+     ],
+     "answer": 2,
+     "because": "C’est le signe du silence."
+    },
+    {
+     "q": "Une tête de mort sur une bouteille veut dire…",
+     "choices": [
+      "c’est bon à boire",
+      "danger",
+      "c’est un jouet"
+     ],
+     "answer": 1,
+     "because": "Ne touche pas : c’est du poison."
+    }
+   ]
+  },
+  {
+   "id": "hygiene",
+   "subject": "sante",
+   "title": "Être propre pour rester en bonne santé",
+   "goal": "Connaître les bons gestes.",
+   "steps": [
+    "Je me lave les mains avec du savon.",
+    "Je me brosse les dents.",
+    "Je bois de l’eau propre.",
+    "Je dors sous une moustiquaire."
+   ],
+   "example": {
+    "question": "Quand faut-il se laver les mains ?",
+    "steps": [
+     "Avant de manger.",
+     "Après les toilettes."
+    ],
+    "answer": "Avant de manger et après les toilettes"
+   },
+   "hint": "Pense aux microbes, trop petits pour être vus.",
+   "questions": [
+    {
+     "q": "Avec quoi se lave-t-on les mains ?",
+     "choices": [
+      "de l’eau et du savon",
+      "du sable et de la terre",
+      "un chiffon tout sec"
+     ],
+     "answer": 0,
+     "because": "Le savon enlève les microbes."
+    },
+    {
+     "q": "La moustiquaire protège contre…",
+     "choices": [
+      "la pluie",
+      "le bruit",
+      "les moustiques"
+     ],
+     "answer": 2,
+     "because": "Certains moustiques donnent le paludisme."
+    },
+    {
+     "q": "Quelle eau faut-il boire ?",
+     "choices": [
+      "l’eau d’une flaque",
+      "de l’eau propre",
+      "l’eau du caniveau"
+     ],
+     "answer": 1,
+     "because": "L’eau sale peut rendre malade."
+    },
+    {
+     "q": "Combien de fois par jour se brosse-t-on les dents ?",
+     "choices": [
+      "deux fois",
+      "jamais",
+      "une fois par an"
+     ],
+     "answer": 0,
+     "because": "Le matin et le soir."
+    }
+   ]
+  },
+  {
+   "id": "vetements",
+   "subject": "sante",
+   "title": "Des vêtements et un lit propres",
+   "goal": "Prendre soin de ses affaires.",
+   "steps": [
+    "Je change de vêtements quand ils sont sales.",
+    "On les lave et on les sèche au soleil.",
+    "Je range mes chaussures et je les nettoie.",
+    "On lave aussi les draps du lit.",
+    "À toi : range tes affaires ce soir."
+   ],
+   "example": {
+    "question": "Ta chemise est pleine de boue. Que fais-tu ?",
+    "steps": [
+     "Elle est sale : je l’enlève."
+    ],
+    "answer": "Je la mets à laver"
+   },
+   "hint": "Propre ou sale ?",
+   "questions": [
+    {
+     "q": "Que fait-on des vêtements sales ?",
+     "choices": [
+      "on les lave",
+      "on les remet",
+      "on les cache"
+     ],
+     "answer": 0,
+     "because": "Un vêtement propre protège la peau."
+    },
+    {
+     "q": "Où range-t-on les vêtements propres ?",
+     "choices": [
+      "par terre",
+      "dans la cour",
+      "dans l’armoire"
+     ],
+     "answer": 2,
+     "because": "Rangés, ils restent propres."
+    },
+    {
+     "q": "Pourquoi porte-t-on des chaussures dehors ?",
+     "choices": [
+      "pour parler plus fort",
+      "pour protéger ses pieds",
+      "pour voir plus loin"
+     ],
+     "answer": 1,
+     "because": "Elles protègent des blessures et des chiques."
+    },
+    {
+     "q": "Avec quoi nettoie-t-on les draps ?",
+     "choices": [
+      "de l’eau et du savon",
+      "du sable et de la terre",
+      "un chiffon tout sec"
+     ],
+     "answer": 0,
+     "because": "Le savon enlève la saleté."
+    },
+    {
+     "q": "Ta chemise est déchirée. Un adulte peut…",
+     "choices": [
+      "la manger",
+      "la mouiller",
+      "la recoudre"
+     ],
+     "answer": 2,
+     "because": "On répare avec du fil et une aiguille."
+    }
+   ]
+  },
+  {
+   "id": "aliments",
+   "subject": "sante",
+   "title": "Bien choisir ce que l’on mange",
+   "goal": "Reconnaître un aliment abîmé.",
+   "steps": [
+    "Un aliment abîmé sent mauvais ou change de couleur.",
+    "Une boîte bombée est dangereuse.",
+    "On regarde la date sur l’étiquette.",
+    "On lave les fruits et on couvre la nourriture."
+   ],
+   "example": {
+    "question": "Des mouches sont sur le poisson. Est-il propre ?",
+    "steps": [
+     "Les mouches se posent sur la saleté."
+    ],
+    "answer": "Non, il est souillé"
+   },
+   "hint": "Regarde, sens, et demande à un adulte.",
+   "questions": [
+    {
+     "q": "La viande sent très mauvais. Que fait-on ?",
+     "choices": [
+      "on la mange vite",
+      "on ne la mange pas",
+      "on la donne à un ami"
+     ],
+     "answer": 1,
+     "because": "Elle est abîmée et peut rendre malade."
+    },
+    {
+     "q": "Pourquoi couvrir la nourriture ?",
+     "choices": [
+      "à cause des mouches",
+      "pour la cacher à papa",
+      "pour la colorer"
+     ],
+     "answer": 0,
+     "because": "Les mouches apportent des microbes."
+    },
+    {
+     "q": "Avant de manger une mangue, je…",
+     "choices": [
+      "la jette par terre",
+      "la frotte dans le sable",
+      "la lave"
+     ],
+     "answer": 2,
+     "because": "L’eau propre enlève la saleté."
+    },
+    {
+     "q": "La boîte de conserve est bombée. Que fais-tu ?",
+     "choices": [
+      "je l’ouvre tout seul",
+      "je le dis à un adulte",
+      "je goûte un peu"
+     ],
+     "answer": 1,
+     "because": "Une boîte bombée peut être dangereuse."
+    },
+    {
+     "q": "Où garde-t-on l’eau à boire ?",
+     "choices": [
+      "dans un bidon propre et fermé",
+      "dans un seau ouvert",
+      "dans une flaque"
+     ],
+     "answer": 0,
+     "because": "Fermé, le bidon garde l’eau propre."
+    }
+   ]
+  },
+  {
+   "id": "milieu-propre",
+   "subject": "sante",
+   "title": "Une école et une maison propres",
+   "goal": "Aider à garder les lieux propres.",
+   "steps": [
+    "On balaie la cour.",
+    "On met les déchets à la poubelle.",
+    "On arrose les plantes et on plante des arbres.",
+    "À toi : ramasse trois papiers avec ton école ou ta famille."
+   ],
+   "example": {
+    "question": "Tu vois une bouteille vide dans la cour. Que fais-tu ?",
+    "steps": [
+     "C’est un déchet."
+    ],
+    "answer": "Je la mets à la poubelle"
+   },
+   "hint": "Où est la bonne place de cette chose ?",
+   "questions": [
+    {
+     "q": "Avec quoi balaie-t-on ?",
+     "choices": [
+      "une louche",
+      "un cahier",
+      "un balai"
+     ],
+     "answer": 2,
+     "because": "Le balai pousse la poussière."
+    },
+    {
+     "q": "Après avoir mangé une banane, la peau va…",
+     "choices": [
+      "sur la route",
+      "à la poubelle",
+      "sur la chaise"
+     ],
+     "answer": 1,
+     "because": "Par terre, quelqu’un peut glisser."
+    },
+    {
+     "q": "Pourquoi planter un arbre à l’école ?",
+     "choices": [
+      "il donne de l’ombre",
+      "il fait du bruit",
+      "il mange les cahiers"
+     ],
+     "answer": 0,
+     "because": "L’arbre donne de l’ombre et retient la terre."
+    },
+    {
+     "q": "Pourquoi vider l’eau des vieux pneus ?",
+     "choices": [
+      "l’eau est trop chaude",
+      "les poissons dorment",
+      "les moustiques y pondent"
+     ],
+     "answer": 2,
+     "because": "Moins d’eau qui stagne, moins de moustiques."
+    },
+    {
+     "q": "Qui garde la classe propre ?",
+     "choices": [
+      "seulement le maître",
+      "tout le monde",
+      "personne"
+     ],
+     "answer": 1,
+     "because": "Chacun aide un peu."
+    }
+   ]
+  },
+  {
+   "id": "maladies",
+   "subject": "sante",
+   "title": "Se protéger des maladies",
+   "goal": "Connaître les gestes qui protègent.",
+   "steps": [
+    "Le paludisme vient de la piqûre d’un moustique.",
+    "L’eau sale donne la diarrhée.",
+    "Trop de sucre et des dents sales donnent des caries.",
+    "Le vaccin aide le corps à se défendre.",
+    "Quand j’ai mal, je le dis à un adulte."
+   ],
+   "example": {
+    "question": "Comment éviter la piqûre des moustiques la nuit ?",
+    "steps": [
+     "Je dors sous quelque chose qui les arrête."
+    ],
+    "answer": "Avec une moustiquaire"
+   },
+   "hint": "D’où vient la maladie ?",
+   "safety": "Ne prends jamais un médicament sans un adulte.",
+   "questions": [
+    {
+     "q": "Quel animal donne le paludisme ?",
+     "choices": [
+      "le moustique",
+      "la poule",
+      "le chat"
+     ],
+     "answer": 0,
+     "because": "Certains moustiques le donnent en piquant."
+    },
+    {
+     "q": "Pour éviter la diarrhée, je me lave…",
+     "choices": [
+      "les cheveux",
+      "les oreilles",
+      "les mains"
+     ],
+     "answer": 2,
+     "because": "Les mains portent des microbes à la bouche."
+    },
+    {
+     "q": "À quoi sert un vaccin ?",
+     "choices": [
+      "à grandir en un jour",
+      "à protéger d’une maladie",
+      "à mieux chanter"
+     ],
+     "answer": 1,
+     "because": "Il prépare le corps à se défendre."
+    },
+    {
+     "q": "Tu as très mal au ventre. Que fais-tu ?",
+     "choices": [
+      "je le dis à un adulte",
+      "je le cache à tous",
+      "je prends un médicament tout seul"
+     ],
+     "answer": 0,
+     "because": "Un adulte peut t’emmener au centre de santé."
+    },
+    {
+     "q": "Les yeux rouges d’un ami coulent. Il faut…",
+     "choices": [
+      "partager sa serviette",
+      "lui frotter les yeux",
+      "se laver les mains et le dire"
+     ],
+     "answer": 2,
+     "because": "Une conjonctivite peut passer d’un enfant à l’autre."
+    }
+   ]
+  },
+  {
+   "id": "famille",
+   "subject": "civisme",
+   "title": "Ma famille",
+   "goal": "Nommer les membres de la famille.",
+   "steps": [
+    "La petite famille : les parents et les enfants.",
+    "La grande famille : les grands-parents, les oncles, les tantes, les cousins.",
+    "Toutes les familles ne sont pas pareilles.",
+    "À toi : dessine ta famille."
+   ],
+   "example": {
+    "question": "Qui est le frère de ta maman ?",
+    "steps": [
+     "Il est un homme de la famille de maman."
+    ],
+    "answer": "Mon oncle"
+   },
+   "hint": "Dessine les personnes et relie-les.",
+   "questions": [
+    {
+     "q": "La maman de ton papa est…",
+     "choices": [
+      "ta tante",
+      "ta grand-mère",
+      "ta sœur"
+     ],
+     "answer": 1,
+     "because": "La maman d’un parent est une grand-mère."
+    },
+    {
+     "q": "La sœur de ton papa est…",
+     "choices": [
+      "ta tante",
+      "ta cousine",
+      "ta grand-mère"
+     ],
+     "answer": 0,
+     "because": "La sœur d’un parent est une tante."
+    },
+    {
+     "q": "L’enfant de ton oncle est…",
+     "choices": [
+      "ton grand-père",
+      "ton père",
+      "ton cousin"
+     ],
+     "answer": 2,
+     "because": "Les enfants des oncles et tantes sont des cousins."
+    },
+    {
+     "q": "Dans une famille, on…",
+     "choices": [
+      "se moque",
+      "s’entraide",
+      "s’ignore"
+     ],
+     "answer": 1,
+     "because": "Chacun aide les autres."
+    },
+    {
+     "q": "Qui peut faire partie d’une grande famille ?",
+     "choices": [
+      "les oncles et les tantes",
+      "les bus et les taxis",
+      "les pluies et le vent"
+     ],
+     "answer": 0,
+     "because": "La grande famille réunit beaucoup de personnes."
+    }
+   ]
+  },
+  {
+   "id": "droits",
+   "subject": "civisme",
+   "title": "Mes droits et mes devoirs",
+   "goal": "Savoir ce que je peux demander et ce que je dois faire.",
+   "steps": [
+    "Un droit, c’est ce que chaque enfant doit recevoir.",
+    "J’ai le droit d’aller à l’école, d’être soigné et d’être protégé.",
+    "Un devoir, c’est ce que je dois faire : aider, écouter, respecter.",
+    "Les filles et les garçons ont les mêmes droits."
+   ],
+   "example": {
+    "question": "Aller à l’école : est-ce un droit ?",
+    "steps": [
+     "Chaque enfant doit pouvoir apprendre."
+    ],
+    "answer": "Oui"
+   },
+   "hint": "Est-ce que je reçois, ou est-ce que je fais ?",
+   "safety": "Si quelqu’un te fait du mal, dis-le à un adulte de confiance, même si on te demande de garder le secret.",
+   "questions": [
+    {
+     "q": "Qui a le droit d’aller à l’école ?",
+     "choices": [
+      "seulement les garçons",
+      "seulement les grands",
+      "tous les enfants"
+     ],
+     "answer": 2,
+     "because": "Filles et garçons ont les mêmes droits."
+    },
+    {
+     "q": "Quel est un devoir ?",
+     "choices": [
+      "être soigné",
+      "ranger ses affaires",
+      "avoir un nom"
+     ],
+     "answer": 1,
+     "because": "Un devoir est une chose que je fais."
+    },
+    {
+     "q": "Quel est un droit ?",
+     "choices": [
+      "être protégé",
+      "frapper les autres",
+      "casser une chaise"
+     ],
+     "answer": 0,
+     "because": "Chaque enfant doit être protégé."
+    },
+    {
+     "q": "Quelqu’un te fait du mal. Tu peux…",
+     "choices": [
+      "garder toujours le secret",
+      "croire que c’est ta faute",
+      "le dire à un adulte de confiance"
+     ],
+     "answer": 2,
+     "because": "Tu as le droit d’être protégé. Ce n’est jamais ta faute."
+    },
+    {
+     "q": "À la maison, chacun peut dire son avis…",
+     "choices": [
+      "en criant très fort",
+      "en parlant calmement",
+      "en tapant du pied"
+     ],
+     "answer": 1,
+     "because": "On parle et on écoute."
+    }
+   ]
+  },
+  {
+   "id": "symboles",
+   "subject": "civisme",
+   "title": "Les symboles du Congo",
+   "goal": "Connaître le drapeau, la devise et l’hymne.",
+   "steps": [
+    "Le drapeau du Congo est vert, jaune et rouge.",
+    "La devise est : Unité, Travail, Progrès.",
+    "L’hymne national s’appelle La Congolaise.",
+    "Quand on lève le drapeau, je suis debout, calme et silencieux.",
+    "À toi : dessine et colorie le drapeau."
+   ],
+   "example": {
+    "question": "Comment s’appelle l’hymne du Congo ?",
+    "steps": [
+     "C’est le chant de tout le pays."
+    ],
+    "answer": "La Congolaise"
+   },
+   "hint": "Pense au drapeau de ton école.",
+   "questions": [
+    {
+     "q": "Quelles sont les couleurs du drapeau du Congo ?",
+     "choices": [
+      "vert, jaune, rouge",
+      "bleu, blanc, rouge",
+      "noir, jaune, bleu"
+     ],
+     "answer": 0,
+     "because": "La bande jaune passe en travers."
+    },
+    {
+     "q": "Quelle est la devise du Congo ?",
+     "choices": [
+      "Paix, Pain, Pluie",
+      "Jouer, Rire, Chanter",
+      "Unité, Travail, Progrès"
+     ],
+     "answer": 2,
+     "because": "Ces trois mots sont la devise du pays."
+    },
+    {
+     "q": "Pendant le lever du drapeau, je…",
+     "choices": [
+      "cours partout dans la cour",
+      "reste debout et silencieux",
+      "mange un bon beignet"
+     ],
+     "answer": 1,
+     "because": "C’est une marque de respect."
+    },
+    {
+     "q": "Quelle est la capitale du Congo ?",
+     "choices": [
+      "Brazzaville",
+      "Pointe-Noire",
+      "Dolisie"
+     ],
+     "answer": 0,
+     "because": "Brazzaville est au bord du fleuve Congo."
+    },
+    {
+     "q": "Quand fête-t-on l’indépendance du Congo ?",
+     "choices": [
+      "le 25 décembre",
+      "le 1er janvier",
+      "le 15 août"
+     ],
+     "answer": 2,
+     "because": "Le Congo est indépendant depuis le 15 août 1960."
+    }
+   ]
+  },
+  {
+   "id": "institutions",
+   "subject": "civisme",
+   "title": "Qui dirige le pays ?",
+   "goal": "Connaître les institutions.",
+   "steps": [
+    "Le président de la République est à la tête du pays.",
+    "Le gouvernement réunit les ministres.",
+    "Le parlement vote les lois.",
+    "Une loi est une règle pour tout le monde."
+   ],
+   "example": {
+    "question": "Qui vote les lois ?",
+    "steps": [
+     "Des personnes élues se réunissent et votent."
+    ],
+    "answer": "Le parlement"
+   },
+   "hint": "Dirige, travaille avec lui, ou vote les lois ?",
+   "questions": [
+    {
+     "q": "Qui est à la tête du pays ?",
+     "choices": [
+      "le pêcheur",
+      "le président",
+      "le docteur"
+     ],
+     "answer": 1,
+     "because": "Le président de la République dirige le pays."
+    },
+    {
+     "q": "Les ministres travaillent ensemble dans…",
+     "choices": [
+      "le gouvernement",
+      "la cuisine",
+      "l’équipe de football"
+     ],
+     "answer": 0,
+     "because": "Le gouvernement réunit les ministres."
+    },
+    {
+     "q": "Une loi, c’est…",
+     "choices": [
+      "un jeu de cartes",
+      "une belle chanson",
+      "une règle pour tous"
+     ],
+     "answer": 2,
+     "because": "Tout le monde doit respecter la loi."
+    },
+    {
+     "q": "Le parlement sert à…",
+     "choices": [
+      "vendre du poisson",
+      "voter les lois",
+      "soigner les malades"
+     ],
+     "answer": 1,
+     "because": "Les élus discutent et votent."
+    },
+    {
+     "q": "Dans la classe, qui veille aux règles ?",
+     "choices": [
+      "la maîtresse ou le maître",
+      "le tableau et la craie",
+      "la porte et la fenêtre"
+     ],
+     "answer": 0,
+     "because": "Elle ou il aide chacun à les respecter."
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "subject": "civisme",
+   "title": "Prudence dans la rue",
+   "goal": "Marcher et traverser sans danger.",
+   "steps": [
+    "Je marche sur le trottoir.",
+    "Sans trottoir, je marche à gauche pour voir les voitures arriver.",
+    "Avant de traverser : je m’arrête, je regarde des deux côtés, j’écoute.",
+    "Je donne la main à un grand.",
+    "La route n’est pas un terrain de jeu."
+   ],
+   "example": {
+    "question": "Ton ballon roule sur la route. Que fais-tu ?",
+    "steps": [
+     "Une voiture peut arriver."
+    ],
+    "answer": "Je m’arrête et j’appelle un adulte"
+   },
+   "hint": "Que fait la voiture qui arrive ?",
+   "safety": "Traverse toujours avec un grand.",
+   "questions": [
+    {
+     "q": "Où marche-t-on ?",
+     "choices": [
+      "au milieu de la route",
+      "entre les voitures",
+      "sur le trottoir"
+     ],
+     "answer": 2,
+     "because": "Le trottoir est pour les piétons."
+    },
+    {
+     "q": "Avant de traverser, je…",
+     "choices": [
+      "ferme les deux yeux",
+      "regarde des deux côtés",
+      "cours le plus vite possible"
+     ],
+     "answer": 1,
+     "because": "Une voiture peut venir de chaque côté."
+    },
+    {
+     "q": "Le feu est rouge pour les voitures. Elles doivent…",
+     "choices": [
+      "s’arrêter",
+      "accélérer",
+      "klaxonner"
+     ],
+     "answer": 0,
+     "because": "Rouge veut dire stop."
+    },
+    {
+     "q": "Où peut-on jouer au ballon ?",
+     "choices": [
+      "sur la route",
+      "entre les bus",
+      "au terrain de jeu"
+     ],
+     "answer": 2,
+     "because": "La route est dangereuse."
+    },
+    {
+     "q": "Le policier lève la main vers toi. Tu…",
+     "choices": [
+      "cours",
+      "t’arrêtes",
+      "danses"
+     ],
+     "answer": 1,
+     "because": "On écoute le policier : il protège."
+    }
+   ]
+  },
+  {
+   "id": "transports",
+   "subject": "civisme",
+   "title": "Comment se déplacer ?",
+   "goal": "Nommer les moyens de transport et les voies.",
+   "steps": [
+    "À pied, à vélo, en moto, en bus, en taxi.",
+    "Le train roule sur des rails.",
+    "La pirogue et le bateau vont sur l’eau.",
+    "L’avion vole.",
+    "La rue est en ville. Le sentier est un petit chemin."
+   ],
+   "example": {
+    "question": "Comment aller de Brazzaville à Pointe-Noire sur des rails ?",
+    "steps": [
+     "Des rails : c’est le train."
+    ],
+    "answer": "En train"
+   },
+   "hint": "Terre, eau ou air ?",
+   "questions": [
+    {
+     "q": "Sur le fleuve, on voyage en…",
+     "choices": [
+      "bateau",
+      "vélo",
+      "train"
+     ],
+     "answer": 0,
+     "because": "Le bateau va sur l’eau."
+    },
+    {
+     "q": "Qu’est-ce qui vole ?",
+     "choices": [
+      "le bus",
+      "la pirogue",
+      "l’avion"
+     ],
+     "answer": 2,
+     "because": "L’avion va dans le ciel."
+    },
+    {
+     "q": "Combien de roues a un vélo ?",
+     "choices": [
+      "4",
+      "2",
+      "6"
+     ],
+     "answer": 1,
+     "because": "Une devant, une derrière."
+    },
+    {
+     "q": "À moto, on met sur sa tête…",
+     "choices": [
+      "un casque",
+      "un chapeau de paille",
+      "un seau"
+     ],
+     "answer": 0,
+     "because": "Le casque protège la tête."
+    },
+    {
+     "q": "Un petit chemin dans la forêt s’appelle…",
+     "choices": [
+      "un trottoir",
+      "un rail",
+      "un sentier"
+     ],
+     "answer": 2,
+     "because": "On y marche à pied."
+    }
+   ]
+  },
+  {
+   "id": "objets-dangereux",
+   "subject": "civisme",
+   "title": "Un objet bizarre ? Je ne touche pas",
+   "goal": "Reconnaître un danger et prévenir.",
+   "steps": [
+    "Certains vieux objets de guerre peuvent exploser.",
+    "Je ne m’approche pas.",
+    "Je ne touche pas et je ne lance rien dessus.",
+    "Je repars doucement, par le même chemin.",
+    "Je le dis vite à un adulte."
+   ],
+   "example": {
+    "question": "Tu vois un objet en métal bizarre dans l’herbe. Que fais-tu ?",
+    "steps": [
+     "Je ne sais pas ce que c’est.",
+     "Il peut être dangereux."
+    ],
+    "answer": "Je ne touche pas et je préviens un adulte"
+   },
+   "hint": "Le plus sûr est toujours de ne pas toucher.",
+   "safety": "Ne touche jamais un objet inconnu en métal. Éloigne-toi et préviens un adulte.",
+   "questions": [
+    {
+     "q": "Je vois un objet inconnu en métal. Je…",
+     "choices": [
+      "le ramasse",
+      "ne le touche pas",
+      "tape dessus"
+     ],
+     "answer": 1,
+     "because": "Il peut exploser."
+    },
+    {
+     "q": "À qui le dire ?",
+     "choices": [
+      "à un adulte",
+      "à personne",
+      "à mon chat"
+     ],
+     "answer": 0,
+     "because": "L’adulte appellera la police ou les autorités."
+    },
+    {
+     "q": "Mon ami veut le lancer. Je lui dis…",
+     "choices": [
+      "Lance plus fort !",
+      "Donne-le-moi !",
+      "Non, viens, on s’en va !"
+     ],
+     "answer": 2,
+     "because": "On s’éloigne ensemble, sans toucher."
+    },
+    {
+     "q": "Un panneau rouge avec une tête de mort veut dire…",
+     "choices": [
+      "terrain de jeu",
+      "danger, n’entre pas",
+      "école"
+     ],
+     "answer": 1,
+     "because": "On ne dépasse jamais ce panneau."
+    },
+    {
+     "q": "Des bandes rouges et blanches ferment un chemin. Je…",
+     "choices": [
+      "reste dehors",
+      "passe dessous",
+      "les enlève"
+     ],
+     "answer": 0,
+     "because": "Elles montrent un endroit dangereux."
+    }
+   ]
+  },
+  {
+   "id": "bonne-conduite",
+   "subject": "civisme",
+   "title": "Bien se conduire",
+   "goal": "Être à l’heure, soigneux et honnête.",
+   "steps": [
+    "Être ponctuel, c’est arriver à l’heure.",
+    "Être soigneux, c’est prendre soin de ses affaires.",
+    "Être honnête, c’est dire la vérité.",
+    "Tout le monde fait des erreurs. On le dit et on répare."
+   ],
+   "example": {
+    "question": "Tu as cassé la règle de ton ami. Que fais-tu ?",
+    "steps": [
+     "Je dis la vérité.",
+     "Je demande pardon."
+    ],
+    "answer": "Je le lui dis et je m’excuse"
+   },
+   "hint": "Que voudrais-tu qu’on fasse pour toi ?",
+   "questions": [
+    {
+     "q": "Arriver à l’heure, c’est être…",
+     "choices": [
+      "bavard",
+      "gourmand",
+      "ponctuel"
+     ],
+     "answer": 2,
+     "because": "Ponctuel veut dire à l’heure."
+    },
+    {
+     "q": "Tu trouves le stylo d’un ami. Tu…",
+     "choices": [
+      "le gardes",
+      "le lui rends",
+      "le casses"
+     ],
+     "answer": 1,
+     "because": "Être honnête, c’est rendre."
+    },
+    {
+     "q": "Pour parler en classe, je…",
+     "choices": [
+      "lève la main",
+      "crie",
+      "tape sur la table"
+     ],
+     "answer": 0,
+     "because": "Chacun parle à son tour."
+    },
+    {
+     "q": "Une vieille dame n’a pas de place dans le bus. Tu…",
+     "choices": [
+      "regardes ailleurs",
+      "ris avec tes amis",
+      "lui donnes ta place"
+     ],
+     "answer": 2,
+     "because": "On respecte les personnes âgées."
+    },
+    {
+     "q": "Tu n’as pas réussi ton exercice. Tu…",
+     "choices": [
+      "déchires le cahier",
+      "essaies encore",
+      "te caches"
+     ],
+     "answer": 1,
+     "because": "On apprend en essayant."
+    }
+   ]
+  },
+  {
+   "id": "entraide",
+   "subject": "civisme",
+   "title": "S’aider et partager",
+   "goal": "Comprendre la solidarité.",
+   "steps": [
+    "S’entraider, c’est donner un coup de main.",
+    "À plusieurs, le travail est plus facile.",
+    "Partager, c’est donner une partie de ce qu’on a.",
+    "À toi : aide quelqu’un aujourd’hui."
+   ],
+   "example": {
+    "question": "Ton ami tombe dans la cour. Que fais-tu ?",
+    "steps": [
+     "Il a mal."
+    ],
+    "answer": "Je l’aide et j’appelle un adulte"
+   },
+   "hint": "De quoi l’autre a-t-il besoin ?",
+   "questions": [
+    {
+     "q": "Un ami n’a pas de crayon. Tu…",
+     "choices": [
+      "lui en prêtes un",
+      "te moques de lui",
+      "caches les tiens"
+     ],
+     "answer": 0,
+     "because": "Prêter, c’est aider."
+    },
+    {
+     "q": "Un nouvel élève est tout seul. Tu…",
+     "choices": [
+      "l’ignores",
+      "le pousses",
+      "l’invites à jouer"
+     ],
+     "answer": 2,
+     "because": "Il se sentira bien accueilli."
+    },
+    {
+     "q": "Pourquoi nettoyer la classe ensemble ?",
+     "choices": [
+      "c’est plus sale",
+      "c’est plus rapide",
+      "c’est interdit"
+     ],
+     "answer": 1,
+     "because": "À plusieurs, chacun fait un petit morceau."
+    },
+    {
+     "q": "Vous êtes 2 et il y a 4 beignets. Le partage juste, c’est…",
+     "choices": [
+      "2 chacun",
+      "4 pour toi",
+      "3 et 1"
+     ],
+     "answer": 0,
+     "because": "2 et 2 font 4."
+    },
+    {
+     "q": "Quelqu’un t’a aidé. Tu dis…",
+     "choices": [
+      "Tais-toi !",
+      "Encore !",
+      "Merci !"
+     ],
+     "answer": 2,
+     "because": "On remercie."
+    }
+   ]
+  },
+  {
+   "id": "me-connaitre",
+   "subject": "civisme",
+   "title": "Je me connais",
+   "goal": "Parler de ses talents et de ses sentiments.",
+   "steps": [
+    "Je peux être content, triste, fâché ou inquiet.",
+    "Tous les sentiments ont le droit d’exister.",
+    "J’ai des choses que je fais bien.",
+    "J’ai des choses que j’apprends encore.",
+    "À toi : dis une chose que tu fais bien."
+   ],
+   "example": {
+    "question": "Tu as peur avant de réciter. Que peux-tu faire ?",
+    "steps": [
+     "Je respire lentement.",
+     "Je le dis à quelqu’un."
+    ],
+    "answer": "Respirer et en parler"
+   },
+   "hint": "Pense à ce que ton corps ressent.",
+   "questions": [
+    {
+     "q": "Ton ami pleure. Il est peut-être…",
+     "choices": [
+      "très content",
+      "triste",
+      "endormi"
+     ],
+     "answer": 1,
+     "because": "On pleure souvent quand on est triste."
+    },
+    {
+     "q": "Je n’arrive pas encore à lire ce mot. Je me dis…",
+     "choices": [
+      "je vais y arriver",
+      "je ne sais rien faire",
+      "je ne veux plus lire"
+     ],
+     "answer": 0,
+     "because": "On apprend petit à petit."
+    },
+    {
+     "q": "Je suis fâché. Que faire ?",
+     "choices": [
+      "taper",
+      "casser un jouet",
+      "respirer et parler"
+     ],
+     "answer": 2,
+     "because": "Les mots aident à se calmer."
+    },
+    {
+     "q": "Un talent, c’est…",
+     "choices": [
+      "une maladie qui se soigne",
+      "une chose que je fais bien",
+      "un vêtement très chaud"
+     ],
+     "answer": 1,
+     "because": "Chanter, courir, dessiner peuvent être des talents."
+    },
+    {
+     "q": "Mon ami dessine bien. Moi, je cours vite. Nous sommes…",
+     "choices": [
+      "différents, et c’est bien",
+      "pareils en tout point",
+      "des ennemis pour toujours"
+     ],
+     "answer": 0,
+     "because": "Chacun a ses talents."
+    }
+   ]
+  },
+  {
+   "id": "differends",
+   "subject": "civisme",
+   "title": "Régler une dispute",
+   "goal": "Se mettre d’accord sans se battre.",
+   "steps": [
+    "Je m’arrête et je respire.",
+    "Je dis ce que je ressens, sans insulter.",
+    "J’écoute l’autre.",
+    "On cherche une solution ensemble.",
+    "Si je n’y arrive pas, j’appelle un adulte."
+   ],
+   "example": {
+    "question": "Deux enfants veulent la même balle. Que proposer ?",
+    "steps": [
+     "Chacun veut jouer."
+    ],
+    "answer": "Jouer ensemble ou chacun son tour"
+   },
+   "hint": "Quelle réponse aide les deux enfants ?",
+   "questions": [
+    {
+     "q": "Un ami te prend ton cahier. Tu lui dis…",
+     "choices": [
+      "Tu es vraiment trop bête !",
+      "Je vais te frapper !",
+      "Rends-le-moi, s’il te plaît."
+     ],
+     "answer": 2,
+     "because": "On parle calmement."
+    },
+    {
+     "q": "Tu as fait mal à quelqu’un. Tu dis…",
+     "choices": [
+      "C’est bien fait !",
+      "Je te demande pardon.",
+      "Ce n’est rien."
+     ],
+     "answer": 1,
+     "because": "S’excuser aide à faire la paix."
+    },
+    {
+     "q": "Deux enfants se battent. Tu…",
+     "choices": [
+      "appelles un adulte",
+      "les encourages",
+      "te bats aussi"
+     ],
+     "answer": 0,
+     "because": "Un adulte peut les séparer sans danger."
+    },
+    {
+     "q": "On te dit pardon. Tu peux…",
+     "choices": [
+      "te venger demain",
+      "crier plus fort",
+      "accepter et rejouer"
+     ],
+     "answer": 2,
+     "because": "Pardonner aide à redevenir amis."
+    },
+    {
+     "q": "Que peut causer une bagarre ?",
+     "choices": [
+      "des bonbons",
+      "des blessures",
+      "de bonnes notes"
+     ],
+     "answer": 1,
+     "because": "On peut se faire mal et abîmer des choses."
+    }
+   ]
+  },
+  {
+   "id": "paix",
+   "subject": "civisme",
+   "title": "Vivre en paix, tous différents",
+   "goal": "Respecter chacun et aimer la paix.",
+   "steps": [
+    "Nous sommes différents : taille, couleur, langue, façon de marcher.",
+    "Nous avons tous les mêmes droits.",
+    "La paix, c’est vivre ensemble sans violence.",
+    "En paix, on va à l’école, on travaille, on voyage."
+   ],
+   "example": {
+    "question": "Une élève est en fauteuil roulant. Peut-elle jouer avec vous ?",
+    "steps": [
+     "Elle a envie de jouer, comme toi.",
+     "On adapte le jeu."
+    ],
+    "answer": "Oui, bien sûr"
+   },
+   "hint": "Et si c’était toi ?",
+   "questions": [
+    {
+     "q": "Un enfant albinos arrive en classe. Tu…",
+     "choices": [
+      "joues avec lui",
+      "te moques de lui",
+      "changes de place"
+     ],
+     "answer": 0,
+     "because": "Sa peau est différente. Il a les mêmes droits."
+    },
+    {
+     "q": "Une amie parle une autre langue à la maison. C’est…",
+     "choices": [
+      "une faute",
+      "une maladie",
+      "une richesse"
+     ],
+     "answer": 2,
+     "because": "Au Congo, on parle beaucoup de langues."
+    },
+    {
+     "q": "La paix, c’est…",
+     "choices": [
+      "rester toujours tout seul",
+      "vivre ensemble sans violence",
+      "gagner toutes les bagarres"
+     ],
+     "answer": 1,
+     "because": "En paix, on se parle et on se respecte."
+    },
+    {
+     "q": "Quand le pays est en paix, les enfants peuvent…",
+     "choices": [
+      "aller à l’école",
+      "avoir peur",
+      "se cacher"
+     ],
+     "answer": 0,
+     "because": "La paix permet d’apprendre et de jouer."
+    },
+    {
+     "q": "On se moque d’un élève. Tu…",
+     "choices": [
+      "ris avec les autres élèves",
+      "filmes la scène pour tes amis",
+      "le défends et préviens un adulte"
+     ],
+     "answer": 2,
+     "because": "Se taire laisse l’élève tout seul."
+    }
+   ]
+  },
+  {
+   "id": "aigu-grave",
+   "subject": "musique",
+   "title": "Aigu ou grave, fort ou doux",
+   "goal": "Écouter les différences entre les sons.",
+   "steps": [
+    "Un son aigu est haut, comme le chant d’un petit oiseau.",
+    "Un son grave est bas, comme un gros tambour.",
+    "Un son peut être fort ou doux.",
+    "À toi : fais une voix aiguë, puis une voix grave."
+   ],
+   "example": {
+    "question": "Le gros tambour fait un son…",
+    "steps": [
+     "C’est un son bas et profond."
+    ],
+    "answer": "grave"
+   },
+   "hint": "Imite le son avec ta voix.",
+   "questions": [
+    {
+     "q": "Le sifflet fait un son…",
+     "choices": [
+      "grave",
+      "aigu",
+      "muet"
+     ],
+     "answer": 1,
+     "because": "Le son du sifflet est haut."
+    },
+    {
+     "q": "Le tonnerre au loin fait un son…",
+     "choices": [
+      "grave",
+      "aigu",
+      "muet"
+     ],
+     "answer": 0,
+     "because": "Le tonnerre gronde : son bas."
+    },
+    {
+     "q": "Pour ne pas réveiller le bébé, je chante…",
+     "choices": [
+      "très fort",
+      "en criant",
+      "doucement"
+     ],
+     "answer": 2,
+     "because": "Un son doux ne réveille pas."
+    },
+    {
+     "q": "Quel animal a un cri grave ?",
+     "choices": [
+      "le poussin",
+      "la vache",
+      "la souris"
+     ],
+     "answer": 1,
+     "because": "Meuh est un son bas."
+    },
+    {
+     "q": "Le contraire de « fort », pour un son, est…",
+     "choices": [
+      "doux",
+      "aigu",
+      "long"
+     ],
+     "answer": 0,
+     "because": "Fort et doux parlent du volume."
+    }
+   ]
+  },
+  {
+   "id": "bien-chanter",
+   "subject": "musique",
+   "title": "Bien se tenir pour chanter",
+   "goal": "Préparer son corps et sa voix.",
+   "steps": [
+    "Je me tiens droit, les bras le long du corps.",
+    "J’inspire par le nez : mon ventre se gonfle.",
+    "J’ouvre bien la bouche et je chante sans crier.",
+    "À toi : inspire, puis tiens « aaa » en comptant jusqu’à 5."
+   ],
+   "example": {
+    "question": "Que fait-on avant de chanter une longue phrase ?",
+    "steps": [
+     "Il faut de l’air pour chanter."
+    ],
+    "answer": "On inspire"
+   },
+   "hint": "Mets-toi debout et essaie.",
+   "questions": [
+    {
+     "q": "Pour bien chanter, je me tiens…",
+     "choices": [
+      "couché",
+      "plié en deux",
+      "droit"
+     ],
+     "answer": 2,
+     "because": "L’air passe mieux."
+    },
+    {
+     "q": "Inspirer, c’est…",
+     "choices": [
+      "faire sortir l’air",
+      "faire entrer l’air",
+      "fermer la bouche"
+     ],
+     "answer": 1,
+     "because": "Inspirer : l’air entre. Expirer : l’air sort."
+    },
+    {
+     "q": "Quand on chante ensemble, on…",
+     "choices": [
+      "écoute les autres",
+      "crie le plus fort",
+      "part avant tout le monde"
+     ],
+     "answer": 0,
+     "because": "On chante en même temps."
+    },
+    {
+     "q": "Comment s’appelle l’hymne national du Congo ?",
+     "choices": [
+      "La Marseillaise",
+      "La Brazzavilloise",
+      "La Congolaise"
+     ],
+     "answer": 2,
+     "because": "La Congolaise se chante debout."
+    },
+    {
+     "q": "Ta voix te fait mal. Tu…",
+     "choices": [
+      "cries plus fort",
+      "te reposes",
+      "chantes toute la nuit"
+     ],
+     "answer": 1,
+     "because": "La voix a besoin de repos."
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "subject": "musique",
+   "title": "Les notes de musique",
+   "goal": "Dire les notes dans l’ordre.",
+   "steps": [
+    "Il y a sept notes : do, ré, mi, fa, sol, la, si.",
+    "Après si, on recommence : do.",
+    "Quand on monte, les sons deviennent plus aigus.",
+    "Au CP2, on chante aussi en partant de fa.",
+    "À toi : chante les notes avec un adulte."
+   ],
+   "example": {
+    "question": "Quelle note vient après do ?",
+    "steps": [
+     "do, ré, mi…"
+    ],
+    "answer": "ré"
+   },
+   "hint": "Dis les notes depuis do.",
+   "questions": [
+    {
+     "q": "Combien y a-t-il de notes ?",
+     "choices": [
+      "7",
+      "5",
+      "10"
+     ],
+     "answer": 0,
+     "because": "do, ré, mi, fa, sol, la, si."
+    },
+    {
+     "q": "Quelle note vient après mi ?",
+     "choices": [
+      "ré",
+      "si",
+      "fa"
+     ],
+     "answer": 2,
+     "because": "do, ré, mi, fa."
+    },
+    {
+     "q": "Quelle note vient juste avant la ?",
+     "choices": [
+      "si",
+      "sol",
+      "do"
+     ],
+     "answer": 1,
+     "because": "fa, sol, la."
+    },
+    {
+     "q": "Après si, on retrouve…",
+     "choices": [
+      "do",
+      "la",
+      "mi"
+     ],
+     "answer": 0,
+     "because": "La suite recommence."
+    },
+    {
+     "q": "Je monte de do à sol. Le son devient plus…",
+     "choices": [
+      "grave",
+      "long",
+      "aigu"
+     ],
+     "answer": 2,
+     "because": "Monter, c’est aller vers l’aigu."
+    }
+   ]
+  },
+  {
+   "id": "mesure",
+   "subject": "musique",
+   "title": "Battre la mesure",
+   "goal": "Taper à 2, 3 ou 4 temps.",
+   "steps": [
+    "Le premier temps est plus fort.",
+    "À 2 temps : 1, 2, 1, 2, comme quand on marche.",
+    "À 3 temps : 1, 2, 3, 1, 2, 3.",
+    "À 4 temps : 1, 2, 3, 4.",
+    "À toi : tape dans tes mains, fort sur le 1."
+   ],
+   "example": {
+    "question": "J’entends : FORT, doux, doux, FORT, doux, doux. Combien de temps ?",
+    "steps": [
+     "Je compte d’un fort à l’autre : 1, 2, 3."
+    ],
+    "answer": "3 temps"
+   },
+   "hint": "Compte d’un temps fort jusqu’au suivant.",
+   "questions": [
+    {
+     "q": "FORT, doux, FORT, doux. C’est à…",
+     "choices": [
+      "3 temps",
+      "2 temps",
+      "4 temps"
+     ],
+     "answer": 1,
+     "because": "1 fort et 1 doux font 2 temps."
+    },
+    {
+     "q": "FORT, doux, doux, doux. C’est à…",
+     "choices": [
+      "4 temps",
+      "2 temps",
+      "3 temps"
+     ],
+     "answer": 0,
+     "because": "1 fort et 3 doux font 4 temps."
+    },
+    {
+     "q": "Quel temps tape-t-on le plus fort ?",
+     "choices": [
+      "le dernier",
+      "aucun",
+      "le premier"
+     ],
+     "answer": 2,
+     "because": "Le premier temps guide les autres."
+    },
+    {
+     "q": "Pour marcher en musique, on compte…",
+     "choices": [
+      "1, 2, 3, 4, 5",
+      "1, 2, 1, 2",
+      "5, 4, 3"
+     ],
+     "answer": 1,
+     "because": "Un pied, puis l’autre."
+    },
+    {
+     "q": "Continue le rythme : tam, tam, pa, tam, tam, …",
+     "choices": [
+      "pa",
+      "tam",
+      "boum"
+     ],
+     "answer": 0,
+     "because": "Le motif est tam, tam, pa."
+    }
+   ]
+  },
+  {
+   "id": "instruments",
+   "subject": "musique",
+   "title": "Les instruments",
+   "goal": "Reconnaître comment on joue.",
+   "steps": [
+    "Le tam-tam : on tape dessus.",
+    "La flûte : on souffle dedans.",
+    "La guitare : on pince les cordes.",
+    "La sanza : on appuie sur des lames avec les pouces.",
+    "À toi : fabrique des maracas avec une bouteille et du riz."
+   ],
+   "example": {
+    "question": "Comment joue-t-on de la flûte ?",
+    "steps": [
+     "Il faut de l’air."
+    ],
+    "answer": "On souffle"
+   },
+   "hint": "Tape, souffle ou pince ?",
+   "questions": [
+    {
+     "q": "Comment joue-t-on du tam-tam ?",
+     "choices": [
+      "on souffle",
+      "on pince des cordes",
+      "on tape"
+     ],
+     "answer": 2,
+     "because": "Les mains frappent la peau."
+    },
+    {
+     "q": "Quel instrument a des cordes ?",
+     "choices": [
+      "le tambour",
+      "la guitare",
+      "le sifflet"
+     ],
+     "answer": 1,
+     "because": "On pince les cordes."
+    },
+    {
+     "q": "Dans quel instrument souffle-t-on ?",
+     "choices": [
+      "la trompette",
+      "le tam-tam",
+      "la guitare"
+     ],
+     "answer": 0,
+     "because": "L’air fait le son."
+    },
+    {
+     "q": "On joue de la sanza avec…",
+     "choices": [
+      "les pieds",
+      "les coudes",
+      "les pouces"
+     ],
+     "answer": 2,
+     "because": "Les pouces appuient sur les lames."
+    },
+    {
+     "q": "Une bouteille avec du riz dedans, on la…",
+     "choices": [
+      "souffle",
+      "secoue",
+      "pince"
+     ],
+     "answer": 1,
+     "because": "Le riz frappe la bouteille."
+    }
+   ]
+  },
+  {
+   "id": "couleurs",
+   "subject": "arts",
+   "title": "Mélanger les couleurs",
+   "goal": "Fabriquer une nouvelle couleur.",
+   "steps": [
+    "Trois couleurs servent de base : rouge, jaune, bleu.",
+    "Bleu et jaune font vert.",
+    "Rouge et jaune font orange.",
+    "Rouge et bleu font violet.",
+    "À toi : essaie avec des crayons ou de la peinture."
+   ],
+   "example": {
+    "question": "Comment faire du vert pour une feuille ?",
+    "steps": [
+     "Je mets du bleu et du jaune."
+    ],
+    "answer": "Bleu et jaune"
+   },
+   "hint": "Essaie sur une feuille.",
+   "questions": [
+    {
+     "q": "Rouge et jaune font…",
+     "choices": [
+      "orange",
+      "vert",
+      "violet"
+     ],
+     "answer": 0,
+     "because": "Comme le fruit."
+    },
+    {
+     "q": "Bleu et jaune font…",
+     "choices": [
+      "orange",
+      "marron",
+      "vert"
+     ],
+     "answer": 2,
+     "because": "Comme les feuilles."
+    },
+    {
+     "q": "Rouge et bleu font…",
+     "choices": [
+      "vert",
+      "violet",
+      "orange"
+     ],
+     "answer": 1,
+     "because": "Comme certaines aubergines."
+    },
+    {
+     "q": "Quelle couleur est une couleur de base ?",
+     "choices": [
+      "le rouge",
+      "le vert",
+      "le violet"
+     ],
+     "answer": 0,
+     "because": "Rouge, jaune et bleu sont les couleurs de base."
+    },
+    {
+     "q": "Pour rendre une peinture plus claire, j’ajoute…",
+     "choices": [
+      "du noir",
+      "de la terre",
+      "du blanc"
+     ],
+     "answer": 2,
+     "because": "Le blanc éclaircit."
+    }
+   ]
+  },
+  {
+   "id": "chaud-froid",
+   "subject": "arts",
+   "title": "Couleurs chaudes, couleurs froides",
+   "goal": "Choisir les couleurs d’un dessin.",
+   "steps": [
+    "Rouge, orange, jaune : des couleurs chaudes, comme le feu.",
+    "Bleu, vert, violet : des couleurs froides, comme l’eau.",
+    "On choisit selon ce qu’on veut montrer.",
+    "À toi : dessine un soleil, puis une rivière."
+   ],
+   "example": {
+    "question": "Le feu : couleurs chaudes ou froides ?",
+    "steps": [
+     "Le feu est rouge, orange, jaune."
+    ],
+    "answer": "Chaudes"
+   },
+   "hint": "Pense au feu, puis à l’eau.",
+   "questions": [
+    {
+     "q": "Quelle couleur est chaude ?",
+     "choices": [
+      "le bleu",
+      "l’orange",
+      "le vert"
+     ],
+     "answer": 1,
+     "because": "L’orange fait penser au feu."
+    },
+    {
+     "q": "Quelle couleur est froide ?",
+     "choices": [
+      "le bleu",
+      "le rouge",
+      "le jaune"
+     ],
+     "answer": 0,
+     "because": "Le bleu fait penser à l’eau."
+    },
+    {
+     "q": "Pour peindre un coucher de soleil, je prends surtout…",
+     "choices": [
+      "du bleu et du vert",
+      "du gris",
+      "du rouge et de l’orange"
+     ],
+     "answer": 2,
+     "because": "Le ciel devient rouge et orange."
+    },
+    {
+     "q": "Pour peindre le fleuve, je peux prendre…",
+     "choices": [
+      "seulement du rouge",
+      "du bleu et du vert",
+      "seulement du rose"
+     ],
+     "answer": 1,
+     "because": "Ce sont des couleurs froides."
+    },
+    {
+     "q": "Il existe à Brazzaville une école de peinture célèbre. Elle s’appelle…",
+     "choices": [
+      "l’école de Poto-Poto",
+      "l’école du football",
+      "l’école des avions"
+     ],
+     "answer": 0,
+     "because": "Des peintres y travaillent depuis 1951."
+    }
+   ]
+  },
+  {
+   "id": "dessiner",
+   "subject": "arts",
+   "title": "Dessiner avec des formes",
+   "goal": "Commencer un dessin simplement.",
+   "steps": [
+    "Je regarde bien l’objet.",
+    "Je cherche les formes : rond, carré, triangle.",
+    "Je trace doucement, puis j’ajoute les détails.",
+    "À toi : dessine une case avec un carré et un triangle."
+   ],
+   "example": {
+    "question": "Avec quelles formes dessiner une maison ?",
+    "steps": [
+     "Les murs : un carré.",
+     "Le toit : un triangle."
+    ],
+    "answer": "Un carré et un triangle"
+   },
+   "hint": "Quelle forme vois-tu dans l’objet ?",
+   "questions": [
+    {
+     "q": "Pour dessiner un ballon, je trace…",
+     "choices": [
+      "un carré",
+      "un triangle",
+      "un rond"
+     ],
+     "answer": 2,
+     "because": "Le ballon est rond."
+    },
+    {
+     "q": "Dessiner ce que je vois devant moi, c’est dessiner…",
+     "choices": [
+      "en dormant",
+      "en observant",
+      "en courant"
+     ],
+     "answer": 1,
+     "because": "J’observe : je regarde bien."
+    },
+    {
+     "q": "Un arbre loin de moi, je le dessine…",
+     "choices": [
+      "plus petit",
+      "plus grand",
+      "à l’envers"
+     ],
+     "answer": 0,
+     "because": "Ce qui est loin paraît petit."
+    },
+    {
+     "q": "Quand ajoute-t-on les détails ?",
+     "choices": [
+      "avant de commencer",
+      "jamais",
+      "à la fin"
+     ],
+     "answer": 2,
+     "because": "D’abord les grandes formes."
+    },
+    {
+     "q": "Mon dessin ne ressemble pas à celui de mon ami. C’est…",
+     "choices": [
+      "raté, il faut tout déchirer",
+      "normal, chacun dessine à sa façon",
+      "interdit par la maîtresse"
+     ],
+     "answer": 1,
+     "because": "Chaque artiste a son style."
+    }
+   ]
+  },
+  {
+   "id": "decouper",
+   "subject": "arts",
+   "title": "Découper et coller",
+   "goal": "Se servir des ciseaux et de la colle.",
+   "steps": [
+    "Je tiens les ciseaux par les anneaux.",
+    "Je coupe en m’éloignant de mes doigts.",
+    "Je pose les morceaux avant de coller.",
+    "Je mets peu de colle.",
+    "À toi : fais une image avec du vieux papier."
+   ],
+   "example": {
+    "question": "Pourquoi poser les morceaux avant de coller ?",
+    "steps": [
+     "Je peux encore les bouger."
+    ],
+    "answer": "Pour choisir leur place"
+   },
+   "hint": "Pense à l’ordre des gestes.",
+   "safety": "Utilise des ciseaux à bouts ronds, assis, avec un adulte près de toi.",
+   "questions": [
+    {
+     "q": "Comment donne-t-on des ciseaux à un ami ?",
+     "choices": [
+      "par les anneaux",
+      "en les lançant",
+      "la pointe vers lui"
+     ],
+     "answer": 0,
+     "because": "La pointe reste dans ma main fermée."
+    },
+    {
+     "q": "Que fait-on en premier ?",
+     "choices": [
+      "coller",
+      "laisser sécher",
+      "découper"
+     ],
+     "answer": 2,
+     "because": "On découpe, on pose, puis on colle."
+    },
+    {
+     "q": "Combien de colle faut-il ?",
+     "choices": [
+      "tout le pot",
+      "un peu",
+      "pas du tout"
+     ],
+     "answer": 1,
+     "because": "Trop de colle mouille le papier."
+    },
+    {
+     "q": "Une image faite avec des morceaux de papier collés est…",
+     "choices": [
+      "un collage",
+      "un calcul",
+      "une chanson"
+     ],
+     "answer": 0,
+     "because": "Collage vient de coller."
+    },
+    {
+     "q": "Avec quoi faire un collage sans rien acheter ?",
+     "choices": [
+      "des billets de banque tout neufs",
+      "les pages du livre de l’école",
+      "de vieux papiers et des feuilles sèches"
+     ],
+     "answer": 2,
+     "because": "On réutilise ce qu’on ne garde pas."
+    }
+   ]
+  },
+  {
+   "id": "frises",
+   "subject": "arts",
+   "title": "Les frises et les motifs",
+   "goal": "Répéter un motif.",
+   "steps": [
+    "Un motif est un petit dessin qui se répète.",
+    "Une frise est une bande de motifs.",
+    "On en voit sur les pagnes, les paniers et les poteries.",
+    "À toi : décore le bord d’une feuille."
+   ],
+   "example": {
+    "question": "Continue : ● ■ ● ■ ● …",
+    "steps": [
+     "Le motif est ● ■.",
+     "Après ● vient ■."
+    ],
+    "answer": "■"
+   },
+   "hint": "Cherche le petit morceau qui se répète.",
+   "questions": [
+    {
+     "q": "Continue : ▲ ● ▲ ● ▲ …",
+     "choices": [
+      "▲",
+      "●",
+      "■"
+     ],
+     "answer": 1,
+     "because": "Le motif est ▲ ●."
+    },
+    {
+     "q": "Continue : ■ ■ ● ■ ■ …",
+     "choices": [
+      "●",
+      "■",
+      "▲"
+     ],
+     "answer": 0,
+     "because": "Le motif est ■ ■ ●."
+    },
+    {
+     "q": "Continue : rouge, jaune, vert, rouge, jaune, …",
+     "choices": [
+      "rouge",
+      "bleu",
+      "vert"
+     ],
+     "answer": 2,
+     "because": "Trois couleurs se répètent."
+    },
+    {
+     "q": "Où voit-on souvent des motifs qui se répètent ?",
+     "choices": [
+      "dans un verre d’eau",
+      "sur un pagne",
+      "dans le ciel bleu"
+     ],
+     "answer": 1,
+     "because": "Le tissu répète le même dessin."
+    },
+    {
+     "q": "Combien de signes a le motif ▲ ▲ ■ ?",
+     "choices": [
+      "3",
+      "2",
+      "1"
+     ],
+     "answer": 0,
+     "because": "Deux triangles et un carré."
+    }
+   ]
+  },
+  {
+   "id": "fabriquer",
+   "subject": "arts",
+   "title": "Fabriquer un moulinet",
+   "goal": "Suivre les étapes d’un petit projet.",
+   "steps": [
+    "Je prépare : une feuille carrée, un bâton, une épingle.",
+    "Je plie et un adulte m’aide à couper.",
+    "Je ramène quatre coins au centre.",
+    "Un adulte pique l’épingle dans le bâton.",
+    "Je souffle : est-ce que ça tourne ?"
+   ],
+   "example": {
+    "question": "Le moulinet ne tourne pas. Que faire ?",
+    "steps": [
+     "L’épingle serre peut-être trop."
+    ],
+    "answer": "Je cherche pourquoi et je corrige"
+   },
+   "hint": "Pense à l’ordre : préparer, faire, essayer.",
+   "safety": "Les ciseaux et l’épingle sont pour l’adulte.",
+   "questions": [
+    {
+     "q": "Que fait-on d’abord ?",
+     "choices": [
+      "essayer le moulinet",
+      "tout ranger",
+      "préparer le matériel"
+     ],
+     "answer": 2,
+     "because": "Il faut tout avoir avant de commencer."
+    },
+    {
+     "q": "Qu’est-ce qui fait tourner le moulinet ?",
+     "choices": [
+      "la nuit",
+      "le vent",
+      "le bruit"
+     ],
+     "answer": 1,
+     "because": "L’air pousse le papier."
+    },
+    {
+     "q": "Qui pique l’épingle ?",
+     "choices": [
+      "un adulte",
+      "un bébé",
+      "personne"
+     ],
+     "answer": 0,
+     "because": "L’épingle pointue peut blesser."
+    },
+    {
+     "q": "À la fin d’un projet, on se demande…",
+     "choices": [
+      "quel jour est-ce ?",
+      "qui a gagné ?",
+      "est-ce que ça marche ?"
+     ],
+     "answer": 2,
+     "because": "On vérifie le résultat."
+    },
+    {
+     "q": "Un cerf-volant vole grâce…",
+     "choices": [
+      "à la pluie",
+      "au vent",
+      "aux moteurs"
+     ],
+     "answer": 1,
+     "because": "Le vent le porte."
+    }
+   ]
+  },
+  {
+   "id": "echauffement",
+   "subject": "eps",
+   "title": "Se préparer à bouger",
+   "goal": "S’échauffer et rester en sécurité.",
+   "steps": [
+    "Avant le sport, je m’échauffe : je marche, puis je trottine.",
+    "Je porte des vêtements légers.",
+    "Je bois de l’eau.",
+    "Je m’arrête si j’ai mal.",
+    "À toi : tourne les bras 10 fois, puis les chevilles."
+   ],
+   "example": {
+    "question": "Que fait-on avant de courir vite ?",
+    "steps": [
+     "Le corps doit se réveiller."
+    ],
+    "answer": "On s’échauffe"
+   },
+   "hint": "De quoi ton corps a-t-il besoin ?",
+   "safety": "Arrête-toi si tu as mal, si ta tête tourne ou si tu respires mal, et préviens un adulte.",
+   "questions": [
+    {
+     "q": "S’échauffer sert à…",
+     "choices": [
+      "préparer le corps",
+      "dormir plus vite",
+      "avoir très faim"
+     ],
+     "answer": 0,
+     "because": "Les muscles se préparent."
+    },
+    {
+     "q": "Il fait chaud et je joue. Je dois…",
+     "choices": [
+      "mettre un gros manteau",
+      "ne rien boire",
+      "boire de l’eau"
+     ],
+     "answer": 2,
+     "because": "Le corps perd de l’eau en transpirant."
+    },
+    {
+     "q": "J’ai mal au genou. Je…",
+     "choices": [
+      "cours encore plus vite",
+      "m’arrête et je le dis",
+      "saute sur ce genou"
+     ],
+     "answer": 1,
+     "because": "Continuer peut aggraver la blessure."
+    },
+    {
+     "q": "Où est-il dangereux de courir ?",
+     "choices": [
+      "sur la route",
+      "sur le terrain",
+      "dans la cour dégagée"
+     ],
+     "answer": 0,
+     "because": "Des voitures passent sur la route."
+    },
+    {
+     "q": "Après le sport, je…",
+     "choices": [
+      "garde la sueur",
+      "me couche dans la poussière",
+      "me lave"
+     ],
+     "answer": 2,
+     "because": "On enlève la sueur et la poussière."
+    }
+   ]
+  },
+  {
+   "id": "courir-sauter",
+   "subject": "eps",
+   "title": "Marcher, courir, sauter",
+   "goal": "Connaître les façons de bouger.",
+   "steps": [
+    "Marcher : un pied touche toujours le sol.",
+    "Trottiner : courir doucement.",
+    "Sauter en hauteur : vers le haut. En longueur : vers l’avant.",
+    "Pour atterrir, je plie les genoux.",
+    "À toi : saute 5 fois sur place, sans bruit."
+   ],
+   "example": {
+    "question": "Comment atterrir sans se faire mal ?",
+    "steps": [
+     "Les genoux font ressort."
+    ],
+    "answer": "En pliant les genoux"
+   },
+   "hint": "Lève-toi et essaie le mouvement.",
+   "questions": [
+    {
+     "q": "Courir doucement s’appelle…",
+     "choices": [
+      "ramper",
+      "trottiner",
+      "nager"
+     ],
+     "answer": 1,
+     "because": "Trottiner, c’est courir sans se presser."
+    },
+    {
+     "q": "Le saut en longueur va…",
+     "choices": [
+      "vers l’avant",
+      "sous la terre",
+      "sur le côté"
+     ],
+     "answer": 0,
+     "because": "On veut aller le plus loin possible."
+    },
+    {
+     "q": "Marcher à quatre pattes, c’est utiliser…",
+     "choices": [
+      "les pieds seulement",
+      "la tête et le dos",
+      "les mains et les pieds"
+     ],
+     "answer": 2,
+     "because": "Deux mains et deux pieds."
+    },
+    {
+     "q": "En tombant d’un saut, je plie…",
+     "choices": [
+      "les oreilles",
+      "les genoux",
+      "les doigts"
+     ],
+     "answer": 1,
+     "because": "Les genoux amortissent."
+    },
+    {
+     "q": "Pour garder l’équilibre sur un pied, j’…",
+     "choices": [
+      "écarte les bras",
+      "ferme les yeux",
+      "secoue la tête"
+     ],
+     "answer": 0,
+     "because": "Les bras aident à rester droit."
+    }
+   ]
+  },
+  {
+   "id": "lancer",
+   "subject": "eps",
+   "title": "Lancer et attraper",
+   "goal": "Viser et recevoir une balle.",
+   "steps": [
+    "Je regarde la balle.",
+    "Pour lancer, je vise l’endroit.",
+    "Pour attraper, j’ouvre les deux mains.",
+    "Je ramène la balle contre moi.",
+    "À toi : lance et attrape 10 fois avec quelqu’un."
+   ],
+   "example": {
+    "question": "Que regarder pour attraper la balle ?",
+    "steps": [
+     "Mes mains suivent mes yeux."
+    ],
+    "answer": "La balle"
+   },
+   "hint": "Où sont tes yeux, où sont tes mains ?",
+   "questions": [
+    {
+     "q": "Pour attraper, je mets mes mains…",
+     "choices": [
+      "dans mon dos",
+      "dans mes poches",
+      "devant moi, ouvertes"
+     ],
+     "answer": 2,
+     "because": "Les mains attendent la balle."
+    },
+    {
+     "q": "Avant de lancer, je vérifie que mon ami…",
+     "choices": [
+      "dort",
+      "me regarde",
+      "est parti"
+     ],
+     "answer": 1,
+     "because": "Il doit être prêt."
+    },
+    {
+     "q": "Viser, c’est…",
+     "choices": [
+      "regarder où l’on veut envoyer",
+      "fermer les yeux et lancer",
+      "lancer le plus haut possible"
+     ],
+     "answer": 0,
+     "because": "On envoie la balle vers un but."
+    },
+    {
+     "q": "Que lance-t-on pour jouer ?",
+     "choices": [
+      "un caillou",
+      "un verre",
+      "une balle"
+     ],
+     "answer": 2,
+     "because": "Un caillou ou un verre blesse."
+    },
+    {
+     "q": "Mon ami rate la balle. Je lui dis…",
+     "choices": [
+      "Tu es nul !",
+      "Essaie encore !",
+      "Va-t’en !"
+     ],
+     "answer": 1,
+     "because": "On encourage son équipe."
+    }
+   ]
+  },
+  {
+   "id": "jeux-equipe",
+   "subject": "eps",
+   "title": "Nzango, badminton et esprit d’équipe",
+   "goal": "Connaître deux jeux et bien jouer ensemble.",
+   "steps": [
+    "Le nzango est un jeu du Congo : on saute, on chante et on bouge les pieds en rythme.",
+    "Au badminton, on frappe un volant avec une raquette, au-dessus d’un filet.",
+    "On respecte les règles et l’arbitre.",
+    "À toi : joue au nzango avec des amis."
+   ],
+   "example": {
+    "question": "Avec quoi joue-t-on surtout au nzango ?",
+    "steps": [
+     "On saute et on avance un pied."
+    ],
+    "answer": "Les pieds"
+   },
+   "hint": "Imagine les joueurs.",
+   "questions": [
+    {
+     "q": "Au nzango, on saute, on frappe des mains et on…",
+     "choices": [
+      "chante",
+      "dort",
+      "nage"
+     ],
+     "answer": 0,
+     "because": "Le chant donne le rythme."
+    },
+    {
+     "q": "Au badminton, on frappe…",
+     "choices": [
+      "un ballon",
+      "un caillou",
+      "un volant"
+     ],
+     "answer": 2,
+     "because": "Le volant est petit et léger."
+    },
+    {
+     "q": "Au badminton, on tient dans la main…",
+     "choices": [
+      "un filet",
+      "une raquette",
+      "un sifflet"
+     ],
+     "answer": 1,
+     "because": "La raquette sert à frapper le volant."
+    },
+    {
+     "q": "Mon équipe a perdu. Je…",
+     "choices": [
+      "félicite les autres",
+      "boude dans un coin",
+      "casse la raquette"
+     ],
+     "answer": 0,
+     "because": "Le jeu compte plus que le résultat."
+    },
+    {
+     "q": "Qui fait respecter les règles du jeu ?",
+     "choices": [
+      "le volant",
+      "le public",
+      "l’arbitre"
+     ],
+     "answer": 2,
+     "because": "On écoute l’arbitre."
+    }
+   ]
+  },
+  {
+   "id": "danse",
+   "subject": "eps",
+   "title": "Danser et s’orienter en groupe",
+   "goal": "Bouger en rythme avec les autres.",
+   "steps": [
+    "On se place en ligne, en cercle ou en rangs.",
+    "J’écoute la musique avant de bouger.",
+    "Je fais les pas : à droite, à gauche, en avant, en arrière.",
+    "Je garde une distance avec les autres.",
+    "À toi : invente une danse de 4 pas."
+   ],
+   "example": {
+    "question": "Tout le monde se tient par la main et forme un rond. C’est…",
+    "steps": [
+     "Un rond de personnes."
+    ],
+    "answer": "un cercle"
+   },
+   "hint": "Imagine le groupe vu d’en haut.",
+   "questions": [
+    {
+     "q": "Les élèves sont l’un derrière l’autre. Ils sont en…",
+     "choices": [
+      "cercle",
+      "file",
+      "étoile"
+     ],
+     "answer": 1,
+     "because": "Une file : l’un derrière l’autre."
+    },
+    {
+     "q": "Je fais 2 pas à droite, puis 2 pas à gauche. Je suis…",
+     "choices": [
+      "revenu à ma place",
+      "très loin",
+      "en haut"
+     ],
+     "answer": 0,
+     "because": "2 pas d’un côté, 2 pas de l’autre."
+    },
+    {
+     "q": "Pour danser ensemble, on suit…",
+     "choices": [
+      "les nuages",
+      "la poussière",
+      "le rythme"
+     ],
+     "answer": 2,
+     "because": "La musique guide les pas."
+    },
+    {
+     "q": "Pourquoi garder une distance ?",
+     "choices": [
+      "pour ne rien entendre",
+      "pour ne pas se cogner",
+      "pour ne pas danser"
+     ],
+     "answer": 1,
+     "because": "Chacun a besoin de place."
+    },
+    {
+     "q": "Danser fait travailler…",
+     "choices": [
+      "tout le corps",
+      "seulement les cheveux",
+      "seulement le nez"
+     ],
+     "answer": 0,
+     "because": "Les bras, les jambes et le cœur travaillent."
     }
    ]
   }
