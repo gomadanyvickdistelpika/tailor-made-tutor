@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+.env*
+.DS_Store
+Thumbs.db
+
+# Your own family files. Name them like this and they are never published.
+*.private.json
+private/

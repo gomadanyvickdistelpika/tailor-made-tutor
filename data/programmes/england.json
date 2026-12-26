@@ -1,0 +1,73 @@
+{
+  "format": "tailor-made-tutor/programme@1",
+  "id": "england",
+  "name": {
+    "en": "England",
+    "fr": "Angleterre"
+  },
+  "language": "en",
+  "voice": "en-GB",
+  "currency": {
+    "sign": "£",
+    "after": false,
+    "unit": 1,
+    "dec": true
+  },
+  "helpline": {
+    "name": "Childline",
+    "number": "0800 1111"
+  },
+  "classes": [
+    {
+      "id": "reception",
+      "name": "Reception",
+      "age": 4
+    },
+    {
+      "id": "year-1",
+      "name": "Year 1",
+      "age": 5
+    },
+    {
+      "id": "year-2",
+      "name": "Year 2",
+      "age": 6
+    },
+    {
+      "id": "year-3",
+      "name": "Year 3",
+      "age": 7
+    },
+    {
+      "id": "year-4",
+      "name": "Year 4",
+      "age": 8
+    },
+    {
+      "id": "year-5",
+      "name": "Year 5",
+      "age": 9
+    },
+    {
+      "id": "year-6",
+      "name": "Year 6",
+      "age": 10
+    },
+    {
+      "id": "year-7",
+      "name": "Year 7",
+      "age": 11
+    },
+    {
+      "id": "year-8",
+      "name": "Year 8",
+      "age": 12
+    },
+    {
+      "id": "year-9",
+      "name": "Year 9",
+      "age": 13
+    }
+  ],
+  "note": "Starter map made from the usual age of each class. It is not an official curriculum."
+}

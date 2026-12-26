@@ -1,0 +1,53 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "zion",
+  "name": "Zion",
+  "about": {
+    "en": "Play-and-learn start: letter sounds, counting, shapes and patterns, with a dinosaur who reads everything out loud.",
+    "fr": "Premiers pas en jouant : sons, nombres, formes et suites, avec un dinosaure qui lit tout à voix haute (en anglais)."
+  },
+  "language": "en",
+  "look": {
+    "world": "dino",
+    "primary": null,
+    "accent": null,
+    "corners": "bubbly",
+    "font": "round"
+  },
+  "buddy": {
+    "name": "Roary",
+    "kind": "dino",
+    "main": "#3f9b57",
+    "accent": "#f2933d",
+    "extra": "none",
+    "skin": "#7b4a2d",
+    "hair": "short",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "ireland",
+    "classId": "senior-infants",
+    "focus": [],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "dinosaurs",
+      "space",
+      "cars"
+    ],
+    "questions": 5,
+    "choices": 3,
+    "answer": "tap",
+    "readAloud": true,
+    "bigText": true,
+    "calm": false,
+    "showFirst": false,
+    "oneAtATime": false,
+    "breakEvery": 1
+  },
+  "tutor": {
+    "style": "playful",
+    "length": "short"
+  }
+}

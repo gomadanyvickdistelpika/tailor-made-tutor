@@ -1,0 +1,100 @@
+{
+  "format": "tailor-made-tutor/programme@1",
+  "id": "anywhere",
+  "name": {
+    "en": "Another country or home school",
+    "fr": "Autre pays ou école à la maison"
+  },
+  "language": "en",
+  "voice": "en-GB",
+  "currency": {
+    "sign": "",
+    "after": false,
+    "unit": 1,
+    "dec": false
+  },
+  "helpline": null,
+  "classes": [
+    {
+      "id": "age-4",
+      "name": {
+        "en": "About age 4",
+        "fr": "Vers 4 ans"
+      },
+      "age": 4
+    },
+    {
+      "id": "age-5",
+      "name": {
+        "en": "About age 5",
+        "fr": "Vers 5 ans"
+      },
+      "age": 5
+    },
+    {
+      "id": "age-6",
+      "name": {
+        "en": "About age 6",
+        "fr": "Vers 6 ans"
+      },
+      "age": 6
+    },
+    {
+      "id": "age-7",
+      "name": {
+        "en": "About age 7",
+        "fr": "Vers 7 ans"
+      },
+      "age": 7
+    },
+    {
+      "id": "age-8",
+      "name": {
+        "en": "About age 8",
+        "fr": "Vers 8 ans"
+      },
+      "age": 8
+    },
+    {
+      "id": "age-9",
+      "name": {
+        "en": "About age 9",
+        "fr": "Vers 9 ans"
+      },
+      "age": 9
+    },
+    {
+      "id": "age-10",
+      "name": {
+        "en": "About age 10",
+        "fr": "Vers 10 ans"
+      },
+      "age": 10
+    },
+    {
+      "id": "age-11",
+      "name": {
+        "en": "About age 11",
+        "fr": "Vers 11 ans"
+      },
+      "age": 11
+    },
+    {
+      "id": "age-12",
+      "name": {
+        "en": "About age 12",
+        "fr": "Vers 12 ans"
+      },
+      "age": 12
+    },
+    {
+      "id": "age-13",
+      "name": {
+        "en": "About age 13",
+        "fr": "Vers 13 ans"
+      },
+      "age": 13
+    }
+  ],
+  "note": "Starter map made from the usual age of each class. It is not an official curriculum."
+}

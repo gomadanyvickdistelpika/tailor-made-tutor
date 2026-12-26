@@ -1,0 +1,71 @@
+{
+  "format": "tailor-made-tutor/programme@1",
+  "id": "ireland",
+  "name": {
+    "en": "Ireland",
+    "fr": "Irlande"
+  },
+  "language": "en",
+  "voice": "en-IE",
+  "currency": {
+    "sign": "€",
+    "after": false,
+    "unit": 1,
+    "dec": true
+  },
+  "helpline": {
+    "name": "Childline (ISPCC)",
+    "number": "1800 66 66 66"
+  },
+  "classes": [
+    {
+      "id": "junior-infants",
+      "name": "Junior Infants",
+      "age": 4
+    },
+    {
+      "id": "senior-infants",
+      "name": "Senior Infants",
+      "age": 5
+    },
+    {
+      "id": "first",
+      "name": "First Class",
+      "age": 6
+    },
+    {
+      "id": "second",
+      "name": "Second Class",
+      "age": 7
+    },
+    {
+      "id": "third",
+      "name": "Third Class",
+      "age": 8
+    },
+    {
+      "id": "fourth",
+      "name": "Fourth Class",
+      "age": 9
+    },
+    {
+      "id": "fifth",
+      "name": "Fifth Class",
+      "age": 10
+    },
+    {
+      "id": "sixth",
+      "name": "Sixth Class",
+      "age": 11
+    },
+    {
+      "id": "junior-cycle",
+      "name": "Junior Cycle (1st to 3rd Year)",
+      "age": 13,
+      "packs": [
+        "ireland-junior-cycle"
+      ]
+    }
+  ],
+  "note": "Starter map made from the usual age of each class. It is not an official curriculum."
+}

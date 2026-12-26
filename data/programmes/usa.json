@@ -1,0 +1,68 @@
+{
+  "format": "tailor-made-tutor/programme@1",
+  "id": "usa",
+  "name": {
+    "en": "United States",
+    "fr": "États-Unis"
+  },
+  "language": "en",
+  "voice": "en-US",
+  "currency": {
+    "sign": "$",
+    "after": false,
+    "unit": 1,
+    "dec": true
+  },
+  "helpline": {
+    "name": "988 Lifeline (call or text)",
+    "number": "988"
+  },
+  "classes": [
+    {
+      "id": "kindergarten",
+      "name": "Kindergarten",
+      "age": 5
+    },
+    {
+      "id": "grade-1",
+      "name": "Grade 1",
+      "age": 6
+    },
+    {
+      "id": "grade-2",
+      "name": "Grade 2",
+      "age": 7
+    },
+    {
+      "id": "grade-3",
+      "name": "Grade 3",
+      "age": 8
+    },
+    {
+      "id": "grade-4",
+      "name": "Grade 4",
+      "age": 9
+    },
+    {
+      "id": "grade-5",
+      "name": "Grade 5",
+      "age": 10
+    },
+    {
+      "id": "grade-6",
+      "name": "Grade 6",
+      "age": 11
+    },
+    {
+      "id": "grade-7",
+      "name": "Grade 7",
+      "age": 12
+    },
+    {
+      "id": "grade-8",
+      "name": "Grade 8",
+      "age": 13
+    }
+  ],
+  "note": "Starter map made from the usual age of each class. It is not an official curriculum."
+}

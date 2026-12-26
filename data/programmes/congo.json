@@ -1,0 +1,60 @@
+{
+  "format": "tailor-made-tutor/programme@1",
+  "id": "congo",
+  "name": {
+    "en": "Congo (Brazzaville)",
+    "fr": "Congo (Brazzaville)"
+  },
+  "language": "fr",
+  "voice": "fr-FR",
+  "currency": {
+    "sign": "F CFA",
+    "after": true,
+    "unit": 100,
+    "dec": false
+  },
+  "helpline": null,
+  "classes": [
+    {
+      "id": "cp1",
+      "name": "CP1",
+      "age": 6
+    },
+    {
+      "id": "cp2",
+      "name": "CP2",
+      "age": 7
+    },
+    {
+      "id": "ce1",
+      "name": "CE1",
+      "age": 8
+    },
+    {
+      "id": "ce2",
+      "name": "CE2",
+      "age": 9
+    },
+    {
+      "id": "cm1",
+      "name": "CM1",
+      "age": 10
+    },
+    {
+      "id": "cm2",
+      "name": "CM2",
+      "age": 11
+    },
+    {
+      "id": "6e",
+      "name": "6e",
+      "age": 12
+    },
+    {
+      "id": "5e",
+      "name": "5e",
+      "age": 13
+    }
+  ],
+  "note": "Correspondance de départ faite selon l’âge habituel de chaque classe. Ce n’est pas un programme officiel."
+}

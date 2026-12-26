@@ -1,0 +1,53 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "awa",
+  "name": "Awa",
+  "about": {
+    "en": "An example in French: a curious ten-year-old in CM1 with a lion who loves music and stories.",
+    "fr": "Un exemple en français : une élève curieuse de CM1, avec un lion qui adore la musique et les histoires."
+  },
+  "language": "fr",
+  "look": {
+    "world": "savanna",
+    "primary": null,
+    "accent": null,
+    "corners": "round",
+    "font": "round"
+  },
+  "buddy": {
+    "name": "Yélé",
+    "kind": "lion",
+    "main": "#e8a90c",
+    "accent": "#a33a1e",
+    "extra": "bow",
+    "skin": "#5a3521",
+    "hair": "braids",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "burkina-faso",
+    "classId": "cm1",
+    "focus": [],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "music",
+      "animals",
+      "books"
+    ],
+    "questions": 5,
+    "choices": 4,
+    "answer": "tap",
+    "readAloud": false,
+    "bigText": false,
+    "calm": false,
+    "showFirst": false,
+    "oneAtATime": false,
+    "breakEvery": 2
+  },
+  "tutor": {
+    "style": "explorer",
+    "length": "normal"
+  }
+}

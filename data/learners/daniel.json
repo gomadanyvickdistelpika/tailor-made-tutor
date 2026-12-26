@@ -1,0 +1,55 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "daniel",
+  "name": "Daniel",
+  "about": {
+    "en": "Calm study path for a teenager: short steps, gold rewards, and lessons in eight school subjects.",
+    "fr": "Parcours calme pour un ado : petites étapes et leçons dans huit matières (en anglais)."
+  },
+  "language": "en",
+  "look": {
+    "world": "sky",
+    "primary": null,
+    "accent": null,
+    "corners": "round",
+    "font": "clear"
+  },
+  "buddy": {
+    "name": "Ace",
+    "kind": "hero",
+    "main": "#0f4c9a",
+    "accent": "#f2b705",
+    "extra": "cape",
+    "skin": "#7b4a2d",
+    "hair": "short",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "ireland",
+    "classId": "junior-cycle",
+    "focus": [
+      "p:ireland-junior-cycle:maths"
+    ],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "football",
+      "cars",
+      "music"
+    ],
+    "questions": 5,
+    "choices": 4,
+    "answer": "tap",
+    "readAloud": false,
+    "bigText": false,
+    "calm": true,
+    "showFirst": true,
+    "oneAtATime": true,
+    "breakEvery": 1
+  },
+  "tutor": {
+    "style": "coach",
+    "length": "short"
+  }
+}

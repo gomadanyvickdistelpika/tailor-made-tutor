@@ -1,0 +1,3559 @@
+{
+ "format": "tailor-made-tutor/pack@1",
+ "id": "ireland-junior-cycle",
+ "name": "Junior Cycle starter lessons (Ireland)",
+ "language": "en",
+ "ages": [
+  12,
+  15
+ ],
+ "author": "Written for Daniel's study app",
+ "licence": "MIT",
+ "about": "Original lessons, not official material. They mix easier and harder topics and no teacher has reviewed them yet, so compare them with the school book.",
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Mathematics",
+   "icon": "📐"
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "icon": "✍️"
+  },
+  {
+   "id": "science",
+   "name": "Science",
+   "icon": "🔬"
+  },
+  {
+   "id": "engineering",
+   "name": "Engineering",
+   "icon": "⚙️"
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "icon": "🗺️"
+  },
+  {
+   "id": "art",
+   "name": "Visual Art",
+   "icon": "🎨"
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "icon": "🏛️"
+  },
+  {
+   "id": "animals",
+   "name": "Caring for Animals",
+   "icon": "🐕"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ma-working",
+   "subject": "maths",
+   "title": "Read, plan, solve, check",
+   "goal": "Use four calm steps to answer any maths question.",
+   "steps": [
+    "Read: read the question twice. Underline the numbers and the units.",
+    "Plan: decide which operation fits. Add, take away, multiply or divide?",
+    "Solve: write each line of working. Working can earn marks even if the final answer slips.",
+    "Check: does the answer make sense? Is the unit there? Did you round as asked?"
+   ],
+   "example": {
+    "question": "A bus ticket costs €2.40. How much do 5 tickets cost?",
+    "steps": [
+     "Read: 5 tickets, €2.40 each.",
+     "Plan: same price many times, so multiply.",
+     "Solve: 5 × 2.40 = 12.00.",
+     "Check: about 5 × 2 = 10, so 12 is sensible."
+    ],
+    "answer": "€12.00"
+   },
+   "hint": "Ask yourself: is the same amount repeated? That usually means multiply.",
+   "anotherWay": "Add it up: 2.40 + 2.40 + 2.40 + 2.40 + 2.40 = 12.00.",
+   "questions": [
+    {
+     "q": "Sam buys 4 notebooks at €2.50 each. Which calculation finds the total cost?",
+     "choices": [
+      "4 + 2.50",
+      "4 × 2.50",
+      "2.50 - 4",
+      "4 / 2.50"
+     ],
+     "answer": 1,
+     "because": "The same price is repeated 4 times, so multiply."
+    },
+    {
+     "q": "What is 4 × €2.50?",
+     "choices": [
+      "€6.50",
+      "€10.00",
+      "€8.50",
+      "€1.60"
+     ],
+     "answer": 1,
+     "because": "2.50 + 2.50 = 5.00, and two lots of 5.00 = 10.00."
+    },
+    {
+     "q": "Which is the best estimate for 19 × 21?",
+     "choices": [
+      "about 40",
+      "about 400",
+      "about 4,000",
+      "about 4"
+     ],
+     "answer": 1,
+     "because": "19 is close to 20 and 21 is close to 20. 20 × 20 = 400."
+    },
+    {
+     "q": "Round 7.86 to one decimal place.",
+     "choices": [
+      "7.8",
+      "7.9",
+      "8.0",
+      "7.86"
+     ],
+     "answer": 1,
+     "because": "Look at the second decimal digit: 6 is 5 or more, so round up to 7.9."
+    }
+   ]
+  },
+  {
+   "id": "ma-fractions",
+   "subject": "maths",
+   "title": "Fractions of an amount",
+   "goal": "Find a fraction of a number by dividing then multiplying.",
+   "steps": [
+    "The bottom number says how many equal parts.",
+    "The top number says how many parts you take.",
+    "To find 3/4 of 20: divide 20 by 4 to get one part (5).",
+    "Then multiply by the top number: 5 × 3 = 15."
+   ],
+   "example": {
+    "question": "Find 2/3 of 18.",
+    "steps": [
+     "Divide by the bottom: 18 / 3 = 6.",
+     "Multiply by the top: 6 × 2 = 12."
+    ],
+    "answer": "12"
+   },
+   "hint": "Divide by the bottom, times by the top.",
+   "anotherWay": "Draw the number as a bar, cut it into equal boxes, then count the boxes you need.",
+   "questions": [
+    {
+     "q": "What is 3/4 of 20?",
+     "choices": [
+      "12",
+      "15",
+      "16",
+      "5"
+     ],
+     "answer": 1,
+     "because": "20 / 4 = 5, then 5 × 3 = 15."
+    },
+    {
+     "q": "What is 2/5 of 30?",
+     "choices": [
+      "12",
+      "6",
+      "15",
+      "10"
+     ],
+     "answer": 0,
+     "because": "30 / 5 = 6, then 6 × 2 = 12."
+    },
+    {
+     "q": "Which fraction is the same as 6/8?",
+     "choices": [
+      "3/4",
+      "2/3",
+      "6/4",
+      "1/2"
+     ],
+     "answer": 0,
+     "because": "Divide top and bottom by 2: 6/8 = 3/4."
+    },
+    {
+     "q": "What is 1/2 + 1/4?",
+     "choices": [
+      "2/6",
+      "3/4",
+      "1/6",
+      "2/4"
+     ],
+     "answer": 1,
+     "because": "1/2 is the same as 2/4. 2/4 + 1/4 = 3/4."
+    }
+   ]
+  },
+  {
+   "id": "ma-money",
+   "subject": "maths",
+   "title": "Money and decimals",
+   "goal": "Add, subtract and multiply money amounts carefully.",
+   "steps": [
+    "Line up the decimal points before adding or subtracting.",
+    "Money always has two decimal places, like €3.50.",
+    "To find change, take the cost away from the money given.",
+    "Check with an estimate: round to the nearest euro first."
+   ],
+   "example": {
+    "question": "You pay for a €6.75 meal with a €10 note. What change do you get?",
+    "steps": [
+     "Write 10.00 - 6.75.",
+     "10.00 - 6.75 = 3.25.",
+     "Check: 6.75 + 3.25 = 10.00."
+    ],
+    "answer": "€3.25"
+   },
+   "hint": "Write €10 as 10.00 so both numbers have two decimal places.",
+   "anotherWay": "Count up from the cost: 6.75 to 7.00 is 0.25, then 7.00 to 10.00 is 3.00. Total 3.25.",
+   "questions": [
+    {
+     "q": "What is €3.45 + €2.80?",
+     "choices": [
+      "€5.25",
+      "€6.25",
+      "€6.15",
+      "€5.125"
+     ],
+     "answer": 1,
+     "because": "3.45 + 2.80 = 6.25."
+    },
+    {
+     "q": "You spend €6.25 and pay with €10. What is your change?",
+     "choices": [
+      "€4.75",
+      "€3.75",
+      "€3.25",
+      "€4.25"
+     ],
+     "answer": 1,
+     "because": "10.00 - 6.25 = 3.75."
+    },
+    {
+     "q": "Apples cost €2.40 per kg. How much for 1.5 kg?",
+     "choices": [
+      "€3.60",
+      "€3.90",
+      "€4.80",
+      "€1.60"
+     ],
+     "answer": 0,
+     "because": "2.40 × 1.5 = 2.40 + 1.20 = 3.60."
+    },
+    {
+     "q": "Which number is the largest?",
+     "choices": [
+      "0.45",
+      "0.5",
+      "0.405",
+      "0.045"
+     ],
+     "answer": 1,
+     "because": "Write them all with 3 decimal places: 0.450, 0.500, 0.405, 0.045. The largest is 0.500."
+    }
+   ]
+  },
+  {
+   "id": "ma-percent",
+   "subject": "maths",
+   "title": "Percentages and discounts",
+   "goal": "Find a percentage of an amount and work out a sale price.",
+   "steps": [
+    "10% means divide by 10.",
+    "Build other percentages from 10%: 20% is two lots of 10%.",
+    "50% is a half. 25% is a quarter.",
+    "Sale price = original price - discount."
+   ],
+   "example": {
+    "question": "A jacket costs €40. It has 20% off. What is the sale price?",
+    "steps": [
+     "10% of 40 = 4.",
+     "20% = 2 × 4 = 8.",
+     "Sale price = 40 - 8 = 32."
+    ],
+    "answer": "€32"
+   },
+   "hint": "Find 10% first by dividing by 10.",
+   "anotherWay": "Use a calculator: 20% of 40 is 0.20 × 40 = 8.",
+   "questions": [
+    {
+     "q": "What is 10% of 80?",
+     "choices": [
+      "8",
+      "10",
+      "0.8",
+      "18"
+     ],
+     "answer": 0,
+     "because": "80 / 10 = 8."
+    },
+    {
+     "q": "What is 25% of 60?",
+     "choices": [
+      "25",
+      "6",
+      "15",
+      "20"
+     ],
+     "answer": 2,
+     "because": "25% is a quarter. 60 / 4 = 15."
+    },
+    {
+     "q": "A game costs €50. It is 10% off. What is the sale price?",
+     "choices": [
+      "€40",
+      "€45",
+      "€5",
+      "€55"
+     ],
+     "answer": 1,
+     "because": "10% of 50 = 5. Sale price = 50 - 5 = 45."
+    },
+    {
+     "q": "Which fraction is the same as 50%?",
+     "choices": [
+      "1/5",
+      "1/2",
+      "1/50",
+      "5/10 of 50"
+     ],
+     "answer": 1,
+     "because": "50 out of 100 is one half."
+    }
+   ]
+  },
+  {
+   "id": "ma-ratio",
+   "subject": "maths",
+   "title": "Sharing, interest and exchange",
+   "goal": "Share in a ratio, find simple yearly interest and change euro to another currency.",
+   "steps": [
+    "Ratio 2:1 means 3 parts in total (2 + 1).",
+    "Divide the amount by the total parts to find one part.",
+    "Interest for one year = amount x rate. 2% of €500 is €10.",
+    "Exchange rate: if €1 = USD 1.10, multiply euro by 1.10."
+   ],
+   "example": {
+    "question": "Share €60 in the ratio 2:1.",
+    "steps": [
+     "Total parts: 2 + 1 = 3.",
+     "One part: 60 / 3 = 20.",
+     "Shares: 2 × 20 = 40 and 1 × 20 = 20.",
+     "Check: 40 + 20 = 60."
+    ],
+    "answer": "€40 and €20"
+   },
+   "hint": "Add the ratio numbers to get the total number of parts.",
+   "anotherWay": "Hand out the money one part at a time: 2 parts to the first person, 1 to the second, until it is all gone.",
+   "questions": [
+    {
+     "q": "Share €50 in the ratio 3:2. What is the bigger share?",
+     "choices": [
+      "€20",
+      "€25",
+      "€30",
+      "€35"
+     ],
+     "answer": 2,
+     "because": "5 parts. One part = 10. Bigger share = 3 × 10 = 30."
+    },
+    {
+     "q": "€500 is saved at 2% interest for one year. How much interest is earned?",
+     "choices": [
+      "€2",
+      "€10",
+      "€100",
+      "€25"
+     ],
+     "answer": 1,
+     "because": "1% of 500 = 5, so 2% = 10."
+    },
+    {
+     "q": "€1 = USD 1.10. How many US dollars do you get for €50?",
+     "choices": [
+      "USD 51.10",
+      "USD 45.45",
+      "USD 55",
+      "USD 50"
+     ],
+     "answer": 2,
+     "because": "50 × 1.10 = 55."
+    },
+    {
+     "q": "€1 = GBP 0.85. How many pounds do you get for €20?",
+     "choices": [
+      "GBP 17",
+      "GBP 23.53",
+      "GBP 20.85",
+      "GBP 1.70"
+     ],
+     "answer": 0,
+     "because": "20 × 0.85 = 17."
+    }
+   ]
+  },
+  {
+   "id": "ma-averages",
+   "subject": "maths",
+   "title": "Mean, median, mode and range",
+   "goal": "Find the four summary numbers for a small list.",
+   "steps": [
+    "Mean: add all the numbers, then divide by how many there are.",
+    "Median: put the numbers in order. The middle one is the median.",
+    "Mode: the number that appears most often.",
+    "Range: biggest number take away smallest number."
+   ],
+   "example": {
+    "question": "Find the mean of 2, 4, 6.",
+    "steps": [
+     "Add: 2 + 4 + 6 = 12.",
+     "How many numbers? 3.",
+     "Divide: 12 / 3 = 4."
+    ],
+    "answer": "4"
+   },
+   "hint": "Mode = most. Median = middle (after sorting). Range = biggest - smallest.",
+   "anotherWay": "Mean is like sharing out evenly: if 3 friends have 2, 4 and 6 sweets and share them, each gets 4.",
+   "questions": [
+    {
+     "q": "Find the mean of 4, 6, 8, 10, 12.",
+     "choices": [
+      "6",
+      "8",
+      "10",
+      "40"
+     ],
+     "answer": 1,
+     "because": "4 + 6 + 8 + 10 + 12 = 40. 40 / 5 = 8."
+    },
+    {
+     "q": "Find the median of 3, 9, 5, 7, 1.",
+     "choices": [
+      "5",
+      "9",
+      "7",
+      "3"
+     ],
+     "answer": 0,
+     "because": "In order: 1, 3, 5, 7, 9. The middle number is 5."
+    },
+    {
+     "q": "Find the mode of 2, 3, 3, 5, 7.",
+     "choices": [
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "answer": 1,
+     "because": "3 appears twice. All the others appear once."
+    },
+    {
+     "q": "Find the range of 4, 9, 2, 7.",
+     "choices": [
+      "5",
+      "7",
+      "9",
+      "22"
+     ],
+     "answer": 1,
+     "because": "Biggest 9 - smallest 2 = 7."
+    }
+   ]
+  },
+  {
+   "id": "ma-charts",
+   "subject": "maths",
+   "title": "Reading a bar chart",
+   "goal": "Read values from a bar chart and compare them.",
+   "steps": [
+    "Read the title so you know what the chart is about.",
+    "Read the labels on each axis.",
+    "Follow the top of each bar across to the number scale.",
+    "Compare bars by taking one value away from another."
+   ],
+   "example": {
+    "question": "Using the chart, how many pupils have a cat or a fish?",
+    "steps": [
+     "Cats bar = 5.",
+     "Fish bar = 3.",
+     "5 + 3 = 8."
+    ],
+    "answer": "8 pupils"
+   },
+   "hint": "Put your finger on the top of the bar and slide it across to the scale.",
+   "anotherWay": "Turn the chart into a table first: write each label and its number in two columns.",
+   "visual": {
+    "type": "bar",
+    "title": "Pets owned by pupils in a class",
+    "labels": [
+     "Dogs",
+     "Cats",
+     "Fish",
+     "Other"
+    ],
+    "values": [
+     8,
+     5,
+     3,
+     4
+    ],
+    "unit": "pupils"
+   },
+   "questions": [
+    {
+     "q": "Using the pets chart, how many pupils are there altogether?",
+     "choices": [
+      "18",
+      "20",
+      "22",
+      "8"
+     ],
+     "answer": 1,
+     "because": "8 + 5 + 3 + 4 = 20."
+    },
+    {
+     "q": "How many more pupils have dogs than cats?",
+     "choices": [
+      "3",
+      "13",
+      "5",
+      "2"
+     ],
+     "answer": 0,
+     "because": "8 - 5 = 3."
+    },
+    {
+     "q": "Which pet is the mode (most common)?",
+     "choices": [
+      "Cats",
+      "Fish",
+      "Dogs",
+      "Other"
+     ],
+     "answer": 2,
+     "because": "The dogs bar is the tallest, at 8."
+    },
+    {
+     "q": "What fraction of the pupils have dogs?",
+     "choices": [
+      "8/12",
+      "2/5",
+      "1/8",
+      "1/2"
+     ],
+     "answer": 1,
+     "because": "8 out of 20 = 8/20 = 2/5."
+    }
+   ]
+  },
+  {
+   "id": "ma-sets",
+   "subject": "maths",
+   "title": "Venn diagrams",
+   "goal": "Read a two-set Venn diagram, including the overlap and the outside.",
+   "steps": [
+    "Each circle is a set, for example people who like football.",
+    "The overlap holds things in both sets.",
+    "The space outside both circles holds things in neither set.",
+    "Football only (F \\ M) means in F but not in M."
+   ],
+   "example": {
+    "question": "How many students like music?",
+    "steps": [
+     "Music only = 8.",
+     "Both = 6 (they like music too).",
+     "8 + 6 = 14."
+    ],
+    "answer": "14"
+   },
+   "hint": "Remember the overlap belongs to both circles.",
+   "anotherWay": "Colour one whole circle with your finger: add every number inside that circle, including the overlap.",
+   "visual": {
+    "type": "venn",
+    "title": "30 students: Football (F) and Music (M)",
+    "aLabel": "Football",
+    "bLabel": "Music",
+    "aOnly": 10,
+    "both": 6,
+    "bOnly": 8,
+    "neither": 6
+   },
+   "questions": [
+    {
+     "q": "Using the Venn diagram, how many students like football?",
+     "choices": [
+      "10",
+      "16",
+      "6",
+      "24"
+     ],
+     "answer": 1,
+     "because": "Football only 10 + both 6 = 16."
+    },
+    {
+     "q": "How many students like at least one of the two?",
+     "choices": [
+      "24",
+      "30",
+      "18",
+      "14"
+     ],
+     "answer": 0,
+     "because": "10 + 6 + 8 = 24. The 6 outside like neither."
+    },
+    {
+     "q": "How many are in F \\ M (football but not music)?",
+     "choices": [
+      "16",
+      "6",
+      "10",
+      "8"
+     ],
+     "answer": 2,
+     "because": "F \\ M is the football-only part: 10."
+    },
+    {
+     "q": "How many students like neither?",
+     "choices": [
+      "0",
+      "6",
+      "8",
+      "30"
+     ],
+     "answer": 1,
+     "because": "The number outside both circles is 6."
+    }
+   ]
+  },
+  {
+   "id": "ma-probability",
+   "subject": "maths",
+   "title": "Probability: wanted over total",
+   "goal": "Write the probability of a simple event as a fraction.",
+   "steps": [
+    "Count the outcomes you want.",
+    "Count all the possible outcomes.",
+    "Probability = wanted / total.",
+    "0 means impossible. 1 means certain."
+   ],
+   "example": {
+    "question": "A bag has 3 red and 2 blue counters. What is the probability of picking blue?",
+    "steps": [
+     "Wanted: 2 blue.",
+     "Total: 3 + 2 = 5.",
+     "Probability = 2/5."
+    ],
+    "answer": "2/5"
+   },
+   "hint": "Wanted on top, total on the bottom.",
+   "anotherWay": "Imagine lining up every possible outcome. Circle the ones you want, then write circled / all.",
+   "questions": [
+    {
+     "q": "A fair die is rolled. What is the probability of getting a 4?",
+     "choices": [
+      "1/4",
+      "1/6",
+      "4/6",
+      "1/2"
+     ],
+     "answer": 1,
+     "because": "One 4 out of six faces."
+    },
+    {
+     "q": "A fair die is rolled. What is the probability of an even number?",
+     "choices": [
+      "1/6",
+      "2/6",
+      "1/2",
+      "1"
+     ],
+     "answer": 2,
+     "because": "Even numbers: 2, 4, 6. That is 3 out of 6 = 1/2."
+    },
+    {
+     "q": "A spinner has 4 equal parts: red, blue, green, yellow. What is the probability of green?",
+     "choices": [
+      "1/4",
+      "1/3",
+      "4/1",
+      "0"
+     ],
+     "answer": 0,
+     "because": "One green part out of 4 equal parts."
+    },
+    {
+     "q": "What is the probability of rolling a 7 on a normal die?",
+     "choices": [
+      "1/7",
+      "1/6",
+      "0",
+      "1"
+     ],
+     "answer": 2,
+     "because": "A normal die has no 7, so it is impossible: probability 0."
+    }
+   ]
+  },
+  {
+   "id": "ma-patterns",
+   "subject": "maths",
+   "title": "Factors, multiples and patterns",
+   "goal": "Find factors and multiples, and continue a pattern that grows by the same amount.",
+   "steps": [
+    "A factor divides into a number exactly. Factors of 6: 1, 2, 3, 6.",
+    "A multiple is in a number's times table. Multiples of 4: 4, 8, 12, 16.",
+    "The LCM is the lowest multiple two numbers share.",
+    "In a linear pattern, the same amount is added each time."
+   ],
+   "example": {
+    "question": "Find the LCM of 4 and 6.",
+    "steps": [
+     "Multiples of 4: 4, 8, 12, 16.",
+     "Multiples of 6: 6, 12, 18.",
+     "The first number in both lists is 12."
+    ],
+    "answer": "12"
+   },
+   "hint": "For a pattern, find the gap between two terms next to each other.",
+   "anotherWay": "For factors, try dividing by 1, 2, 3 and so on. If there is no remainder, it is a factor.",
+   "questions": [
+    {
+     "q": "Which of these is NOT a factor of 12?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": 2,
+     "because": "12 / 5 leaves a remainder, so 5 is not a factor."
+    },
+    {
+     "q": "What is the LCM of 4 and 6?",
+     "choices": [
+      "24",
+      "12",
+      "2",
+      "10"
+     ],
+     "answer": 1,
+     "because": "12 is the first number in both times tables."
+    },
+    {
+     "q": "What is the next term: 3, 7, 11, 15, ...?",
+     "choices": [
+      "18",
+      "19",
+      "20",
+      "17"
+     ],
+     "answer": 1,
+     "because": "The rule is add 4. 15 + 4 = 19."
+    },
+    {
+     "q": "The pattern is 5, 8, 11, 14, ... What is the 6th term?",
+     "choices": [
+      "17",
+      "20",
+      "23",
+      "18"
+     ],
+     "answer": 1,
+     "because": "Add 3 each time: 17 is the 5th term, 20 is the 6th term."
+    }
+   ]
+  },
+  {
+   "id": "ma-measure",
+   "subject": "maths",
+   "title": "Perimeter, area, volume and time",
+   "goal": "Choose the right measure and include the right unit.",
+   "steps": [
+    "Perimeter: add all the sides. Unit: m or cm.",
+    "Area of a rectangle: length x width. Unit: m squared or cm squared.",
+    "Volume of a box: length x width x height. Unit: cm cubed.",
+    "Units: 1 m = 100 cm. 1 hour = 60 minutes."
+   ],
+   "example": {
+    "question": "A rectangle is 7 m long and 4 m wide. Find the perimeter and area.",
+    "steps": [
+     "Perimeter = 7 + 4 + 7 + 4 = 22 m.",
+     "Area = 7 × 4 = 28 m squared."
+    ],
+    "answer": "Perimeter 22 m, area 28 m squared"
+   },
+   "hint": "Around = perimeter (add). Cover = area (multiply two sides).",
+   "anotherWay": "Walk around the edge with your finger, saying each side out loud as you add it.",
+   "questions": [
+    {
+     "q": "A rectangle is 6 cm by 3 cm. What is its perimeter?",
+     "choices": [
+      "9 cm",
+      "18 cm",
+      "18 cm squared",
+      "12 cm"
+     ],
+     "answer": 1,
+     "because": "6 + 3 + 6 + 3 = 18 cm. Perimeter is a length, so the unit is cm."
+    },
+    {
+     "q": "A box is 5 cm long, 3 cm wide and 2 cm high. What is its volume?",
+     "choices": [
+      "10 cm cubed",
+      "30 cm cubed",
+      "30 cm",
+      "15 cm squared"
+     ],
+     "answer": 1,
+     "because": "5 × 3 × 2 = 30 cm cubed."
+    },
+    {
+     "q": "How many centimetres are in 2.5 m?",
+     "choices": [
+      "25 cm",
+      "250 cm",
+      "2,500 cm",
+      "205 cm"
+     ],
+     "answer": 1,
+     "because": "1 m = 100 cm, so 2.5 × 100 = 250 cm."
+    },
+    {
+     "q": "A film starts at 14:40 and ends at 16:15. How long is it?",
+     "choices": [
+      "1 h 35 min",
+      "2 h 25 min",
+      "1 h 75 min",
+      "1 h 25 min"
+     ],
+     "answer": 0,
+     "because": "14:40 to 15:40 is 1 hour. 15:40 to 16:15 is 35 minutes."
+    },
+    {
+     "q": "On a scale drawing, 1 cm stands for 2 m. A wall is 3.5 cm on the drawing. How long is the real wall?",
+     "choices": [
+      "5.5 m",
+      "7 m",
+      "1.75 m",
+      "35 m"
+     ],
+     "answer": 1,
+     "because": "3.5 × 2 = 7 m."
+    }
+   ]
+  },
+  {
+   "id": "ma-graphs",
+   "subject": "maths",
+   "title": "Coordinates and journey graphs",
+   "goal": "Plot points and use speed = distance / time.",
+   "steps": [
+    "A point (3, 2) means 3 across on the x-axis, then 2 up.",
+    "A point on the x-axis has 0 as its second number, like (4, 0).",
+    "Speed = distance / time. 120 km in 2 hours is 60 km/h.",
+    "On a journey graph, a flat line means stopped."
+   ],
+   "example": {
+    "question": "A car travels 150 km in 3 hours. What is its average speed?",
+    "steps": [
+     "Speed = distance / time.",
+     "150 / 3 = 50.",
+     "Unit: km per hour."
+    ],
+    "answer": "50 km/h"
+   },
+   "hint": "Along the corridor, then up the stairs.",
+   "anotherWay": "Use the triangle D over S and T: cover the one you want. Cover S and you see D over T.",
+   "questions": [
+    {
+     "q": "Which point is on the x-axis?",
+     "choices": [
+      "(0, 4)",
+      "(4, 0)",
+      "(4, 4)",
+      "(1, 2)"
+     ],
+     "answer": 1,
+     "because": "On the x-axis the up value is 0."
+    },
+    {
+     "q": "A cyclist travels 120 km in 2 hours. What is the average speed?",
+     "choices": [
+      "240 km/h",
+      "60 km/h",
+      "122 km/h",
+      "60 km"
+     ],
+     "answer": 1,
+     "because": "120 / 2 = 60 km/h."
+    },
+    {
+     "q": "How long does it take to travel 90 km at 45 km/h?",
+     "choices": [
+      "2 hours",
+      "45 minutes",
+      "0.5 hours",
+      "135 hours"
+     ],
+     "answer": 0,
+     "because": "Time = distance / speed = 90 / 45 = 2 hours."
+    },
+    {
+     "q": "On a distance-time graph, the line is flat for 10 minutes. What was happening?",
+     "choices": [
+      "Going very fast",
+      "Stopped",
+      "Going backwards",
+      "Speeding up"
+     ],
+     "answer": 1,
+     "because": "Flat means the distance is not changing, so the person was stopped."
+    }
+   ]
+  },
+  {
+   "id": "ma-trig",
+   "subject": "maths",
+   "title": "Pythagoras and tangent",
+   "goal": "Find the longest side of a right-angled triangle and use tan = opposite / adjacent.",
+   "steps": [
+    "The hypotenuse is the longest side. It is opposite the right angle.",
+    "Pythagoras: hypotenuse squared = side squared + other side squared.",
+    "Opposite is across from the angle. Adjacent is next to the angle (not the hypotenuse).",
+    "tan of the angle = opposite / adjacent. Set the calculator to degrees (DEG)."
+   ],
+   "example": {
+    "question": "A right-angled triangle has sides 3 cm and 4 cm next to the right angle. Find the hypotenuse.",
+    "steps": [
+     "3 squared = 9. 4 squared = 16.",
+     "9 + 16 = 25.",
+     "Square root of 25 = 5."
+    ],
+    "answer": "5 cm"
+   },
+   "hint": "Square, add, square root.",
+   "anotherWay": "Draw a square on each short side, count the area, add the two areas, then find the side of a square with that area.",
+   "questions": [
+    {
+     "q": "The two shorter sides are 6 cm and 8 cm. How long is the hypotenuse?",
+     "choices": [
+      "14 cm",
+      "10 cm",
+      "48 cm",
+      "100 cm"
+     ],
+     "answer": 1,
+     "because": "36 + 64 = 100. Square root of 100 = 10 cm."
+    },
+    {
+     "q": "For angle A, opposite = 6 and adjacent = 8. What is tan A?",
+     "choices": [
+      "0.75",
+      "1.33",
+      "0.6",
+      "48"
+     ],
+     "answer": 0,
+     "because": "tan A = opposite / adjacent = 6 / 8 = 0.75."
+    },
+    {
+     "q": "Which side of a right-angled triangle is the hypotenuse?",
+     "choices": [
+      "The shortest side",
+      "The side next to the angle",
+      "The side opposite the right angle",
+      "Any side"
+     ],
+     "answer": 2,
+     "because": "The hypotenuse is always opposite the right angle and is the longest side."
+    },
+    {
+     "q": "Two sides are 5 cm and 5 cm. Find the hypotenuse, rounded to 2 decimal places.",
+     "choices": [
+      "7.07 cm",
+      "10.00 cm",
+      "7.10 cm",
+      "50.00 cm"
+     ],
+     "answer": 0,
+     "because": "25 + 25 = 50. Square root of 50 = 7.0710... which rounds to 7.07 cm."
+    },
+    {
+     "q": "Your calculator gives strange answers for tan 45. What should you check first?",
+     "choices": [
+      "The battery",
+      "That it is in degrees (DEG) mode",
+      "The brightness",
+      "Nothing"
+     ],
+     "answer": 1,
+     "because": "Junior Cycle angles are in degrees. tan 45 in degrees is 1."
+    }
+   ]
+  },
+  {
+   "id": "ma-algebra",
+   "subject": "maths",
+   "title": "Substitution and simple equations",
+   "goal": "Put a number into an expression and solve one-step and two-step equations.",
+   "steps": [
+    "Substitution: swap the letter for its number. If x = 3, then 2x means 2 × 3.",
+    "Like terms join together: 3a + 2a = 5a.",
+    "To solve an equation, do the same thing to both sides.",
+    "Undo + with -, and undo x with /."
+   ],
+   "example": {
+    "question": "Solve 2x - 4 = 10.",
+    "steps": [
+     "Add 4 to both sides: 2x = 14.",
+     "Divide both sides by 2: x = 7.",
+     "Check: 2 × 7 - 4 = 10."
+    ],
+    "answer": "x = 7"
+   },
+   "hint": "Keep the balance: whatever you do to one side, do to the other.",
+   "anotherWay": "Guess and check: try a number for x, and see if both sides match.",
+   "questions": [
+    {
+     "q": "If x = 3, what is 2x + 5?",
+     "choices": [
+      "11",
+      "28",
+      "10",
+      "8"
+     ],
+     "answer": 0,
+     "because": "2 × 3 = 6, and 6 + 5 = 11."
+    },
+    {
+     "q": "Solve x + 7 = 12.",
+     "choices": [
+      "x = 19",
+      "x = 5",
+      "x = 7",
+      "x = 12"
+     ],
+     "answer": 1,
+     "because": "Take 7 from both sides: x = 5."
+    },
+    {
+     "q": "Solve 3x = 21.",
+     "choices": [
+      "x = 18",
+      "x = 24",
+      "x = 7",
+      "x = 63"
+     ],
+     "answer": 2,
+     "because": "Divide both sides by 3: x = 7."
+    },
+    {
+     "q": "Simplify 3a + 2a.",
+     "choices": [
+      "5a",
+      "6a",
+      "5a squared",
+      "32a"
+     ],
+     "answer": 0,
+     "because": "3 lots of a plus 2 lots of a is 5 lots of a."
+    },
+    {
+     "q": "For y = 2x + 1, what is y when x = 4?",
+     "choices": [
+      "7",
+      "9",
+      "10",
+      "24"
+     ],
+     "answer": 1,
+     "because": "2 × 4 = 8, and 8 + 1 = 9."
+    }
+   ]
+  },
+  {
+   "id": "ma-shapes",
+   "subject": "maths",
+   "title": "Shapes, angles and nets",
+   "goal": "Use angle facts and describe 3D shapes and their nets.",
+   "steps": [
+    "The angles in a triangle add up to 180 degrees.",
+    "Angles on a straight line add up to 180 degrees.",
+    "A cube has 6 square faces, 12 edges and 8 corners (vertices).",
+    "A net is a 3D shape opened out flat."
+   ],
+   "example": {
+    "question": "A triangle has angles of 50 and 60 degrees. Find the third angle.",
+    "steps": [
+     "50 + 60 = 110.",
+     "180 - 110 = 70."
+    ],
+    "answer": "70 degrees"
+   },
+   "hint": "Triangle angles always make 180 degrees.",
+   "anotherWay": "Tear the three corners off a paper triangle and line them up. They make a straight line: 180 degrees.",
+   "questions": [
+    {
+     "q": "A triangle has angles 90 and 35 degrees. What is the third angle?",
+     "choices": [
+      "55 degrees",
+      "65 degrees",
+      "125 degrees",
+      "45 degrees"
+     ],
+     "answer": 0,
+     "because": "90 + 35 = 125. 180 - 125 = 55."
+    },
+    {
+     "q": "How many faces does a cube have?",
+     "choices": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "because": "Top, bottom, front, back, left, right: 6 faces."
+    },
+    {
+     "q": "What shapes make the net of a cylinder?",
+     "choices": [
+      "Two circles and a rectangle",
+      "Three circles",
+      "Six squares",
+      "Two triangles and three rectangles"
+     ],
+     "answer": 0,
+     "because": "The top and bottom are circles. The curved side opens into a rectangle."
+    },
+    {
+     "q": "A cube has sides of 2 cm. What is its total surface area?",
+     "choices": [
+      "8 cm squared",
+      "12 cm squared",
+      "24 cm squared",
+      "4 cm squared"
+     ],
+     "answer": 2,
+     "because": "Each face is 2 × 2 = 4. Six faces: 6 × 4 = 24 cm squared."
+    }
+   ]
+  },
+  {
+   "id": "en-main-idea",
+   "subject": "english",
+   "title": "Find the main idea",
+   "goal": "Say what a short text is mostly about and find details that support it.",
+   "steps": [
+    "Read the title. It often hints at the main idea.",
+    "Read the whole text once without stopping.",
+    "Ask: what is it mostly about? Say it in one sentence.",
+    "Key details are facts that support that main idea."
+   ],
+   "passage": "The Green Corner\nLast spring, the people on Rowan Street turned an empty patch of ground into a garden. Neighbours brought spare seeds, old pots and tools. Children painted signs for each vegetable bed. By summer, there were tomatoes, beans and sunflowers taller than the fence. Now people who never used to talk stop to chat and swap tips. The garden gave the street food, colour and new friendships.",
+   "example": {
+    "question": "What is the main idea of 'The Green Corner'?",
+    "steps": [
+     "Title: a green corner - a garden.",
+     "Most sentences are about making and enjoying the garden.",
+     "The last sentence sums it up."
+    ],
+    "answer": "Neighbours made a garden that brought the street together."
+   },
+   "hint": "Look at the first and last sentences. They often hold the main idea.",
+   "anotherWay": "Imagine telling a friend about the text in only ten words. What would you say?",
+   "questions": [
+    {
+     "q": "What is the main idea of 'The Green Corner'?",
+     "choices": [
+      "Sunflowers grow tall",
+      "A street garden brought neighbours together",
+      "Children like painting",
+      "Tools are expensive"
+     ],
+     "answer": 1,
+     "because": "Most of the text is about the garden and how it changed the street."
+    },
+    {
+     "q": "Which detail shows people shared things?",
+     "choices": [
+      "Neighbours brought spare seeds, old pots and tools",
+      "The sunflowers were taller than the fence",
+      "It was last spring",
+      "The street is called Rowan Street"
+     ],
+     "answer": 0,
+     "because": "Bringing spare seeds and tools is sharing."
+    },
+    {
+     "q": "In the text, 'swap tips' most likely means:",
+     "choices": [
+      "trade small pieces of advice",
+      "exchange money",
+      "change seats",
+      "clean up"
+     ],
+     "answer": 0,
+     "because": "Gardeners chatting share helpful advice, called tips."
+    },
+    {
+     "q": "Which sentence best supports the idea that the garden helped friendships?",
+     "choices": [
+      "Children painted signs",
+      "People who never used to talk stop to chat",
+      "There were tomatoes and beans",
+      "It was an empty patch of ground"
+     ],
+     "answer": 1,
+     "because": "Talking for the first time shows new friendships."
+    }
+   ]
+  },
+  {
+   "id": "en-inference",
+   "subject": "english",
+   "title": "Reading between the lines",
+   "goal": "Use clues in a text to work out something the writer does not say directly.",
+   "steps": [
+    "Inference means working something out from clues.",
+    "Find the clues: what does the character see or do?",
+    "Ask: what do these clues tell me?",
+    "Check your idea against the whole text."
+   ],
+   "passage": "Ade checked the sky for the third time. Grey clouds were piling up over the hills. He folded his jacket into his bag, then took it out again and put it on. At the door he paused, went back, and came out holding the big black umbrella.",
+   "example": {
+    "question": "What does Ade think the weather will do?",
+    "steps": [
+     "Clue 1: grey clouds piling up.",
+     "Clue 2: he puts his jacket on.",
+     "Clue 3: he goes back for an umbrella."
+    ],
+    "answer": "He thinks it is going to rain."
+   },
+   "hint": "Look at what Ade does, not only what he says.",
+   "anotherWay": "Imagine you are Ade. Why would you go back for an umbrella?",
+   "questions": [
+    {
+     "q": "What does Ade expect the weather to do?",
+     "choices": [
+      "Get sunny",
+      "Rain",
+      "Snow heavily",
+      "Stay exactly the same"
+     ],
+     "answer": 1,
+     "because": "Grey clouds and an umbrella are clues that he expects rain."
+    },
+    {
+     "q": "Why did Ade check the sky three times?",
+     "choices": [
+      "He was bored",
+      "He was unsure what the weather would do",
+      "He was looking for birds",
+      "He was lost"
+     ],
+     "answer": 1,
+     "because": "Checking again and again shows he was not sure."
+    },
+    {
+     "q": "'Piling up' in the text most likely means:",
+     "choices": [
+      "Falling down",
+      "Gathering more and more",
+      "Disappearing",
+      "Changing colour"
+     ],
+     "answer": 1,
+     "because": "Clouds piling up are building up, getting bigger."
+    },
+    {
+     "q": "Which clue is the strongest evidence for your answer about the weather?",
+     "choices": [
+      "He went to the door",
+      "He came out holding the big black umbrella",
+      "He has a bag",
+      "There are hills"
+     ],
+     "answer": 1,
+     "because": "You take an umbrella when you expect rain."
+    }
+   ]
+  },
+  {
+   "id": "en-sequence",
+   "subject": "english",
+   "title": "Putting steps in order",
+   "goal": "Follow and order the steps of a functional text such as instructions.",
+   "steps": [
+    "Functional texts help you do something: recipes, timetables, notices.",
+    "Numbers and order words show the sequence: first, next, then, finally.",
+    "Read all the steps before starting.",
+    "Safety steps are part of the instructions."
+   ],
+   "passage": "How to make a cheese toastie\n1. Ask an adult before using the toaster or grill.\n2. Butter two slices of bread.\n3. Put grated cheese between the slices.\n4. Toast until golden. Ask an adult to help take it out.\n5. Let it cool for a minute before eating.",
+   "safety": "Only use a toaster or grill with an adult present. Hot food and hot surfaces can burn.",
+   "example": {
+    "question": "Which step comes straight after buttering the bread?",
+    "steps": [
+     "Find 'Butter two slices' - step 2.",
+     "Read step 3."
+    ],
+    "answer": "Put grated cheese between the slices."
+   },
+   "hint": "Look for the numbers or the order words.",
+   "anotherWay": "Act it out with your hands, step by step.",
+   "questions": [
+    {
+     "q": "What is the first step?",
+     "choices": [
+      "Butter the bread",
+      "Ask an adult before using the toaster or grill",
+      "Grate cheese",
+      "Eat it"
+     ],
+     "answer": 1,
+     "because": "Step 1 is the safety step: ask an adult."
+    },
+    {
+     "q": "What is the purpose of this text?",
+     "choices": [
+      "To tell a story",
+      "To explain how to do something",
+      "To persuade you to buy cheese",
+      "To describe a café"
+     ],
+     "answer": 1,
+     "because": "It is a set of instructions."
+    },
+    {
+     "q": "Which order word could start step 5?",
+     "choices": [
+      "Firstly",
+      "Finally",
+      "Before that",
+      "Once upon a time"
+     ],
+     "answer": 1,
+     "because": "Step 5 is the last step, so 'Finally' fits."
+    },
+    {
+     "q": "Why should you let it cool for a minute?",
+     "choices": [
+      "So it tastes of butter",
+      "So you do not burn your mouth",
+      "Because the adult is busy",
+      "To make it crunchy"
+     ],
+     "answer": 1,
+     "because": "Hot cheese can burn. Waiting keeps you safe."
+    }
+   ]
+  },
+  {
+   "id": "en-paragraph",
+   "subject": "english",
+   "title": "Building a paragraph",
+   "goal": "Plan and write a paragraph with a topic sentence, details and a closing sentence.",
+   "steps": [
+    "Plan first: write three quick notes before you start.",
+    "Topic sentence: says what the paragraph is about.",
+    "Supporting sentences: give details, reasons or examples.",
+    "Closing sentence: sums up or links to the next idea."
+   ],
+   "example": {
+    "question": "Write a paragraph about why dogs make good pets.",
+    "steps": [
+     "Topic: Dogs make great pets for many reasons.",
+     "Detail: They are loyal and friendly.",
+     "Detail: Walking a dog keeps you active.",
+     "Closing: That is why so many families love dogs."
+    ],
+    "answer": "Dogs make great pets for many reasons. They are loyal and friendly. Walking a dog keeps you active. That is why so many families love dogs."
+   },
+   "hint": "Start with one sentence that tells the reader your point.",
+   "anotherWay": "Say your paragraph out loud first, then write down what you said.",
+   "questions": [
+    {
+     "q": "Which is the best topic sentence for a paragraph about school lunches?",
+     "choices": [
+      "I had soup.",
+      "Healthy school lunches help students focus.",
+      "The end.",
+      "Lunch is at one."
+     ],
+     "answer": 1,
+     "because": "It tells the reader what the whole paragraph will be about."
+    },
+    {
+     "q": "What does a supporting sentence do?",
+     "choices": [
+      "Gives a detail or example",
+      "Ends the story",
+      "Asks the reader to stop",
+      "Repeats the title"
+     ],
+     "answer": 0,
+     "because": "Supporting sentences give details, reasons or examples."
+    },
+    {
+     "q": "Which linking word adds another idea?",
+     "choices": [
+      "However",
+      "Also",
+      "Because",
+      "But"
+     ],
+     "answer": 1,
+     "because": "'Also' adds another point. 'However' and 'but' show a contrast."
+    },
+    {
+     "q": "What should you do before writing a paragraph?",
+     "choices": [
+      "Plan with quick notes",
+      "Write the closing first",
+      "Count the words",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "A quick plan makes writing calmer and clearer."
+    }
+   ]
+  },
+  {
+   "id": "en-proofread",
+   "subject": "english",
+   "title": "Proofreading checklist",
+   "goal": "Check writing for capital letters, full stops, commas and commonly mixed-up words.",
+   "steps": [
+    "Capital letters: start of a sentence, names, places, the word I.",
+    "Full stop, question mark or exclamation mark at the end.",
+    "Commas separate items in a list: eggs, milk and bread.",
+    "Check tricky words: their (belongs to them), there (place), they're (they are)."
+   ],
+   "example": {
+    "question": "Correct: 'on monday i went to galway with tom'",
+    "steps": [
+     "Capital at the start: On.",
+     "Days and names: Monday, Galway, Tom.",
+     "The word I is always a capital.",
+     "Full stop at the end."
+    ],
+    "answer": "On Monday I went to Galway with Tom."
+   },
+   "hint": "Read it slowly, out loud, one line at a time.",
+   "anotherWay": "Check for one thing at a time: first only capitals, then only full stops.",
+   "questions": [
+    {
+     "q": "Which sentence is correct?",
+     "choices": [
+      "we live in cork.",
+      "We live in Cork.",
+      "We live in cork",
+      "we Live in Cork."
+     ],
+     "answer": 1,
+     "because": "Capital at the start, capital for the place name, full stop at the end."
+    },
+    {
+     "q": "Choose the right word: 'The students left ___ bags in the hall.'",
+     "choices": [
+      "there",
+      "their",
+      "they're",
+      "thier"
+     ],
+     "answer": 1,
+     "because": "'Their' means belonging to them."
+    },
+    {
+     "q": "Which list uses commas correctly?",
+     "choices": [
+      "I need pens paper, and glue.",
+      "I need pens, paper and glue.",
+      "I need, pens paper and glue.",
+      "I need pens paper and, glue."
+     ],
+     "answer": 1,
+     "because": "Commas go between the items in the list."
+    },
+    {
+     "q": "Which punctuation ends this sentence: 'Where is the bus stop'",
+     "choices": [
+      "Full stop",
+      "Comma",
+      "Question mark",
+      "Nothing"
+     ],
+     "answer": 2,
+     "because": "It is a question, so it ends with a question mark."
+    }
+   ]
+  },
+  {
+   "id": "en-functional-writing",
+   "subject": "english",
+   "title": "Writing a short email",
+   "goal": "Write a short, polite email with the right purpose, audience, greeting and sign-off.",
+   "steps": [
+    "Purpose: why are you writing? To ask, tell, thank or invite?",
+    "Audience: who will read it? A teacher needs a polite style.",
+    "Greeting and subject line: 'Dear Ms Byrne' and a clear subject.",
+    "Sign-off: 'Kind regards' and your name."
+   ],
+   "example": {
+    "question": "Email your teacher to ask for a copy of the homework you missed.",
+    "steps": [
+     "Subject: Missed homework sheet.",
+     "Dear Mr Walsh,",
+     "I was absent on Tuesday. Could I please have a copy of the maths homework sheet?",
+     "Kind regards, Sam"
+    ],
+    "answer": "A short, polite email with a clear subject and request."
+   },
+   "hint": "Who is reading it? Choose your words for them.",
+   "anotherWay": "Write it as if you were saying it to the person face to face, politely.",
+   "questions": [
+    {
+     "q": "Which is the best greeting for an email to a teacher?",
+     "choices": [
+      "Hey!!",
+      "Dear Ms Byrne,",
+      "Yo teacher",
+      "No greeting"
+     ],
+     "answer": 1,
+     "because": "A teacher is a formal audience, so use 'Dear' and their name."
+    },
+    {
+     "q": "What is the purpose of an email asking for a homework sheet?",
+     "choices": [
+      "To make a request",
+      "To tell a joke",
+      "To describe a holiday",
+      "To complain"
+     ],
+     "answer": 0,
+     "because": "You are asking for something: a request."
+    },
+    {
+     "q": "Which subject line is clearest?",
+     "choices": [
+      "Hi",
+      "Stuff",
+      "Missed homework sheet",
+      "Read this"
+     ],
+     "answer": 2,
+     "because": "It tells the reader exactly what the email is about."
+    },
+    {
+     "q": "Which sign-off suits a formal email?",
+     "choices": [
+      "Kind regards,",
+      "Later!",
+      "xoxo",
+      "Bye bye bye"
+     ],
+     "answer": 0,
+     "because": "'Kind regards' is polite and formal."
+    }
+   ]
+  },
+  {
+   "id": "en-oral",
+   "subject": "english",
+   "title": "Speaking and listening well",
+   "goal": "Use simple strategies to listen carefully and speak clearly to a group.",
+   "steps": [
+    "Listening: look towards the speaker and wait for them to finish.",
+    "Ask a question to check you understood: 'Do you mean...?'",
+    "Speaking: plan three points on a small card.",
+    "Speak at a steady pace. A pause is fine."
+   ],
+   "example": {
+    "question": "Plan a one-minute talk about your favourite hobby.",
+    "steps": [
+     "Point 1: what the hobby is.",
+     "Point 2: why you enjoy it.",
+     "Point 3: a tip for someone starting."
+    ],
+    "answer": "A cue card with three short points."
+   },
+   "hint": "Three points on a card is enough for a short talk.",
+   "anotherWay": "Practise your talk to a mirror, a pet or a family member first.",
+   "questions": [
+    {
+     "q": "What is a good way to show you are listening?",
+     "choices": [
+      "Look towards the speaker and wait your turn",
+      "Talk over them",
+      "Look at your phone",
+      "Leave the room"
+     ],
+     "answer": 0,
+     "because": "Facing the speaker and waiting shows respect and helps you listen."
+    },
+    {
+     "q": "You did not understand something in a talk. What can you do?",
+     "choices": [
+      "Say nothing ever",
+      "Ask a polite question to check",
+      "Laugh",
+      "Guess and argue"
+     ],
+     "answer": 1,
+     "because": "A checking question like 'Do you mean...?' is a strong skill."
+    },
+    {
+     "q": "What helps most when giving a short talk?",
+     "choices": [
+      "A cue card with three points",
+      "Reading every word very fast",
+      "Whispering",
+      "No plan"
+     ],
+     "answer": 0,
+     "because": "A cue card keeps you on track."
+    },
+    {
+     "q": "You lose your place during a talk. What is a calm thing to do?",
+     "choices": [
+      "Pause, look at your card, and carry on",
+      "Stop and leave",
+      "Start shouting",
+      "Start from the beginning every time"
+     ],
+     "answer": 0,
+     "because": "A short pause is normal. Your card will help you continue."
+    }
+   ]
+  },
+  {
+   "id": "sc-living",
+   "subject": "science",
+   "title": "Living or non-living?",
+   "goal": "Sort things into living and non-living and name what living things need.",
+   "steps": [
+    "Living things grow, need food and water, and make new living things.",
+    "Living things also breathe or exchange gases, and respond to the world around them.",
+    "Plants need light, water and air to grow.",
+    "Non-living things, like a rock, do none of these."
+   ],
+   "example": {
+    "question": "Is a sunflower living or non-living?",
+    "steps": [
+     "Does it grow? Yes.",
+     "Does it need water? Yes.",
+     "Does it make seeds? Yes."
+    ],
+    "answer": "Living"
+   },
+   "hint": "Ask: does it grow and need food or water?",
+   "anotherWay": "Think of a pet. Anything that needs care like a pet - food, water, air - is probably living.",
+   "questions": [
+    {
+     "q": "Which of these is living?",
+     "choices": [
+      "A rock",
+      "A tree",
+      "A spoon",
+      "A cloud"
+     ],
+     "answer": 1,
+     "because": "A tree grows, needs water and makes seeds."
+    },
+    {
+     "q": "What do plants need to make their own food?",
+     "choices": [
+      "Light",
+      "Darkness",
+      "Plastic",
+      "Salt"
+     ],
+     "answer": 0,
+     "because": "Plants use light, water and air to make food."
+    },
+    {
+     "q": "Which is NOT something all living things do?",
+     "choices": [
+      "Grow",
+      "Need water",
+      "Drive a car",
+      "Respond to the world"
+     ],
+     "answer": 2,
+     "because": "Driving is something only some people do. It is not a life process."
+    },
+    {
+     "q": "A dog and a robin are both:",
+     "choices": [
+      "Plants",
+      "Animals",
+      "Non-living",
+      "Rocks"
+     ],
+     "answer": 1,
+     "because": "Dogs and birds are both animals."
+    }
+   ]
+  },
+  {
+   "id": "sc-energy",
+   "subject": "science",
+   "title": "Energy changes",
+   "goal": "Name some forms of energy and say how energy changes in everyday objects.",
+   "steps": [
+    "Forms of energy include light, heat, sound, movement and electrical.",
+    "A lamp changes electrical energy into light (and some heat).",
+    "A wind turbine changes movement energy into electrical energy.",
+    "Renewable energy comes from sources that do not run out, like wind and sun."
+   ],
+   "example": {
+    "question": "What energy change happens in a radio?",
+    "steps": [
+     "It is plugged in or has a battery: electrical energy goes in.",
+     "We hear it: sound energy comes out."
+    ],
+    "answer": "Electrical energy to sound energy"
+   },
+   "hint": "What goes in? What comes out?",
+   "anotherWay": "Think of your body: food energy goes in, movement energy comes out when you run.",
+   "questions": [
+    {
+     "q": "A lamp changes electrical energy mainly into:",
+     "choices": [
+      "Sound",
+      "Light",
+      "Movement",
+      "Food"
+     ],
+     "answer": 1,
+     "because": "A lamp gives out light."
+    },
+    {
+     "q": "Which of these is a renewable energy source?",
+     "choices": [
+      "Coal",
+      "Wind",
+      "Oil",
+      "Gas"
+     ],
+     "answer": 1,
+     "because": "Wind will not run out."
+    },
+    {
+     "q": "A wind turbine changes movement energy into:",
+     "choices": [
+      "Electrical energy",
+      "Food energy",
+      "Sound only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "The spinning blades turn a generator which makes electricity."
+    },
+    {
+     "q": "Which form of energy comes from a drum?",
+     "choices": [
+      "Light",
+      "Sound",
+      "Electrical",
+      "Chemical"
+     ],
+     "answer": 1,
+     "because": "Hitting a drum makes it vibrate and gives out sound."
+    }
+   ]
+  },
+  {
+   "id": "sc-forces",
+   "subject": "science",
+   "title": "Pushes and pulls",
+   "goal": "Describe forces as pushes or pulls and give everyday examples.",
+   "steps": [
+    "A force can start something moving, stop it, or change its shape.",
+    "Gravity pulls things down towards the Earth.",
+    "Friction slows things down when surfaces rub together.",
+    "Magnets attract (pull) iron and steel objects."
+   ],
+   "example": {
+    "question": "Why does a ball rolling on grass stop sooner than on a smooth floor?",
+    "steps": [
+     "Grass is rough.",
+     "Rough surfaces make more friction.",
+     "More friction slows the ball faster."
+    ],
+    "answer": "More friction on the grass"
+   },
+   "hint": "Ask: is it a push or a pull? What is causing it?",
+   "anotherWay": "Rub your hands together fast. Feel the warmth? That is friction at work.",
+   "questions": [
+    {
+     "q": "Which force pulls an apple down from a tree?",
+     "choices": [
+      "Friction",
+      "Gravity",
+      "Magnetism",
+      "Wind"
+     ],
+     "answer": 1,
+     "because": "Gravity pulls objects towards the Earth."
+    },
+    {
+     "q": "Which object will a magnet attract?",
+     "choices": [
+      "A plastic ruler",
+      "A steel paper clip",
+      "A wooden pencil",
+      "A rubber"
+     ],
+     "answer": 1,
+     "because": "Magnets attract iron and steel."
+    },
+    {
+     "q": "Friction usually makes a moving object:",
+     "choices": [
+      "Speed up",
+      "Slow down",
+      "Float",
+      "Change colour"
+     ],
+     "answer": 1,
+     "because": "Friction works against movement."
+    },
+    {
+     "q": "Opening a drawer is an example of a:",
+     "choices": [
+      "Push",
+      "Pull",
+      "Magnet",
+      "Gravity"
+     ],
+     "answer": 1,
+     "because": "You pull the drawer towards you."
+    }
+   ]
+  },
+  {
+   "id": "sc-materials",
+   "subject": "science",
+   "title": "Materials and their properties",
+   "goal": "Choose materials by their properties and name solids, liquids and gases.",
+   "steps": [
+    "Properties describe a material: hard, soft, waterproof, see-through, bendy.",
+    "Solids keep their shape. Liquids flow and take the shape of the container.",
+    "Gases spread out to fill a space.",
+    "Heating can change a state: ice (solid) melts into water (liquid)."
+   ],
+   "example": {
+    "question": "Which material is best for a window?",
+    "steps": [
+     "A window must let light through.",
+     "Glass is transparent (see-through) and hard.",
+     "Wood and metal are not see-through."
+    ],
+    "answer": "Glass"
+   },
+   "hint": "What job must the material do?",
+   "anotherWay": "Think about what would go wrong with the other materials. A paper umbrella would get soggy.",
+   "questions": [
+    {
+     "q": "Which material is best for a raincoat?",
+     "choices": [
+      "Paper",
+      "Waterproof plastic fabric",
+      "Cotton wool",
+      "Cardboard"
+     ],
+     "answer": 1,
+     "because": "A raincoat must be waterproof."
+    },
+    {
+     "q": "Water is a:",
+     "choices": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Magnet"
+     ],
+     "answer": 1,
+     "because": "Water flows and takes the shape of its container."
+    },
+    {
+     "q": "What happens to ice when it is warmed?",
+     "choices": [
+      "It melts into water",
+      "It turns into rock",
+      "It gets harder",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "Heat melts ice from solid to liquid."
+    },
+    {
+     "q": "'Transparent' means:",
+     "choices": [
+      "Very heavy",
+      "You can see through it",
+      "It bends easily",
+      "It is magnetic"
+     ],
+     "answer": 1,
+     "because": "Transparent materials, like clear glass, let you see through them."
+    }
+   ]
+  },
+  {
+   "id": "sc-investigate",
+   "subject": "science",
+   "title": "A fair test",
+   "goal": "Plan a simple safe investigation: predict, keep it fair, and record results in a table.",
+   "steps": [
+    "Question: which material soaks up the most water - paper towel, cloth or sponge?",
+    "Predict: say what you think will happen before you start.",
+    "Fair test: change only one thing (the material). Keep the water amount and size the same.",
+    "Record: write the results in a table, then compare with your prediction."
+   ],
+   "safety": "Use only safe household materials with an adult nearby. Never taste or smell unknown substances. Wipe up spills straight away.",
+   "example": {
+    "question": "Results: paper towel 20 ml, cloth 15 ml, sponge 35 ml. Which soaked up most?",
+    "steps": [
+     "Compare the numbers.",
+     "35 is the largest."
+    ],
+    "answer": "The sponge"
+   },
+   "hint": "Fair means only one thing changes.",
+   "anotherWay": "Think of a race: it is only fair if everyone starts at the same line.",
+   "questions": [
+    {
+     "q": "What is a prediction?",
+     "choices": [
+      "What you think will happen",
+      "The final result",
+      "The equipment list",
+      "A safety rule"
+     ],
+     "answer": 0,
+     "because": "A prediction is your guess before the test."
+    },
+    {
+     "q": "To keep the test fair, what should stay the same?",
+     "choices": [
+      "The amount of water",
+      "The material",
+      "Nothing",
+      "Your prediction"
+     ],
+     "answer": 0,
+     "because": "Only the material changes. The water amount stays the same."
+    },
+    {
+     "q": "Where is the best place to record results?",
+     "choices": [
+      "In a table",
+      "In your head",
+      "On your hand",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "because": "A table keeps results clear and easy to compare."
+    },
+    {
+     "q": "Results: paper towel 20 ml, cloth 15 ml, sponge 35 ml. Which soaked up the least?",
+     "choices": [
+      "Paper towel",
+      "Cloth",
+      "Sponge",
+      "They were equal"
+     ],
+     "answer": 1,
+     "because": "15 ml is the smallest amount."
+    }
+   ]
+  },
+  {
+   "id": "eg-safety",
+   "subject": "engineering",
+   "title": "Staying safe in the workshop",
+   "goal": "Know the main workshop safety rules and the protective equipment to use.",
+   "steps": [
+    "Only use a tool or machine after your teacher says yes and shows you how.",
+    "Wear safety glasses and an apron. Tie back long hair. No loose clothing.",
+    "Keep the floor and bench clear and tidy.",
+    "Report any accident or broken tool to the teacher straight away."
+   ],
+   "safety": "Never use any machine or sharp tool without your teacher's permission and supervision. Always wear the protective equipment your teacher tells you to.",
+   "example": {
+    "question": "You want to use the pillar drill. What do you do first?",
+    "steps": [
+     "Ask the teacher.",
+     "Wait for a demonstration and permission.",
+     "Put on safety glasses and tie hair back."
+    ],
+    "answer": "Ask the teacher and wait for supervision."
+   },
+   "hint": "If you are not sure, the answer is always: ask the teacher.",
+   "anotherWay": "Think of a football referee: the teacher is the referee of the workshop.",
+   "questions": [
+    {
+     "q": "Before using a machine, you must:",
+     "choices": [
+      "Get the teacher's permission and supervision",
+      "Ask a friend",
+      "Just try it",
+      "Read the label only"
+     ],
+     "answer": 0,
+     "because": "Machines are only used with the teacher's permission and supervision."
+    },
+    {
+     "q": "What protects your eyes from flying bits of metal?",
+     "choices": [
+      "Sunglasses",
+      "Safety glasses",
+      "A cap",
+      "Gloves"
+     ],
+     "answer": 1,
+     "because": "Safety glasses are made to protect eyes in a workshop."
+    },
+    {
+     "q": "You cut your finger slightly. What should you do?",
+     "choices": [
+      "Hide it",
+      "Tell the teacher straight away",
+      "Keep working",
+      "Go home"
+     ],
+     "answer": 1,
+     "because": "Always report any accident, even a small one."
+    },
+    {
+     "q": "Why tie back long hair?",
+     "choices": [
+      "To look neat",
+      "So it cannot get caught in a machine",
+      "To see the clock",
+      "No reason"
+     ],
+     "answer": 1,
+     "because": "Loose hair can get caught in spinning parts."
+    }
+   ]
+  },
+  {
+   "id": "eg-materials",
+   "subject": "engineering",
+   "title": "Metals, plastics and hand tools",
+   "goal": "Sort common materials and match hand tools to their jobs.",
+   "steps": [
+    "Ferrous metals contain iron, like steel. They can rust and are magnetic.",
+    "Non-ferrous metals have no iron, like aluminium and copper.",
+    "Thermoplastics, like acrylic, soften when heated and can be shaped again.",
+    "Tools: steel rule (measure), scriber (mark metal), try square (check right angles), hacksaw (cut metal)."
+   ],
+   "safety": "Hand tools are used only in class with teacher supervision.",
+   "example": {
+    "question": "Which tool marks a line on a piece of steel?",
+    "steps": [
+     "Pencil does not show well on metal.",
+     "A scriber scratches a thin, clear line."
+    ],
+    "answer": "Scriber"
+   },
+   "hint": "Ferrous = iron inside.",
+   "anotherWay": "Hold a magnet near the metal (in class). If it sticks, the metal is probably ferrous.",
+   "questions": [
+    {
+     "q": "Which metal is ferrous?",
+     "choices": [
+      "Aluminium",
+      "Copper",
+      "Steel",
+      "Brass"
+     ],
+     "answer": 2,
+     "because": "Steel contains iron, so it is ferrous."
+    },
+    {
+     "q": "Which tool checks a right angle?",
+     "choices": [
+      "Hacksaw",
+      "Try square",
+      "Scriber",
+      "File"
+     ],
+     "answer": 1,
+     "because": "A try square checks 90-degree corners."
+    },
+    {
+     "q": "Which tool is used to cut metal by hand?",
+     "choices": [
+      "Hacksaw",
+      "Steel rule",
+      "Scriber",
+      "Try square"
+     ],
+     "answer": 0,
+     "because": "A hacksaw has fine teeth for cutting metal."
+    },
+    {
+     "q": "A thermoplastic like acrylic:",
+     "choices": [
+      "Softens when heated and can be reshaped",
+      "Is a type of metal",
+      "Is always magnetic",
+      "Cannot be cut"
+     ],
+     "answer": 0,
+     "because": "Thermoplastics soften with heat and can be shaped again."
+    }
+   ]
+  },
+  {
+   "id": "eg-measuring",
+   "subject": "engineering",
+   "title": "Measuring in millimetres",
+   "goal": "Measure and add lengths in millimetres accurately.",
+   "steps": [
+    "1 cm = 10 mm. Engineering drawings use mm.",
+    "Start measuring from the 0 mark of the steel rule, not the edge.",
+    "Measure twice, cut once.",
+    "Add lengths carefully and keep the unit mm."
+   ],
+   "example": {
+    "question": "A bracket is 45 mm plus 30 mm long. What is the total?",
+    "steps": [
+     "45 + 30 = 75.",
+     "Keep the unit: mm."
+    ],
+    "answer": "75 mm"
+   },
+   "hint": "Multiply cm by 10 to get mm.",
+   "anotherWay": "Count along the steel rule in tens: 10, 20, 30... then add the small marks.",
+   "questions": [
+    {
+     "q": "How many mm are in 6 cm?",
+     "choices": [
+      "6 mm",
+      "60 mm",
+      "600 mm",
+      "0.6 mm"
+     ],
+     "answer": 1,
+     "because": "6 × 10 = 60 mm."
+    },
+    {
+     "q": "A piece is 120 mm long. You cut off 35 mm. How much is left?",
+     "choices": [
+      "95 mm",
+      "85 mm",
+      "155 mm",
+      "75 mm"
+     ],
+     "answer": 1,
+     "because": "120 - 35 = 85 mm."
+    },
+    {
+     "q": "What does 'measure twice, cut once' mean?",
+     "choices": [
+      "Check your measurement before cutting",
+      "Cut two pieces",
+      "Use two rulers",
+      "Measure after cutting"
+     ],
+     "answer": 0,
+     "because": "Checking first stops mistakes and wasted material."
+    },
+    {
+     "q": "Where should you start measuring on a steel rule?",
+     "choices": [
+      "From the 0 mark",
+      "From the 10 mark",
+      "From the end of the handle",
+      "Anywhere"
+     ],
+     "answer": 0,
+     "because": "Start at 0 so the measurement is exact."
+    }
+   ]
+  },
+  {
+   "id": "eg-design",
+   "subject": "engineering",
+   "title": "The design process",
+   "goal": "Put the stages of the design process in order and explain why evaluation matters.",
+   "steps": [
+    "Identify the problem and write a design brief.",
+    "Research and sketch several ideas.",
+    "Choose the best idea, plan it, then make it (with supervision).",
+    "Test and evaluate: does it solve the problem? What would you improve?"
+   ],
+   "example": {
+    "question": "Brief: design a phone stand for a desk. What comes after writing the brief?",
+    "steps": [
+     "Brief is stage 1.",
+     "Next is research: measure phones, look at existing stands."
+    ],
+    "answer": "Research"
+   },
+   "hint": "You cannot make something before you have ideas and a plan.",
+   "anotherWay": "Think of baking: decide what to bake, find a recipe, plan, bake, then taste and improve.",
+   "questions": [
+    {
+     "q": "What is the first stage of the design process?",
+     "choices": [
+      "Make the product",
+      "Identify the problem and write a brief",
+      "Evaluate",
+      "Paint it"
+     ],
+     "answer": 1,
+     "because": "You must know the problem first."
+    },
+    {
+     "q": "What is a design brief?",
+     "choices": [
+      "A short statement of what needs to be designed",
+      "A type of underwear",
+      "A finished product",
+      "A tool"
+     ],
+     "answer": 0,
+     "because": "The brief explains the problem and what the design must do."
+    },
+    {
+     "q": "Why do engineers evaluate their product?",
+     "choices": [
+      "To check it works and find improvements",
+      "To make it heavier",
+      "To waste time",
+      "To change the brief"
+     ],
+     "answer": 0,
+     "because": "Evaluation checks the product against the brief."
+    },
+    {
+     "q": "Why sketch several ideas instead of one?",
+     "choices": [
+      "To compare and choose the best",
+      "Because one is not allowed",
+      "To use more paper",
+      "No reason"
+     ],
+     "answer": 0,
+     "because": "More ideas give you more choice."
+    }
+   ]
+  },
+  {
+   "id": "eg-mechanisms",
+   "subject": "engineering",
+   "title": "Levers, gears and circuits",
+   "goal": "Name parts of levers, gears and a simple battery circuit.",
+   "steps": [
+    "A lever turns around a pivot called the fulcrum. A see-saw is a lever.",
+    "Gears pass turning movement from a driver gear to a driven gear.",
+    "A simple circuit needs a battery, wires and a component like an LED, in a complete loop.",
+    "A switch opens or closes the loop: input (switch), process, output (light)."
+   ],
+   "safety": "Only use low-voltage batteries for circuit work. Never experiment with mains electricity (plug sockets).",
+   "example": {
+    "question": "In a circuit with a battery, switch and LED, the LED will not light. What should you check?",
+    "steps": [
+     "Is the switch on (loop closed)?",
+     "Are all wires connected in a full loop?",
+     "Is the LED the right way round?"
+    ],
+    "answer": "Check the loop is complete and the switch is on."
+   },
+   "hint": "Electricity needs a complete loop.",
+   "anotherWay": "Think of a racing track: if one piece is missing, the car cannot get round.",
+   "questions": [
+    {
+     "q": "The pivot point of a lever is called the:",
+     "choices": [
+      "Fulcrum",
+      "Gear",
+      "Battery",
+      "Switch"
+     ],
+     "answer": 0,
+     "because": "The fulcrum is the point a lever turns around."
+    },
+    {
+     "q": "The gear that is turned first is the:",
+     "choices": [
+      "Driven gear",
+      "Driver gear",
+      "Lazy gear",
+      "Fulcrum"
+     ],
+     "answer": 1,
+     "because": "The driver gear turns the driven gear."
+    },
+    {
+     "q": "What does a switch do in a circuit?",
+     "choices": [
+      "Opens or closes the loop",
+      "Makes the battery bigger",
+      "Changes the colour of the LED",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "Closed switch = loop complete = current flows."
+    },
+    {
+     "q": "Which is safe to use for school circuit work?",
+     "choices": [
+      "A plug socket",
+      "A small battery",
+      "A car battery at home",
+      "Overhead power lines"
+     ],
+     "answer": 1,
+     "because": "Small low-voltage batteries are used, with a teacher."
+    }
+   ]
+  },
+  {
+   "id": "ge-maps",
+   "subject": "geography",
+   "title": "Reading a map",
+   "goal": "Use compass directions, a key and a simple scale.",
+   "steps": [
+    "Compass directions: North, East, South, West. Never Eat Soggy Weetabix.",
+    "The key explains what the symbols mean.",
+    "Scale tells you real distance: 1 cm on the map = 1 km on the ground.",
+    "Measure on the map, then multiply by the scale."
+   ],
+   "example": {
+    "question": "On a map, 1 cm = 1 km. Two towns are 4 cm apart. How far apart are they really?",
+    "steps": [
+     "4 cm on the map.",
+     "Each cm = 1 km.",
+     "4 × 1 = 4 km."
+    ],
+    "answer": "4 km"
+   },
+   "hint": "Start at North and go clockwise: N, E, S, W.",
+   "anotherWay": "Stand up and face North. Your right hand points East.",
+   "questions": [
+    {
+     "q": "Going clockwise from North, which direction comes next?",
+     "choices": [
+      "South",
+      "West",
+      "East",
+      "North-west"
+     ],
+     "answer": 2,
+     "because": "N, E, S, W - East comes after North."
+    },
+    {
+     "q": "What does a map key tell you?",
+     "choices": [
+      "What the symbols mean",
+      "The time",
+      "The weather",
+      "Who drew the map"
+     ],
+     "answer": 0,
+     "because": "The key explains each symbol."
+    },
+    {
+     "q": "Scale 1 cm = 2 km. A road is 3 cm long on the map. How long is it really?",
+     "choices": [
+      "5 km",
+      "6 km",
+      "1.5 km",
+      "3 km"
+     ],
+     "answer": 1,
+     "because": "3 × 2 = 6 km."
+    },
+    {
+     "q": "The opposite of East is:",
+     "choices": [
+      "North",
+      "South",
+      "West",
+      "East"
+     ],
+     "answer": 2,
+     "because": "East and West are opposite each other."
+    }
+   ]
+  },
+  {
+   "id": "ge-weather",
+   "subject": "geography",
+   "title": "Weather and climate",
+   "goal": "Tell the difference between weather and climate and describe Ireland's climate.",
+   "steps": [
+    "Weather: the conditions right now - rain, sun, wind, temperature.",
+    "Climate: the average weather of a place over about 30 years.",
+    "Ireland has a mild, wet climate. Winds from the Atlantic bring rain.",
+    "Instruments: a rain gauge measures rain; a thermometer measures temperature."
+   ],
+   "example": {
+    "question": "'It is raining in Galway today.' Is this weather or climate?",
+    "steps": [
+     "It is about today only.",
+     "Today's conditions = weather."
+    ],
+    "answer": "Weather"
+   },
+   "hint": "Today = weather. Many years = climate.",
+   "anotherWay": "Weather is your mood today. Climate is your personality over years.",
+   "questions": [
+    {
+     "q": "Which instrument measures rainfall?",
+     "choices": [
+      "Thermometer",
+      "Rain gauge",
+      "Compass",
+      "Barometer"
+     ],
+     "answer": 1,
+     "because": "A rain gauge collects and measures rain."
+    },
+    {
+     "q": "Ireland's climate is best described as:",
+     "choices": [
+      "Very hot and dry",
+      "Mild and wet",
+      "Frozen all year",
+      "Desert"
+     ],
+     "answer": 1,
+     "because": "Ireland has mild temperatures and plenty of rain."
+    },
+    {
+     "q": "'Ireland's winters are usually mild.' Is this weather or climate?",
+     "choices": [
+      "Weather",
+      "Climate"
+     ],
+     "answer": 1,
+     "because": "It describes a pattern over many years."
+    },
+    {
+     "q": "Why does the west of Ireland get a lot of rain?",
+     "choices": [
+      "Wet winds come from the Atlantic Ocean",
+      "It is near the desert",
+      "There are no clouds",
+      "Because of the moon"
+     ],
+     "answer": 0,
+     "because": "Moist Atlantic winds bring rain to the west first."
+    }
+   ]
+  },
+  {
+   "id": "ge-rivers",
+   "subject": "geography",
+   "title": "Rivers and the water cycle",
+   "goal": "Describe the water cycle and name the parts of a river.",
+   "steps": [
+    "Evaporation: the sun heats water and it rises as vapour.",
+    "Condensation: vapour cools and forms clouds.",
+    "Precipitation: rain falls. It flows into rivers and back to the sea.",
+    "A river starts at its source (often in hills) and ends at its mouth (often the sea). A bend is a meander."
+   ],
+   "example": {
+    "question": "Where does a river usually start?",
+    "steps": [
+     "Rain falls on high ground.",
+     "Small streams join up.",
+     "This starting point is the source."
+    ],
+    "answer": "At its source, usually in hills or mountains."
+   },
+   "hint": "Source = start. Mouth = end.",
+   "anotherWay": "Follow a raindrop's journey from a cloud on a mountain all the way to the sea.",
+   "questions": [
+    {
+     "q": "Water rising as vapour because of the sun's heat is called:",
+     "choices": [
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Erosion"
+     ],
+     "answer": 1,
+     "because": "Evaporation is liquid water turning into vapour."
+    },
+    {
+     "q": "Where does a river end?",
+     "choices": [
+      "At its source",
+      "At its mouth",
+      "At a meander",
+      "At a cloud"
+     ],
+     "answer": 1,
+     "because": "The mouth is where a river meets the sea or a lake."
+    },
+    {
+     "q": "A large bend in a river is called a:",
+     "choices": [
+      "Meander",
+      "Mouth",
+      "Delta",
+      "Source"
+     ],
+     "answer": 0,
+     "because": "A meander is a bend in a river."
+    },
+    {
+     "q": "Rain, snow and hail are all forms of:",
+     "choices": [
+      "Evaporation",
+      "Precipitation",
+      "Condensation",
+      "Climate"
+     ],
+     "answer": 1,
+     "because": "Precipitation is water falling from clouds."
+    }
+   ]
+  },
+  {
+   "id": "ge-people",
+   "subject": "geography",
+   "title": "Where people live",
+   "goal": "Describe urban and rural areas and give reasons why people move.",
+   "steps": [
+    "Urban areas are towns and cities. Rural areas are the countryside.",
+    "Early settlements grew near water, flat land and safe places.",
+    "Migration means people moving from one place to live in another.",
+    "Push factors make people leave. Pull factors attract them to a new place."
+   ],
+   "example": {
+    "question": "A family moves to Dublin for a new job. Is the job a push or a pull factor?",
+    "steps": [
+     "The job attracts them to Dublin.",
+     "Attract = pull."
+    ],
+    "answer": "Pull factor"
+   },
+   "hint": "Push = away from. Pull = towards.",
+   "anotherWay": "Imagine a magnet pulling you towards a city with a good job, and a storm pushing you away from a flooded town.",
+   "questions": [
+    {
+     "q": "A city is an example of an:",
+     "choices": [
+      "Urban area",
+      "Rural area",
+      "Ocean",
+      "Island"
+     ],
+     "answer": 0,
+     "because": "Towns and cities are urban."
+    },
+    {
+     "q": "Why did many early settlements grow beside rivers?",
+     "choices": [
+      "For water, food and transport",
+      "Because rivers are noisy",
+      "To avoid people",
+      "For the snow"
+     ],
+     "answer": 0,
+     "because": "Rivers gave water, fish and a way to travel."
+    },
+    {
+     "q": "Lack of jobs in an area is a:",
+     "choices": [
+      "Pull factor",
+      "Push factor",
+      "Weather pattern",
+      "Settlement"
+     ],
+     "answer": 1,
+     "because": "No jobs pushes people to leave."
+    },
+    {
+     "q": "Migration means:",
+     "choices": [
+      "People moving to live somewhere else",
+      "Building a road",
+      "Rain falling",
+      "Planting trees"
+     ],
+     "answer": 0,
+     "because": "Migration is moving home from one place to another."
+    }
+   ]
+  },
+  {
+   "id": "ge-sustainability",
+   "subject": "geography",
+   "title": "Looking after our planet",
+   "goal": "Explain sustainability and give examples of actions and their effects.",
+   "steps": [
+    "Sustainability: use resources so there is enough for people in the future.",
+    "Reduce, reuse, recycle - in that order.",
+    "Ireland uses wind farms to make renewable electricity.",
+    "Interconnections: what happens in one place can affect another, like pollution travelling down a river."
+   ],
+   "example": {
+    "question": "A factory pollutes a river upstream. Who could be affected?",
+    "steps": [
+     "River water flows downstream.",
+     "Fish and people downstream use that water."
+    ],
+    "answer": "Wildlife and people downstream"
+   },
+   "hint": "Reduce comes first: use less.",
+   "anotherWay": "Think of your school bag: using the same bag for years (reuse) is better than buying new ones.",
+   "questions": [
+    {
+     "q": "Which is a renewable energy source used a lot in Ireland?",
+     "choices": [
+      "Coal",
+      "Wind",
+      "Oil",
+      "Peat"
+     ],
+     "answer": 1,
+     "because": "Wind farms produce a large share of Ireland's electricity."
+    },
+    {
+     "q": "Which action REDUCES waste?",
+     "choices": [
+      "Buying fewer plastic bottles by using a refillable one",
+      "Throwing bottles in the sea",
+      "Buying more packaging",
+      "Burning rubbish"
+     ],
+     "answer": 0,
+     "because": "A refillable bottle means less waste is made."
+    },
+    {
+     "q": "Sustainability means:",
+     "choices": [
+      "Using everything up now",
+      "Meeting our needs without harming the future",
+      "Only living in cities",
+      "Never using energy"
+     ],
+     "answer": 1,
+     "because": "It is about leaving enough for the future."
+    },
+    {
+     "q": "Pollution in a river upstream can affect places downstream. This is an example of:",
+     "choices": [
+      "An interconnection",
+      "Climate",
+      "A meander",
+      "Scale"
+     ],
+     "answer": 0,
+     "because": "Places are linked by the river: an interconnection."
+    }
+   ]
+  },
+  {
+   "id": "va-colour",
+   "subject": "art",
+   "title": "The colour wheel",
+   "goal": "Name primary and secondary colours, warm and cool colours, and complementary pairs.",
+   "steps": [
+    "Primary colours: red, yellow, blue. You cannot mix them from other colours.",
+    "Secondary colours: mix two primaries. Red + yellow = orange. Yellow + blue = green. Blue + red = purple.",
+    "Warm colours (red, orange, yellow) feel energetic. Cool colours (blue, green, purple) feel calm.",
+    "Complementary colours sit opposite on the wheel, like blue and orange."
+   ],
+   "example": {
+    "question": "What colour do you get by mixing yellow and blue?",
+    "steps": [
+     "Both are primaries.",
+     "On the wheel, green sits between them."
+    ],
+    "answer": "Green"
+   },
+   "hint": "Look at what sits between two colours on the wheel.",
+   "anotherWay": "Try it: mix a little yellow and blue paint on paper and see.",
+   "questions": [
+    {
+     "q": "Red mixed with yellow makes:",
+     "choices": [
+      "Green",
+      "Orange",
+      "Purple",
+      "Brown"
+     ],
+     "answer": 1,
+     "because": "Orange sits between red and yellow."
+    },
+    {
+     "q": "Which colour is the complementary (opposite) of blue?",
+     "choices": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Red"
+     ],
+     "answer": 2,
+     "because": "Blue and orange are opposite on the wheel."
+    },
+    {
+     "q": "Which is a warm colour?",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red",
+      "Purple"
+     ],
+     "answer": 2,
+     "because": "Red, orange and yellow are warm."
+    },
+    {
+     "q": "Which is a primary colour?",
+     "choices": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Purple"
+     ],
+     "answer": 1,
+     "because": "The primaries are red, yellow and blue."
+    }
+   ]
+  },
+  {
+   "id": "va-drawing",
+   "subject": "art",
+   "title": "Art elements and drawing",
+   "goal": "Use the art elements (line, shape, tone, texture, pattern) to describe and make drawings.",
+   "steps": [
+    "Line: a mark from one point to another. It can be thick, thin, wavy or straight.",
+    "Shape is flat (2D). Form looks 3D.",
+    "Tone: how light or dark something is. Shading adds tone and makes things look 3D.",
+    "Texture: how something feels or looks like it feels. Pattern: a repeated design."
+   ],
+   "example": {
+    "question": "How can you make a circle look like a ball?",
+    "steps": [
+     "Choose where the light comes from.",
+     "Leave that side light.",
+     "Shade the far side darker, blending in between."
+    ],
+    "answer": "Add tone (shading) from light to dark."
+   },
+   "hint": "Light side stays light. Shadow side gets darker.",
+   "anotherWay": "Shine a torch on a real ball and draw what you see.",
+   "questions": [
+    {
+     "q": "How light or dark something is, is called:",
+     "choices": [
+      "Texture",
+      "Tone",
+      "Line",
+      "Pattern"
+     ],
+     "answer": 1,
+     "because": "Tone is lightness or darkness."
+    },
+    {
+     "q": "A repeated design is called a:",
+     "choices": [
+      "Pattern",
+      "Form",
+      "Tone",
+      "Colour"
+     ],
+     "answer": 0,
+     "because": "Patterns repeat."
+    },
+    {
+     "q": "Which word describes how a surface feels, like rough tree bark?",
+     "choices": [
+      "Texture",
+      "Shape",
+      "Line",
+      "Scale"
+     ],
+     "answer": 0,
+     "because": "Texture is how something feels or looks like it feels."
+    },
+    {
+     "q": "What makes a drawing look 3D?",
+     "choices": [
+      "Using only outlines",
+      "Shading with tone",
+      "Using one colour",
+      "Drawing very small"
+     ],
+     "answer": 1,
+     "because": "Shading shows light and shadow, giving form."
+    }
+   ]
+  },
+  {
+   "id": "va-process",
+   "subject": "art",
+   "title": "From idea to artwork",
+   "goal": "Describe how an idea develops through research, experiments and a sketchbook.",
+   "steps": [
+    "Research: collect images, photos and drawings about your theme (use your own photos or free-to-use images).",
+    "Experiment: try different materials and techniques on small samples.",
+    "Develop: choose your best idea and improve it in stages.",
+    "Reflect: write a few words about what worked and what you would change."
+   ],
+   "example": {
+    "question": "Your theme is 'the sea'. What could your first research step be?",
+    "steps": [
+     "Take your own photos at a beach or harbour.",
+     "Draw shells and waves from life.",
+     "Note colours you see."
+    ],
+    "answer": "Collect your own photos and drawings of the sea."
+   },
+   "hint": "Research first, then experiment, then develop.",
+   "anotherWay": "Think of cooking a new dish: look at recipes (research), taste-test (experiment), then make the final meal (develop).",
+   "questions": [
+    {
+     "q": "What is the purpose of a sketchbook?",
+     "choices": [
+      "To show how ideas developed",
+      "To hide work",
+      "Only for the final piece",
+      "For maths homework"
+     ],
+     "answer": 0,
+     "because": "A sketchbook records the journey from research to final work."
+    },
+    {
+     "q": "Trying out different materials on small samples is called:",
+     "choices": [
+      "Experimenting",
+      "Copying",
+      "Framing",
+      "Erasing"
+     ],
+     "answer": 0,
+     "because": "Experimenting means testing ideas and materials."
+    },
+    {
+     "q": "Which is the best image source for research?",
+     "choices": [
+      "Your own photos or drawings",
+      "Another student's finished artwork",
+      "A logo from a brand",
+      "A screenshot of a paid course"
+     ],
+     "answer": 0,
+     "because": "Your own photos and drawings are original and free to use."
+    },
+    {
+     "q": "What does reflecting on your work mean?",
+     "choices": [
+      "Thinking about what worked and what to change",
+      "Using a mirror",
+      "Starting over",
+      "Painting it silver"
+     ],
+     "answer": 0,
+     "because": "Reflection helps you improve next time."
+    }
+   ]
+  },
+  {
+   "id": "va-describe",
+   "subject": "art",
+   "title": "Talking about art",
+   "goal": "Describe an artwork or craft piece using art words and explain your own choices.",
+   "steps": [
+    "Describe: what can you see? Use art elements - colour, line, shape, texture.",
+    "Craft uses materials and processes: clay, textiles, printmaking.",
+    "Design solves a problem or answers a brief, like a poster or a logo for a club.",
+    "Explain your choice: 'I used blue because it feels calm.'"
+   ],
+   "example": {
+    "question": "Explain a choice in your poster for a school sports day.",
+    "steps": [
+     "Choice: bright orange and yellow.",
+     "Reason: warm colours feel energetic, like sport."
+    ],
+    "answer": "I used warm orange and yellow because they feel energetic."
+   },
+   "hint": "Use 'I chose ... because ...'.",
+   "anotherWay": "Point to one part of your work and say one thing you like and why.",
+   "questions": [
+    {
+     "q": "Which is a craft process?",
+     "choices": [
+      "Printmaking",
+      "Long division",
+      "Map reading",
+      "Sprinting"
+     ],
+     "answer": 0,
+     "because": "Printmaking is a craft process."
+    },
+    {
+     "q": "Which sentence best explains an artistic choice?",
+     "choices": [
+      "I used blue because it feels calm.",
+      "It is nice.",
+      "I don't know.",
+      "Blue."
+     ],
+     "answer": 0,
+     "because": "It names the choice and gives a reason."
+    },
+    {
+     "q": "Designing a logo for a club is an example of:",
+     "choices": [
+      "Design",
+      "Weather",
+      "Engineering only",
+      "History"
+     ],
+     "answer": 0,
+     "because": "Design responds to a brief or need."
+    },
+    {
+     "q": "Which material is used for making a pot by hand?",
+     "choices": [
+      "Clay",
+      "Glass sheet",
+      "Steel rule",
+      "Chalk dust"
+     ],
+     "answer": 0,
+     "because": "Clay can be shaped by hand into pots."
+    }
+   ]
+  },
+  {
+   "id": "hi-timelines",
+   "subject": "history",
+   "title": "Putting events in order",
+   "goal": "Order events on a timeline and use words like before, after, decade and century.",
+   "steps": [
+    "Chronological order means the order things happened, oldest first.",
+    "Smaller year numbers are earlier: 1990 comes before 2005.",
+    "A decade is 10 years. A century is 100 years.",
+    "Use before and after to link events."
+   ],
+   "example": {
+    "question": "Put in order: 2002, 1969, 1973.",
+    "steps": [
+     "Find the smallest year: 1969.",
+     "Next: 1973.",
+     "Last: 2002."
+    ],
+    "answer": "1969, 1973, 2002"
+   },
+   "hint": "Smallest year number goes first.",
+   "anotherWay": "Think of your own life: born first, then started school, then secondary school.",
+   "questions": [
+    {
+     "q": "Which year comes first in chronological order?",
+     "choices": [
+      "1999",
+      "1922",
+      "2010",
+      "1973"
+     ],
+     "answer": 1,
+     "because": "1922 is the smallest year number, so it is earliest."
+    },
+    {
+     "q": "How many years are in a century?",
+     "choices": [
+      "10",
+      "50",
+      "100",
+      "1,000"
+     ],
+     "answer": 2,
+     "because": "A century is 100 years."
+    },
+    {
+     "q": "How many years are in a decade?",
+     "choices": [
+      "10",
+      "100",
+      "12",
+      "5"
+     ],
+     "answer": 0,
+     "because": "A decade is 10 years."
+    },
+    {
+     "q": "Ireland joined the European Economic Community in 1973. Euro notes and coins came into use in Ireland in 2002. Which happened first?",
+     "choices": [
+      "Joining the EEC",
+      "Euro notes and coins"
+     ],
+     "answer": 0,
+     "because": "1973 comes before 2002."
+    }
+   ]
+  },
+  {
+   "id": "hi-sources",
+   "subject": "history",
+   "title": "Sources and evidence",
+   "goal": "Tell primary and secondary sources apart and spot fact and opinion.",
+   "steps": [
+    "A primary source comes from the time: an old photo, a letter, a diary.",
+    "A secondary source is made later about the past: a textbook, a documentary.",
+    "A fact can be checked. An opinion is what someone thinks.",
+    "Ask about any source: who made it, when, and why?"
+   ],
+   "example": {
+    "question": "A letter written by a soldier in 1916. Primary or secondary?",
+    "steps": [
+     "It was made at the time of the events.",
+     "Made at the time = primary."
+    ],
+    "answer": "Primary source"
+   },
+   "hint": "Was it made at the time? Then it is primary.",
+   "anotherWay": "Your own school photo from first year is a primary source about your school life.",
+   "questions": [
+    {
+     "q": "An old photograph from 1950 is a:",
+     "choices": [
+      "Primary source",
+      "Secondary source",
+      "Opinion",
+      "Timeline"
+     ],
+     "answer": 0,
+     "because": "It was made at the time."
+    },
+    {
+     "q": "A history textbook written in 2020 about the 1800s is a:",
+     "choices": [
+      "Primary source",
+      "Secondary source"
+     ],
+     "answer": 1,
+     "because": "It was made long after the time it describes."
+    },
+    {
+     "q": "Which is an opinion?",
+     "choices": [
+      "The town hall was built in 1890.",
+      "The town hall is the most beautiful building in Ireland.",
+      "The town hall has two floors.",
+      "The town hall is on Main Street."
+     ],
+     "answer": 1,
+     "because": "'Most beautiful' is what someone thinks. It cannot be checked."
+    },
+    {
+     "q": "What should you ask about any source?",
+     "choices": [
+      "Who made it, when, and why?",
+      "What colour is it?",
+      "How heavy is it?",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "These questions help you judge how useful a source is."
+    }
+   ]
+  },
+  {
+   "id": "hi-events",
+   "subject": "history",
+   "title": "Events that changed life",
+   "goal": "Explain why some events are significant and how life changed over time.",
+   "steps": [
+    "A significant event changed life for many people.",
+    "Compare then and now: how did people travel, work, talk to each other?",
+    "Change can be fast (an invention) or slow (towns growing).",
+    "Some things stay the same: this is called continuity."
+   ],
+   "example": {
+    "question": "Why was the first Moon landing in 1969 significant?",
+    "steps": [
+     "It was the first time people walked on the Moon.",
+     "Millions watched it on TV.",
+     "It changed what people thought was possible."
+    ],
+    "answer": "It was a first for humans and inspired people around the world."
+   },
+   "hint": "Ask: did it change life for lots of people?",
+   "anotherWay": "Ask an older relative how life was different when they were your age.",
+   "questions": [
+    {
+     "q": "What makes an event 'significant'?",
+     "choices": [
+      "It changed life for many people",
+      "It happened on a sunny day",
+      "It was in a film",
+      "It was small and local only"
+     ],
+     "answer": 0,
+     "because": "Significant events have a big effect on many people."
+    },
+    {
+     "q": "How did most people send messages before phones and the internet?",
+     "choices": [
+      "Letters",
+      "Emails",
+      "Text messages",
+      "Video calls"
+     ],
+     "answer": 0,
+     "because": "Letters were the main way to send messages."
+    },
+    {
+     "q": "People landed on the Moon for the first time in:",
+     "choices": [
+      "1922",
+      "1969",
+      "2002",
+      "1850"
+     ],
+     "answer": 1,
+     "because": "The first Moon landing was in 1969."
+    },
+    {
+     "q": "Something staying the same over a long time is called:",
+     "choices": [
+      "Continuity",
+      "Revolution",
+      "Migration",
+      "Evidence"
+     ],
+     "answer": 0,
+     "because": "Continuity means things carry on in the same way."
+    }
+   ]
+  },
+  {
+   "id": "hi-local",
+   "subject": "history",
+   "title": "History on my doorstep",
+   "goal": "Plan a simple project about the history of your local area.",
+   "steps": [
+    "Choose one place: a building, a street name, a church or a bridge.",
+    "Find sources: old photos, the local library, old maps, plaques.",
+    "Ask an older relative or neighbour (with a parent's permission) what it used to be like.",
+    "Present it: a poster, a timeline or a short talk."
+   ],
+   "example": {
+    "question": "You want to find out about an old mill near your home. Where could you look?",
+    "steps": [
+     "Local library for old photos and maps.",
+     "A plaque on the building.",
+     "Ask an older relative what they remember."
+    ],
+    "answer": "Library, plaques and older relatives."
+   },
+   "hint": "Start with one place you walk past often.",
+   "anotherWay": "Take your own photo of the place today, then find an old photo to compare.",
+   "questions": [
+    {
+     "q": "Where could you find old photos of your town?",
+     "choices": [
+      "The local library",
+      "A sweet shop",
+      "A football pitch",
+      "A bus timetable"
+     ],
+     "answer": 0,
+     "because": "Local libraries often keep old photos and maps."
+    },
+    {
+     "q": "Before interviewing a neighbour, you should:",
+     "choices": [
+      "Ask a parent's permission and plan your questions",
+      "Just knock on doors",
+      "Record them secretly",
+      "Skip the questions"
+     ],
+     "answer": 0,
+     "because": "Plan, ask permission and stay safe."
+    },
+    {
+     "q": "A street called 'Mill Road' might suggest:",
+     "choices": [
+      "There was once a mill nearby",
+      "It is a new motorway",
+      "It is in another country",
+      "Nothing at all"
+     ],
+     "answer": 0,
+     "because": "Street names are clues about the past."
+    },
+    {
+     "q": "Which is a good way to present local history?",
+     "choices": [
+      "A poster with a timeline and photos",
+      "Keep it secret",
+      "One word only",
+      "A shopping list"
+     ],
+     "answer": 0,
+     "because": "A poster with a timeline and photos is clear and visual."
+    }
+   ]
+  },
+  {
+   "id": "an-needs",
+   "subject": "animals",
+   "title": "What a dog needs",
+   "goal": "List the main needs of a dog and explain why each matters.",
+   "steps": [
+    "Food and fresh water every day.",
+    "Shelter: a warm, dry, safe place to rest.",
+    "Exercise and play: daily walks keep dogs fit and calm.",
+    "Company and care: dogs are social. Regular vet check-ups keep them healthy."
+   ],
+   "safety": "If a dog seems ill or hurt, tell a responsible adult. Only a vet can diagnose or treat an animal.",
+   "example": {
+    "question": "A dog's water bowl is empty on a warm day. What should you do?",
+    "steps": [
+     "Dogs need fresh water at all times.",
+     "Wash and refill the bowl with clean water."
+    ],
+    "answer": "Refill it with fresh, clean water."
+   },
+   "hint": "Think about what you need every day too: food, water, rest, exercise, friends.",
+   "anotherWay": "Make a daily checklist for a dog: fed? water? walked? played? safe bed?",
+   "questions": [
+    {
+     "q": "Which is a basic need of every dog?",
+     "choices": [
+      "Fresh water",
+      "A phone",
+      "A television",
+      "Sweets"
+     ],
+     "answer": 0,
+     "because": "All dogs need fresh water every day."
+    },
+    {
+     "q": "Why do dogs need daily walks?",
+     "choices": [
+      "For exercise and to stay calm and healthy",
+      "To get dirty",
+      "Only for fun photos",
+      "They don't"
+     ],
+     "answer": 0,
+     "because": "Exercise keeps dogs fit and settled."
+    },
+    {
+     "q": "A dog is limping. Who should check it?",
+     "choices": [
+      "Tell an adult, who can bring it to a vet",
+      "Give it medicine from the cupboard",
+      "Ignore it",
+      "Look it up and treat it yourself"
+     ],
+     "answer": 0,
+     "because": "Only a vet can diagnose and treat. Always tell an adult."
+    },
+    {
+     "q": "Dogs are social animals. This means they need:",
+     "choices": [
+      "Company",
+      "Silence all day",
+      "To live alone",
+      "No contact"
+     ],
+     "answer": 0,
+     "because": "Dogs need company from people or other dogs."
+    }
+   ]
+  },
+  {
+   "id": "an-lifecycle",
+   "subject": "animals",
+   "title": "A dog's life cycle",
+   "goal": "Describe the stages of a dog's life and classify the dog as a mammal.",
+   "steps": [
+    "Puppy: young dog. Needs lots of sleep, gentle training and vet visits for vaccinations.",
+    "Adult: full grown. Needs regular exercise and a steady routine.",
+    "Senior: older dog. May move more slowly and need softer exercise.",
+    "Dogs are mammals: they have hair or fur and feed their young with milk."
+   ],
+   "example": {
+    "question": "Why is a dog a mammal?",
+    "steps": [
+     "It has fur.",
+     "Mother dogs feed puppies with milk."
+    ],
+    "answer": "It has fur and feeds its young with milk."
+   },
+   "hint": "Mammals have fur or hair and feed their babies milk.",
+   "anotherWay": "Compare with a bird: birds have feathers and lay eggs, so they are not mammals.",
+   "questions": [
+    {
+     "q": "A young dog is called a:",
+     "choices": [
+      "Kitten",
+      "Puppy",
+      "Calf",
+      "Foal"
+     ],
+     "answer": 1,
+     "because": "A young dog is a puppy."
+    },
+    {
+     "q": "Dogs belong to which group of animals?",
+     "choices": [
+      "Birds",
+      "Reptiles",
+      "Mammals",
+      "Fish"
+     ],
+     "answer": 2,
+     "because": "Dogs have fur and feed puppies with milk."
+    },
+    {
+     "q": "Who gives a puppy its vaccinations?",
+     "choices": [
+      "A vet",
+      "A shop assistant",
+      "The puppy's owner at home",
+      "A teacher"
+     ],
+     "answer": 0,
+     "because": "Vaccinations are given by a vet."
+    },
+    {
+     "q": "An older (senior) dog may need:",
+     "choices": [
+      "Gentler exercise",
+      "No water",
+      "No food",
+      "To run marathons"
+     ],
+     "answer": 0,
+     "because": "Older dogs often need softer, shorter exercise."
+    }
+   ]
+  },
+  {
+   "id": "an-feeding",
+   "subject": "animals",
+   "title": "Feeding and hygiene",
+   "goal": "Know what a healthy dog diet looks like, which foods to avoid, and basic hygiene.",
+   "steps": [
+    "Feed proper dog food at regular times. Follow the amount on the packet or the vet's advice.",
+    "Some human foods are harmful to dogs, including chocolate, grapes and raisins.",
+    "Always wash your hands after touching a dog, its food or its waste.",
+    "Clean food and water bowls every day. Pick up dog poo with a bag and put it in a bin."
+   ],
+   "safety": "If a dog eats something harmful, tell an adult immediately so they can phone a vet. Do not try to treat it yourself.",
+   "example": {
+    "question": "Your little brother wants to give the dog some chocolate. What do you do?",
+    "steps": [
+     "Chocolate is harmful to dogs.",
+     "Kindly say no and give a dog treat instead.",
+     "If the dog already ate some, tell an adult straight away."
+    ],
+    "answer": "Say no, offer a dog treat, and tell an adult if any was eaten."
+   },
+   "hint": "Dog food for dogs. Some people food can make dogs sick.",
+   "anotherWay": "Make a fridge poster with two lists: Safe treats and Never give.",
+   "questions": [
+    {
+     "q": "Which food is harmful to dogs?",
+     "choices": [
+      "Chocolate",
+      "Dog food",
+      "Fresh water",
+      "Dog biscuits"
+     ],
+     "answer": 0,
+     "because": "Chocolate can make dogs very ill."
+    },
+    {
+     "q": "After stroking a dog you should:",
+     "choices": [
+      "Wash your hands",
+      "Eat straight away",
+      "Lick your fingers",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "Hand-washing stops germs spreading."
+    },
+    {
+     "q": "How often should a dog's water bowl be cleaned?",
+     "choices": [
+      "Every day",
+      "Once a year",
+      "Never",
+      "Only when it smells"
+     ],
+     "answer": 0,
+     "because": "Clean bowls every day to keep germs away."
+    },
+    {
+     "q": "The dog ate some grapes. What should you do?",
+     "choices": [
+      "Tell an adult straight away so they can phone a vet",
+      "Wait and see",
+      "Give it more grapes",
+      "Give it human medicine"
+     ],
+     "answer": 0,
+     "because": "Grapes can harm dogs. An adult should contact a vet."
+    }
+   ]
+  },
+  {
+   "id": "an-costs",
+   "subject": "animals",
+   "title": "What does a dog cost?",
+   "goal": "List the costs of owning a dog and work out a simple budget.",
+   "steps": [
+    "Regular costs: food, treats, poo bags, grooming.",
+    "Health costs: vet check-ups, vaccinations, flea and worm treatment.",
+    "In Ireland, dogs need a dog licence and a microchip.",
+    "Budget: weekly cost x number of weeks = total."
+   ],
+   "example": {
+    "question": "Dog food costs €15 a week. How much for 4 weeks?",
+    "steps": [
+     "Weekly cost: 15.",
+     "Number of weeks: 4.",
+     "15 × 4 = 60."
+    ],
+    "answer": "€60"
+   },
+   "hint": "Multiply the weekly cost by the number of weeks.",
+   "anotherWay": "Add it up: 15 + 15 + 15 + 15 = 60.",
+   "questions": [
+    {
+     "q": "Dog food costs €12 a week. How much for 4 weeks?",
+     "choices": [
+      "€16",
+      "€48",
+      "€36",
+      "€52"
+     ],
+     "answer": 1,
+     "because": "12 × 4 = 48."
+    },
+    {
+     "q": "In Ireland, which two things does a dog need by law?",
+     "choices": [
+      "A licence and a microchip",
+      "A passport and a phone",
+      "A bicycle and a helmet",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "Dogs in Ireland must be licensed and microchipped."
+    },
+    {
+     "q": "Which is a health cost?",
+     "choices": [
+      "Vaccinations at the vet",
+      "A new lead colour",
+      "A dog toy",
+      "A photo frame"
+     ],
+     "answer": 0,
+     "because": "Vaccinations protect the dog's health."
+    },
+    {
+     "q": "Poo bags cost €3 a month. How much for 6 months?",
+     "choices": [
+      "€9",
+      "€18",
+      "€36",
+      "€3"
+     ],
+     "answer": 1,
+     "because": "3 × 6 = 18."
+    }
+   ]
+  },
+  {
+   "id": "an-community",
+   "subject": "animals",
+   "title": "Dogs in the community",
+   "goal": "Explain the work of assistance dogs and how to behave with dogs in public.",
+   "steps": [
+    "Assistance dogs help people, for example guide dogs for people who are blind or have low vision.",
+    "A working assistance dog should not be distracted. Do not pet it without asking the owner.",
+    "In public, dogs should be on a lead and under control.",
+    "Owners must pick up after their dog."
+   ],
+   "example": {
+    "question": "You see a guide dog in a harness in a shop. What should you do?",
+    "steps": [
+     "The dog is working.",
+     "Do not pet, call or feed it.",
+     "If you want to say hello, ask the owner first."
+    ],
+    "answer": "Leave it to work, or ask the owner first."
+   },
+   "hint": "A working dog is like a person at work: don't distract them.",
+   "anotherWay": "Imagine someone tapping you on the shoulder while you cross a busy road. That's why we don't distract guide dogs.",
+   "questions": [
+    {
+     "q": "What does a guide dog do?",
+     "choices": [
+      "Helps a person who is blind or has low vision",
+      "Guards a shop",
+      "Herds sheep only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "because": "Guide dogs help people who are blind or have low vision move around safely."
+    },
+    {
+     "q": "Before petting a working assistance dog you should:",
+     "choices": [
+      "Ask the owner",
+      "Just pet it",
+      "Feed it a treat",
+      "Call its name"
+     ],
+     "answer": 0,
+     "because": "Working dogs need to concentrate. Always ask first."
+    },
+    {
+     "q": "In a busy park, a dog should usually be:",
+     "choices": [
+      "On a lead and under control",
+      "Left alone",
+      "Running on the road",
+      "Tied to a bench all day"
+     ],
+     "answer": 0,
+     "because": "A lead keeps the dog and other people safe."
+    },
+    {
+     "q": "What should an owner do when their dog poos in the park?",
+     "choices": [
+      "Pick it up with a bag and bin it",
+      "Leave it",
+      "Kick it into the grass",
+      "Cover it with leaves"
+     ],
+     "answer": 0,
+     "because": "Picking up keeps parks clean and safe."
+    }
+   ]
+  }
+ ]
+}
