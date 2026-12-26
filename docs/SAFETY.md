@@ -28,7 +28,7 @@ Off until a grown-up switches it on. [What it sends and what it cannot promise](
 
 ## Helplines
 
-If a child writes something worrying, the app shows a helpline when it has one for the country. Numbers change. Please check yours, and [tell us](https://github.com/gomadanyvickdistelpika/tailor-made-tutor/issues) if one is wrong. We have no number for Congo yet.
+If a child writes something worrying, the app shows a helpline when it has one for the country. Numbers change. Please check yours, and [tell us](https://github.com/gomadanyvickdistelpika/tailor-made-tutor/issues) if one is wrong. The Congo number (2231, REIPER) comes from public web pages. We have not called it.
 
 ## Found a security problem?
 

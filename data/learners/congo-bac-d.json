@@ -1,0 +1,56 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "congo-bac-d",
+  "name": "Merveille",
+  "about": {
+    "en": "Congo, Terminale D: exam year for the science Bac (like the Leaving Cert). Maths, physics-chemistry and biology. In French.",
+    "fr": "Congo, Terminale D : l’année du bac scientifique. Maths, physique-chimie et SVT, selon le programme INRAP."
+  },
+  "language": "fr",
+  "look": {
+    "world": "space",
+    "primary": null,
+    "accent": null,
+    "corners": "square",
+    "font": "clear"
+  },
+  "buddy": {
+    "name": "Mayele",
+    "kind": "owl",
+    "main": "#6b4fc9",
+    "accent": "#e8a90c",
+    "extra": "glasses",
+    "skin": "#5a3521",
+    "hair": "short",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "congo",
+    "classId": "terminale-d",
+    "focus": [
+      "p:congo-bac-d:maths",
+      "p:congo-bac-d:physique"
+    ],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "space",
+      "football",
+      "cars"
+    ],
+    "questions": 5,
+    "choices": 4,
+    "answer": "type",
+    "readAloud": false,
+    "bigText": false,
+    "calm": true,
+    "showFirst": false,
+    "oneAtATime": false,
+    "breakEvery": 2
+  },
+  "tutor": {
+    "style": "calm",
+    "length": "normal"
+  }
+}

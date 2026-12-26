@@ -13,7 +13,10 @@
     "unit": 100,
     "dec": false
   },
-  "helpline": null,
+  "helpline": {
+    "name": "REIPER (enfants en danger)",
+    "number": "2231"
+  },
   "classes": [
     {
       "id": "cp1",
@@ -23,7 +26,10 @@
     {
       "id": "cp2",
       "name": "CP2",
-      "age": 7
+      "age": 7,
+      "packs": [
+        "congo-cp2"
+      ]
     },
     {
       "id": "ce1",
@@ -54,7 +60,58 @@
       "id": "5e",
       "name": "5e",
       "age": 13
+    },
+    {
+      "id": "4e",
+      "name": "4e",
+      "age": 14
+    },
+    {
+      "id": "3e",
+      "name": "3e (BEPC)",
+      "age": 15,
+      "packs": [
+        "congo-bepc"
+      ],
+      "skills": {
+        "logs": 1,
+        "roots": 1,
+        "binary": 1,
+        "pythagoras": 1,
+        "thales": 1,
+        "vectors": 1,
+        "systems": 1,
+        "affine": 1,
+        "solids": 1,
+        "equations": 3,
+        "averages": 3,
+        "percent": 3,
+        "electricity": 1,
+        "lenses": 1,
+        "energy": 1,
+        "ph": 1
+      }
+    },
+    {
+      "id": "terminale-d",
+      "name": "Terminale D (Bac D)",
+      "age": 18,
+      "packs": [
+        "congo-bac-d"
+      ],
+      "skills": {
+        "derivatives": 1,
+        "complex": 1,
+        "sequences": 1,
+        "integrals": 1,
+        "combinations": 1,
+        "binomial": 1,
+        "half-life": 1,
+        "impedance": 1,
+        "spring": 1,
+        "ph": 2
+      }
     }
   ],
-  "note": "Correspondance de départ faite selon l’âge habituel de chaque classe. Ce n’est pas un programme officiel."
+  "note": "Les sujets de CP2, 3e et Terminale D suivent les programmes du Congo quand nous les avons trouvés, sinon les anciens sujets d’examen et la bibliothèque Edutech Congo. Les leçons sont originales et aucun professeur ne les a encore relues. Les autres classes utilisent l’âge habituel."
 }

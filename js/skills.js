@@ -5,6 +5,7 @@
 //
 // The early-years makers grew out of Zion's app; the calm step-by-step hints grew out of Daniel's app.
 import { makeRng, int, pick, shuffle } from './util.js';
+import { examSkills } from './exam.js';
 
 /* ---------- things the child likes: used inside the questions ---------- */
 export const INTERESTS = {
@@ -21,9 +22,14 @@ export const INTERESTS = {
 };
 const PEOPLE = ['Ama', 'Leo', 'Nour', 'Kofi', 'Mia', 'Tom', 'Aya', 'Sam', 'Inès', 'Ben'];
 
+const SIGNED = new Set(['negatives', 'logs', 'vectors', 'systems', 'affine', 'derivatives', 'sequences']);
+/** Topics where the answer may be below zero. */
+export const canBeNegative = (id) => SIGNED.has(id);
+
 export const SUBJECTS = {
   maths: { en: 'Maths practice', fr: 'Exercices de maths', icon: '➗' },
   reading: { en: 'Reading and words', fr: 'Lecture et mots', icon: '📖' },
+  physics: { en: 'Physics and chemistry practice', fr: 'Exercices de physique-chimie', icon: '⚛️' },
   world: { en: 'Science and world', fr: 'Sciences et monde', icon: '🔬' },
 };
 
@@ -339,6 +345,9 @@ export const SKILLS = {
   /* science and world */
   living: skill('world', 'Living things', 'Le vivant', (c) => listQ(c, LIVING[c.lang])),
   planet: skill('world', 'Our planet and stuff', 'La Terre et la matière', (c) => listQ(c, PLANET[c.lang])),
+
+  /* exam classes, see exam.js */
+  ...examSkills({ skill, numberQ, options, T, fmt, int, pick }),
 };
 const fmtMoney = (c, n, cur) => (cur.dec && !Number.isInteger(n) ? n.toFixed(2).replace('.', c.lang === 'fr' ? ',' : '.') : fmt(c, n));
 

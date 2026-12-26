@@ -30,6 +30,10 @@ export function addDays(key, n) {
   return dayKey(new Date(y, m - 1, d + n, 12));
 }
 
+/** Formulas: "e^(2x)" in a lesson is shown with a real raised "2x". One level of brackets inside is fine. */
+const POWER = /\^\(((?:[^()]|\([^()]*\))*)\)/g;
+const power = (s) => s.split(POWER).map((x, i) => { if (i % 2 === 0) return x; const el = document.createElement('sup'); el.textContent = x; return el; });
+
 /** Build a page element. Text is always added as text, never as HTML, so names and lesson packs cannot inject code. */
 export function h(tag, props, ...children) {
   const el = document.createElement(tag);
@@ -53,7 +57,8 @@ function add(el, kids) {
   for (const c of kids) {
     if (c == null || c === false) continue;
     if (Array.isArray(c)) add(el, c);
-    else el.append(c instanceof Node ? c : document.createTextNode(keepMarks(String(c))));
+    else if (c instanceof Node) el.append(c);
+    else el.append(...power(keepMarks(String(c))));
   }
 }
 

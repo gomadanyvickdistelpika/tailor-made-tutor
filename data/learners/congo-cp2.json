@@ -1,0 +1,56 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "congo-cp2",
+  "name": "Exaucé",
+  "about": {
+    "en": "Congo, CP2: reading sounds in the ministry's order, numbers, CFA francs and first science, all read aloud. In French.",
+    "fr": "Congo, CP2 : les sons dans l’ordre du programme, les nombres, les francs CFA et les premières sciences, tout lu à voix haute."
+  },
+  "language": "fr",
+  "look": {
+    "world": "garden",
+    "primary": null,
+    "accent": null,
+    "corners": "bubbly",
+    "font": "round"
+  },
+  "buddy": {
+    "name": "Kimia",
+    "kind": "cat",
+    "main": "#f28020",
+    "accent": "#2c7a4b",
+    "extra": "cap",
+    "skin": "#5a3521",
+    "hair": "short",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "congo",
+    "classId": "cp2",
+    "focus": [
+      "p:congo-cp2:lecture",
+      "p:congo-cp2:maths"
+    ],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "football",
+      "animals",
+      "music"
+    ],
+    "questions": 5,
+    "choices": 3,
+    "answer": "tap",
+    "readAloud": true,
+    "bigText": true,
+    "calm": false,
+    "showFirst": true,
+    "oneAtATime": true,
+    "breakEvery": 1
+  },
+  "tutor": {
+    "style": "playful",
+    "length": "short"
+  }
+}

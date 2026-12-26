@@ -64,7 +64,7 @@ Write your own words. Do not copy pages from a school book into a public pack.
 
 4. Add the file name to `data/programmes/index.json`.
 
-The age chooses the topics and levels, using `data/bands.json`. `packs` is optional.
+The age chooses the topics and levels, using `data/bands.json`. `packs` is optional. A class can also have its own `skills` list, for example `{"logs": 1, "thales": 1}`, which replaces the list for its age. The exam classes in `data/programmes/congo.json` do this.
 
 ## Add a language
 

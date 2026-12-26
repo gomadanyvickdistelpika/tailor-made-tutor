@@ -63,7 +63,7 @@ const SHAPES = {
   rectangle: '<rect x="4" y="25" width="92" height="50" rx="4"/>', heart: '<path d="M50 90Q4 56 8 32 14 10 34 12q12 2 16 14 4-12 16-14 20-2 26 20 4 24-42 58z"/>', diamond: '<path d="M50 6 88 50 50 94 12 50z"/>', oval: '<ellipse cx="50" cy="50" rx="46" ry="30"/>',
 };
 export const shapeSVG = (s) => `<svg viewBox="0 0 100 100" class="shape" aria-hidden="true"><g fill="${isHex(s.hex) ? s.hex : '#888888'}">${SHAPES[s.shape] || SHAPES.circle}</g></svg>`;
-export const optionFace = (o) => (o.shape ? h('span', { svg: shapeSVG(o), role: 'img', 'aria-label': o.say }) : o.emoji ? h('span', { class: 'emo', role: 'img', 'aria-label': o.say }, o.emoji) : o.text);
+export const optionFace = (o) => (o.shape ? h('span', { svg: shapeSVG(o), role: 'img', 'aria-label': o.say }) : o.emoji ? h('span', { class: 'emo', role: 'img', 'aria-label': o.say }, o.emoji) : h('span', {}, o.text));
 
 const emo = (e, n, cls = '') => h('span', { class: 'group ' + cls, 'aria-hidden': 'true' }, Array.from({ length: n }, () => h('span', {}, e)));
 export function visual(v) {

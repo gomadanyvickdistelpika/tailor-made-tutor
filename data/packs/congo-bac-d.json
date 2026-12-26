@@ -1,0 +1,3066 @@
+{
+ "format": "tailor-made-tutor/pack@1",
+ "id": "congo-bac-d",
+ "name": "Terminale D, préparation au Bac D, Congo-Brazzaville",
+ "language": "fr",
+ "ages": [
+  16,
+  21
+ ],
+ "author": "Tailor-Made Tutor",
+ "licence": "MIT",
+ "about": "Leçons et questions originales. Les chapitres suivent le programme de Terminale D, d’après le plan annuel du ministère (physique-chimie, 2023) et la bibliothèque Edutech Congo (maths, SVT). Aucun professeur ne les a encore relues.",
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Mathématiques",
+   "icon": "📐"
+  },
+  {
+   "id": "physique",
+   "name": "Physique",
+   "icon": "🧲"
+  },
+  {
+   "id": "chimie",
+   "name": "Chimie",
+   "icon": "⚗️"
+  },
+  {
+   "id": "svt",
+   "name": "SVT",
+   "icon": "🧬"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "limites",
+   "subject": "maths",
+   "title": "Limites et asymptotes",
+   "goal": "Lever une forme indéterminée.",
+   "steps": [
+    "Pour un quotient de polynômes à l’infini, garde les termes de plus haut degré.",
+    "En un point où l’on trouve 0/0, factorise et simplifie.",
+    "Limite finie ℓ à l’infini : asymptote horizontale y = ℓ.",
+    "Limite infinie en a : asymptote verticale x = a."
+   ],
+   "example": {
+    "question": "Limite en +∞ de (3x² + 1)/(x² − 5) ?",
+    "steps": [
+     "On garde 3x²/x²."
+    ],
+    "answer": "3"
+   },
+   "hint": "Quelle est la forme : 0/0, ∞/∞, ∞ − ∞ ?",
+   "questions": [
+    {
+     "q": "Limite de (x² − 4)/(x − 2) quand x tend vers 2 ?",
+     "choices": [
+      "4",
+      "0",
+      "2",
+      "+∞"
+     ],
+     "answer": 0,
+     "because": "(x − 2)(x + 2)/(x − 2) = x + 2."
+    },
+    {
+     "q": "Limite en +∞ de (2x + 7)/(5x − 1) ?",
+     "choices": [
+      "2",
+      "−7",
+      "0,4",
+      "+∞"
+     ],
+     "answer": 2,
+     "because": "2x/5x = 2/5."
+    },
+    {
+     "q": "f(x) = (x + 1)/(x − 3). Quelle droite est asymptote verticale ?",
+     "choices": [
+      "x = 3",
+      "x = −1",
+      "y = 1",
+      "y = 3"
+     ],
+     "answer": 0,
+     "because": "Le dénominateur s’annule en 3 et pas le numérateur."
+    },
+    {
+     "q": "Limite de sin x / x quand x tend vers 0 ?",
+     "choices": [
+      "0",
+      "+∞",
+      "1",
+      "elle n’existe pas"
+     ],
+     "answer": 2,
+     "because": "C’est le nombre dérivé de sin en 0, donc cos 0."
+    },
+    {
+     "q": "Limite en +∞ de √(x + 1) − √x ?",
+     "choices": [
+      "0",
+      "1",
+      "+∞",
+      "1/2"
+     ],
+     "answer": 0,
+     "because": "Avec l’expression conjuguée : 1/(√(x + 1) + √x)."
+    }
+   ]
+  },
+  {
+   "id": "continuite",
+   "subject": "maths",
+   "title": "Continuité et valeurs intermédiaires",
+   "goal": "Prouver qu’une équation a une solution unique.",
+   "steps": [
+    "f est continue en a si sa limite en a est f(a).",
+    "Si f est continue sur [a ; b], elle prend toutes les valeurs entre f(a) et f(b).",
+    "Si en plus f est strictement monotone, la solution de f(x) = k est unique.",
+    "On encadre ensuite la solution par dichotomie."
+   ],
+   "example": {
+    "question": "f(x) = x³ + x − 1. Pourquoi f(x) = 0 a-t-elle une solution unique dans [0 ; 1] ?",
+    "steps": [
+     "f(0) = −1 et f(1) = 1.",
+     "f ′(x) = 3x² + 1 > 0 : f est continue et strictement croissante."
+    ],
+    "answer": "Par le corollaire du théorème des valeurs intermédiaires"
+   },
+   "hint": "Trois points : continue, strictement monotone, changement de signe.",
+   "questions": [
+    {
+     "q": "Pour f(x) = x³ + x − 1, f(0,5) = −0,375. La solution est dans…",
+     "choices": [
+      "[0 ; 0,5]",
+      "[0,5 ; 1]",
+      "[1 ; 2]",
+      "[−1 ; 0]"
+     ],
+     "answer": 1,
+     "because": "f(0,5) < 0 et f(1) > 0."
+    },
+    {
+     "q": "Quelle condition donne l’unicité ?",
+     "choices": [
+      "f positive",
+      "f(a) = f(b)",
+      "f paire",
+      "f strictement monotone"
+     ],
+     "answer": 3,
+     "because": "Une fonction strictement monotone ne repasse pas par la même valeur."
+    },
+    {
+     "q": "f(x) = x + 2 si x < 1, et f(x) = kx si x ≥ 1. Pour quel k est-elle continue en 1 ?",
+     "choices": [
+      "1",
+      "3",
+      "2",
+      "0"
+     ],
+     "answer": 1,
+     "because": "Il faut 1 + 2 = k."
+    },
+    {
+     "q": "Une fonction dérivable en a est toujours…",
+     "choices": [
+      "nulle en a",
+      "croissante",
+      "constante",
+      "continue en a"
+     ],
+     "answer": 3,
+     "because": "La réciproque est fausse : |x| en 0."
+    }
+   ]
+  },
+  {
+   "id": "derivation",
+   "subject": "maths",
+   "title": "Dérivation, Rolle et accroissements finis",
+   "goal": "Dériver et utiliser le signe de la dérivée.",
+   "steps": [
+    "(uv)′ = u′v + uv′ et (u/v)′ = (u′v − uv′)/v².",
+    "Tangente en a : y = f ′(a)(x − a) + f(a).",
+    "Rolle : f continue sur [a ; b], dérivable sur ]a ; b[, f(a) = f(b) : f ′ s’annule au moins une fois.",
+    "Accroissements finis : il existe c avec f(b) − f(a) = f ′(c)(b − a)."
+   ],
+   "example": {
+    "question": "Tangente à f(x) = x² en a = 1 ?",
+    "steps": [
+     "f(1) = 1 et f ′(1) = 2.",
+     "y = 2(x − 1) + 1."
+    ],
+    "answer": "y = 2x − 1"
+   },
+   "hint": "Écris u, v, u′ et v′ avant de calculer.",
+   "questions": [
+    {
+     "q": "f(x) = (2x + 1)/(x − 1). f ′(2) = ?",
+     "choices": [
+      "3",
+      "5",
+      "−3",
+      "2"
+     ],
+     "answer": 2,
+     "because": "f ′(x) = −3/(x − 1)²."
+    },
+    {
+     "q": "f(x) = √(x² + 9). f ′(4) = ?",
+     "choices": [
+      "0,8",
+      "5",
+      "0,2",
+      "8"
+     ],
+     "answer": 0,
+     "because": "f ′(x) = x/√(x² + 9) = 4/5."
+    },
+    {
+     "q": "f(x) = (3x − 1)⁴. f ′(x) = ?",
+     "choices": [
+      "4(3x − 1)³",
+      "3(3x − 1)⁴",
+      "12(3x − 1)³",
+      "12x³"
+     ],
+     "answer": 2,
+     "because": "(uⁿ)′ = n u′ uⁿ⁻¹."
+    },
+    {
+     "q": "f(x) = x² sur [1 ; 3]. Quel c donne f(3) − f(1) = 2 f ′(c) ?",
+     "choices": [
+      "2",
+      "1",
+      "4",
+      "1,5"
+     ],
+     "answer": 0,
+     "because": "8 = 2 × 2c, donc c = 2."
+    },
+    {
+     "q": "|f ′(x)| ≤ 0,5 sur I. Alors pour a et b dans I :",
+     "choices": [
+      "f(b) = f(a)",
+      "f(b) ≤ 0,5",
+      "|f(b) − f(a)| ≤ 0,5 |b − a|",
+      "|b − a| ≤ 0,5"
+     ],
+     "answer": 2,
+     "because": "C’est l’inégalité des accroissements finis."
+    }
+   ]
+  },
+  {
+   "id": "ln",
+   "subject": "maths",
+   "title": "La fonction logarithme népérien",
+   "goal": "Calculer, dériver et résoudre avec ln.",
+   "steps": [
+    "ln est définie sur ]0 ; +∞[, ln 1 = 0, ln e = 1.",
+    "ln(ab) = ln a + ln b et ln(aⁿ) = n ln a.",
+    "(ln u)′ = u′/u.",
+    "À l’infini, x l’emporte : lim (ln x)/x = 0. En 0 : lim x ln x = 0."
+   ],
+   "example": {
+    "question": "Résous ln(x − 1) = 0.",
+    "steps": [
+     "Il faut x > 1.",
+     "x − 1 = 1."
+    ],
+    "answer": "x = 2"
+   },
+   "hint": "Commence toujours par l’ensemble de définition.",
+   "questions": [
+    {
+     "q": "Combien vaut ln(e³) ?",
+     "choices": [
+      "e³",
+      "1/3",
+      "3e",
+      "3"
+     ],
+     "answer": 3,
+     "because": "ln et exp sont réciproques."
+    },
+    {
+     "q": "Résous ln x + ln(x − 3) = ln 4.",
+     "choices": [
+      "4 et −1",
+      "4",
+      "−1",
+      "7"
+     ],
+     "answer": 1,
+     "because": "x(x − 3) = 4 donne 4 et −1, mais il faut x > 3."
+    },
+    {
+     "q": "f(x) = x ln x − x. f ′(x) = ?",
+     "choices": [
+      "1/x",
+      "ln x − 1",
+      "x ln x",
+      "ln x"
+     ],
+     "answer": 3,
+     "because": "(ln x + 1) − 1 = ln x."
+    },
+    {
+     "q": "Limite de (ln x)/x en +∞ ?",
+     "choices": [
+      "1",
+      "0",
+      "+∞",
+      "e"
+     ],
+     "answer": 1,
+     "because": "x croît beaucoup plus vite que ln x."
+    },
+    {
+     "q": "Domaine de ln(4 − x²) ?",
+     "choices": [
+      "]0 ; +∞[",
+      "[−2 ; 2]",
+      "]2 ; +∞[",
+      "]−2 ; 2["
+     ],
+     "answer": 3,
+     "because": "Il faut 4 − x² > 0."
+    }
+   ]
+  },
+  {
+   "id": "exponentielle",
+   "subject": "maths",
+   "title": "La fonction exponentielle",
+   "goal": "Résoudre et dériver avec eˣ.",
+   "steps": [
+    "eˣ > 0 pour tout x, e⁰ = 1.",
+    "eᵃ⁺ᵇ = eᵃ × eᵇ.",
+    "(eᵘ)′ = u′ eᵘ.",
+    "À l’infini : lim eˣ/x = +∞. En −∞ : lim x eˣ = 0."
+   ],
+   "example": {
+    "question": "Résous e²ˣ − 3eˣ + 2 = 0.",
+    "steps": [
+     "Pose X = eˣ : X² − 3X + 2 = 0.",
+     "X = 1 ou X = 2."
+    ],
+    "answer": "x = 0 ou x = ln 2"
+   },
+   "hint": "Pose X = eˣ, avec X > 0.",
+   "questions": [
+    {
+     "q": "Résous eˣ = 5.",
+     "choices": [
+      "x = ln 5",
+      "x = 5/e",
+      "x = e⁵",
+      "x = 5"
+     ],
+     "answer": 0,
+     "because": "On prend ln des deux côtés."
+    },
+    {
+     "q": "e²ˣ − eˣ − 6 = 0 a pour solution…",
+     "choices": [
+      "ln 3 et ln 2",
+      "3 et −2",
+      "ln 3",
+      "ln 6"
+     ],
+     "answer": 2,
+     "because": "X = 3 ou X = −2, et X doit être positif."
+    },
+    {
+     "q": "f(x) = x e⁻ˣ. En quel x est son maximum ?",
+     "choices": [
+      "1",
+      "0",
+      "e",
+      "−1"
+     ],
+     "answer": 0,
+     "because": "f ′(x) = (1 − x)e⁻ˣ."
+    },
+    {
+     "q": "f(x) = e^(2x). f ′(0) = ?",
+     "choices": [
+      "1",
+      "0",
+      "2",
+      "e²"
+     ],
+     "answer": 2,
+     "because": "f ′(x) = 2e^(2x)."
+    },
+    {
+     "q": "Limite de x eˣ en −∞ ?",
+     "choices": [
+      "0",
+      "−∞",
+      "+∞",
+      "1"
+     ],
+     "answer": 0,
+     "because": "L’exponentielle l’emporte."
+    }
+   ]
+  },
+  {
+   "id": "etude",
+   "subject": "maths",
+   "title": "Étude complète d’une fonction",
+   "goal": "Suivre le plan du problème de bac.",
+   "steps": [
+    "1. Domaine et parité. 2. Limites et asymptotes.",
+    "3. Dérivée, signe, tableau de variation.",
+    "4. Points particuliers et courbe.",
+    "Asymptote oblique y = ax + b : montre que f(x) − (ax + b) tend vers 0."
+   ],
+   "example": {
+    "question": "f(x) = x + 1/x. Quelle est l’asymptote oblique en +∞ ?",
+    "steps": [
+     "f(x) − x = 1/x.",
+     "1/x tend vers 0."
+    ],
+    "answer": "y = x"
+   },
+   "hint": "Avance dans l’ordre du plan.",
+   "questions": [
+    {
+     "q": "f(x) = x + 1/x sur ]0 ; +∞[. Quel est le minimum ?",
+     "choices": [
+      "1",
+      "2",
+      "0",
+      "4"
+     ],
+     "answer": 1,
+     "because": "f ′(x) = 1 − 1/x² s’annule en 1, et f(1) = 2."
+    },
+    {
+     "q": "f(x) = 2x − 1 + e⁻ˣ. Asymptote oblique en +∞ ?",
+     "choices": [
+      "y = 2x",
+      "y = −1",
+      "x = 2",
+      "y = 2x − 1"
+     ],
+     "answer": 3,
+     "because": "e⁻ˣ tend vers 0."
+    },
+    {
+     "q": "f(−x) = −f(x) pour tout x. La courbe a pour centre de symétrie…",
+     "choices": [
+      "l’axe des y",
+      "l’origine",
+      "le point (1 ; 1)",
+      "aucun"
+     ],
+     "answer": 1,
+     "because": "f est impaire."
+    },
+    {
+     "q": "Si f ′ s’annule en a en passant de + à −, alors f a en a…",
+     "choices": [
+      "un minimum local",
+      "une asymptote",
+      "un zéro",
+      "un maximum local"
+     ],
+     "answer": 3,
+     "because": "f monte puis descend."
+    }
+   ]
+  },
+  {
+   "id": "suites",
+   "subject": "maths",
+   "title": "Suites numériques",
+   "goal": "Étudier une suite récurrente.",
+   "steps": [
+    "Arithmétique : uₙ = u₀ + nr. Géométrique : uₙ = u₀qⁿ.",
+    "Si |q| < 1, qⁿ tend vers 0.",
+    "Croissante et majorée : elle converge.",
+    "Pour uₙ₊₁ = auₙ + b, pose vₙ = uₙ − ℓ avec ℓ = aℓ + b."
+   ],
+   "example": {
+    "question": "uₙ₊₁ = 0,5uₙ + 3 et u₀ = 2. Limite ?",
+    "steps": [
+     "ℓ = 0,5ℓ + 3 donne ℓ = 6.",
+     "vₙ = uₙ − 6 est géométrique de raison 0,5."
+    ],
+    "answer": "6"
+   },
+   "hint": "Cherche d’abord ℓ.",
+   "questions": [
+    {
+     "q": "Même suite (0,5uₙ + 3, u₀ = 2). uₙ = ?",
+     "choices": [
+      "6 + 4 × 0,5ⁿ",
+      "2 × 0,5ⁿ",
+      "6 − 4 × 0,5ⁿ",
+      "2 + 3n"
+     ],
+     "answer": 2,
+     "because": "v₀ = 2 − 6 = −4."
+    },
+    {
+     "q": "1 + 2 + 4 + … + 2⁹ = ?",
+     "choices": [
+      "1 023",
+      "1 024",
+      "511",
+      "512"
+     ],
+     "answer": 0,
+     "because": "(2¹⁰ − 1)/(2 − 1)."
+    },
+    {
+     "q": "Un capital de 100 000 F augmente de 5 % par an. Après 2 ans ?",
+     "choices": [
+      "110 000 F",
+      "105 000 F",
+      "110 250 F",
+      "110 500 F"
+     ],
+     "answer": 2,
+     "because": "100 000 × 1,05²."
+    },
+    {
+     "q": "Une suite décroissante et minorée…",
+     "choices": [
+      "converge",
+      "tend vers −∞",
+      "est constante",
+      "est géométrique"
+     ],
+     "answer": 0,
+     "because": "C’est le théorème des suites monotones."
+    },
+    {
+     "q": "1 + 2 + … + 50 = ?",
+     "choices": [
+      "2 550",
+      "1 250",
+      "1 275",
+      "1 225"
+     ],
+     "answer": 2,
+     "because": "50 × 51 ÷ 2."
+    }
+   ]
+  },
+  {
+   "id": "integrales",
+   "subject": "maths",
+   "title": "Primitives et intégrales",
+   "goal": "Calculer une intégrale, avec ou sans parties.",
+   "steps": [
+    "∫ de a à b de f = F(b) − F(a).",
+    "Formes utiles : u′eᵘ → eᵘ ; u′/u → ln|u| ; u′uⁿ → uⁿ⁺¹/(n + 1).",
+    "Parties : ∫u′v = [uv] − ∫uv′.",
+    "Une aire est positive. Elle est l’intégrale de f si f ≥ 0."
+   ],
+   "example": {
+    "question": "Calcule ∫ de 0 à 1 de x eˣ dx.",
+    "steps": [
+     "v = x et u′ = eˣ.",
+     "[x eˣ] − ∫eˣ = e − (e − 1)."
+    ],
+    "answer": "1"
+   },
+   "hint": "Reconnais-tu une forme u′ × quelque chose ?",
+   "questions": [
+    {
+     "q": "∫ de 1 à e de (1/x) dx = ?",
+     "choices": [
+      "e",
+      "0",
+      "1/e",
+      "1"
+     ],
+     "answer": 3,
+     "because": "[ln x] = 1 − 0."
+    },
+    {
+     "q": "∫ de 0 à 1 de 2x e^(x²) dx = ?",
+     "choices": [
+      "e",
+      "e − 1",
+      "2e",
+      "1"
+     ],
+     "answer": 1,
+     "because": "Forme u′eᵘ avec u = x²."
+    },
+    {
+     "q": "∫ de 1 à e de ln x dx = ?",
+     "choices": [
+      "e",
+      "0",
+      "e − 1",
+      "1"
+     ],
+     "answer": 3,
+     "because": "[x ln x − x] = 0 − (−1)."
+    },
+    {
+     "q": "Aire entre y = x² et l’axe des x, de 0 à 3 (en unités d’aire) ?",
+     "choices": [
+      "27",
+      "9",
+      "3",
+      "6"
+     ],
+     "answer": 1,
+     "because": "[x³/3] = 9."
+    },
+    {
+     "q": "Valeur moyenne de f(x) = 2x sur [0 ; 4] ?",
+     "choices": [
+      "16",
+      "8",
+      "2",
+      "4"
+     ],
+     "answer": 3,
+     "because": "16 ÷ 4 = 4."
+    }
+   ]
+  },
+  {
+   "id": "equations-diff",
+   "subject": "maths",
+   "title": "Équations différentielles",
+   "goal": "Donner la forme des solutions.",
+   "steps": [
+    "y′ = ay : y = Ceᵃˣ.",
+    "y′ = ay + b : y = Ceᵃˣ − b/a.",
+    "ay″ + by′ + cy = 0 : résous ar² + br + c = 0.",
+    "Deux racines : Ae^(r₁x) + Be^(r₂x). Racine double : (Ax + B)e^(rx). Racines α ± iβ : e^(αx)(A cos βx + B sin βx)."
+   ],
+   "example": {
+    "question": "y″ − 5y′ + 6y = 0. Solutions ?",
+    "steps": [
+     "r² − 5r + 6 = 0.",
+     "r = 2 ou r = 3."
+    ],
+    "answer": "y = Ae^(2x) + Be^(3x)"
+   },
+   "hint": "Écris l’équation caractéristique.",
+   "questions": [
+    {
+     "q": "y′ = 3y et y(0) = 2. y = ?",
+     "choices": [
+      "2e^(3x)",
+      "3e^(2x)",
+      "2 + 3x",
+      "e^(3x) + 2"
+     ],
+     "answer": 0,
+     "because": "C = y(0) = 2."
+    },
+    {
+     "q": "y″ + 4y = 0. y = ?",
+     "choices": [
+      "Ae^(2x) + Be^(−2x)",
+      "A cos 4x + B sin 4x",
+      "A cos 2x + B sin 2x",
+      "(Ax + B)e^(2x)"
+     ],
+     "answer": 2,
+     "because": "r² = −4, donc r = ±2i."
+    },
+    {
+     "q": "y″ − 6y′ + 9y = 0. y = ?",
+     "choices": [
+      "(Ax + B)e^(3x)",
+      "Ae^(3x) + Be^(−3x)",
+      "A cos 3x + B sin 3x",
+      "Ae^(9x)"
+     ],
+     "answer": 0,
+     "because": "r = 3 est racine double."
+    },
+    {
+     "q": "y′ = −2y + 6. Quelle est la solution constante ?",
+     "choices": [
+      "6",
+      "−3",
+      "3",
+      "−2"
+     ],
+     "answer": 2,
+     "because": "0 = −2y + 6."
+    }
+   ]
+  },
+  {
+   "id": "complexes",
+   "subject": "maths",
+   "title": "Nombres complexes",
+   "goal": "Passer d’une écriture à l’autre.",
+   "steps": [
+    "Algébrique : z = a + ib. Conjugué : a − ib.",
+    "|z| = √(a² + b²). z = |z|(cos θ + i sin θ) = |z|e^(iθ).",
+    "Moivre : (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.",
+    "Euler : cos θ = (e^(iθ) + e^(−iθ))/2."
+   ],
+   "example": {
+    "question": "Écris 1 + i sous forme trigonométrique.",
+    "steps": [
+     "|z| = √2.",
+     "cos θ = sin θ = √2/2, donc θ = π/4."
+    ],
+    "answer": "√2(cos π/4 + i sin π/4)"
+   },
+   "hint": "Module d’abord, argument ensuite.",
+   "questions": [
+    {
+     "q": "1/(1 + i) = ?",
+     "choices": [
+      "1 − i",
+      "(1 − i)/2",
+      "(1 + i)/2",
+      "−i"
+     ],
+     "answer": 1,
+     "because": "On multiplie par le conjugué 1 − i."
+    },
+    {
+     "q": "Un argument de −1 + i√3 est…",
+     "choices": [
+      "π/3",
+      "−π/3",
+      "5π/6",
+      "2π/3"
+     ],
+     "answer": 3,
+     "because": "cos θ = −1/2 et sin θ = √3/2."
+    },
+    {
+     "q": "(1 + i)⁸ = ?",
+     "choices": [
+      "16i",
+      "16",
+      "8",
+      "−16"
+     ],
+     "answer": 1,
+     "because": "(√2)⁸ = 16 et 8 × π/4 = 2π."
+    },
+    {
+     "q": "z² + 2z + 5 = 0 a pour solutions…",
+     "choices": [
+      "1 ± 2i",
+      "−1 ± 4i",
+      "−2 ± i",
+      "−1 ± 2i"
+     ],
+     "answer": 3,
+     "because": "Δ = −16 = (4i)²."
+    },
+    {
+     "q": "i²⁰²⁶ = ?",
+     "choices": [
+      "1",
+      "−1",
+      "i",
+      "−i"
+     ],
+     "answer": 1,
+     "because": "2026 = 4 × 506 + 2, donc i² = −1."
+    }
+   ]
+  },
+  {
+   "id": "complexes-geo",
+   "subject": "maths",
+   "title": "Complexes et géométrie",
+   "goal": "Lire une figure avec des affixes.",
+   "steps": [
+    "AB = |zB − zA|.",
+    "L’angle (AB, AC) est un argument de (zC − zA)/(zB − zA).",
+    "z′ = z + b : translation. z′ − ω = k(z − ω) : homothétie.",
+    "z′ − ω = e^(iθ)(z − ω) : rotation de centre ω et d’angle θ."
+   ],
+   "example": {
+    "question": "z′ = iz. Quelle transformation ?",
+    "steps": [
+     "i = e^(iπ/2)."
+    ],
+    "answer": "La rotation de centre O et d’angle π/2"
+   },
+   "hint": "Regarde le nombre qui multiplie z : son module et son argument.",
+   "questions": [
+    {
+     "q": "A a pour affixe 1 + i et B 4 + 5i. AB = ?",
+     "choices": [
+      "7",
+      "25",
+      "5",
+      "√7"
+     ],
+     "answer": 2,
+     "because": "|3 + 4i| = 5."
+    },
+    {
+     "q": "(zC − zA)/(zB − zA) = i. Le triangle ABC est…",
+     "choices": [
+      "rectangle isocèle en A",
+      "équilatéral",
+      "plat",
+      "rectangle en B"
+     ],
+     "answer": 0,
+     "because": "Le module 1 donne AB = AC, l’argument π/2 donne l’angle droit."
+    },
+    {
+     "q": "z′ = z + 3 − 2i est…",
+     "choices": [
+      "une rotation",
+      "une homothétie",
+      "une translation",
+      "une symétrie"
+     ],
+     "answer": 2,
+     "because": "On ajoute un nombre fixe."
+    },
+    {
+     "q": "L’ensemble des points M tels que |z − 2i| = 3 est…",
+     "choices": [
+      "un cercle de rayon 3",
+      "une droite",
+      "un segment",
+      "une parabole"
+     ],
+     "answer": 0,
+     "because": "Son centre a pour affixe 2i."
+    },
+    {
+     "q": "z′ = 2z + 1. Quelle est l’affixe du centre ?",
+     "choices": [
+      "1",
+      "2",
+      "−1",
+      "1/2"
+     ],
+     "answer": 2,
+     "because": "ω = 2ω + 1 donne ω = −1."
+    }
+   ]
+  },
+  {
+   "id": "parametrees",
+   "subject": "maths",
+   "title": "Courbes paramétrées",
+   "goal": "Étudier x(t) et y(t).",
+   "steps": [
+    "On étudie x et y dans le même tableau.",
+    "Le vecteur (x′(t) ; y′(t)) dirige la tangente, s’il n’est pas nul.",
+    "x′ = 0 et y′ ≠ 0 : tangente verticale. y′ = 0 et x′ ≠ 0 : horizontale.",
+    "Utilise la parité et la période pour réduire l’intervalle."
+   ],
+   "example": {
+    "question": "x = t², y = t³ − 3t. Tangente en t = 1 ?",
+    "steps": [
+     "x′ = 2 et y′ = 3 − 3 = 0."
+    ],
+    "answer": "Horizontale"
+   },
+   "hint": "Calcule x′ et y′.",
+   "questions": [
+    {
+     "q": "x = t², y = t³ − 3t. Tangente en t = 0 ?",
+     "choices": [
+      "horizontale",
+      "elle n’existe pas",
+      "oblique",
+      "verticale"
+     ],
+     "answer": 3,
+     "because": "x′ = 0 et y′ = −3."
+    },
+    {
+     "q": "x = 2cos t, y = 2 sin t. La courbe est…",
+     "choices": [
+      "une droite",
+      "un cercle de rayon 2",
+      "une parabole",
+      "un cercle de rayon 4"
+     ],
+     "answer": 1,
+     "because": "x² + y² = 4."
+    },
+    {
+     "q": "x(−t) = x(t) et y(−t) = −y(t). La courbe a pour axe de symétrie…",
+     "choices": [
+      "l’axe des y",
+      "la droite y = x",
+      "aucun",
+      "l’axe des x"
+     ],
+     "answer": 3,
+     "because": "Les points ont la même abscisse et des ordonnées opposées."
+    },
+    {
+     "q": "x = t + 1, y = 2t. Quelle est l’équation cartésienne ?",
+     "choices": [
+      "y = 2x + 1",
+      "y = 2x − 2",
+      "y = x + 2",
+      "y = 2x"
+     ],
+     "answer": 1,
+     "because": "t = x − 1."
+    }
+   ]
+  },
+  {
+   "id": "stat-double",
+   "subject": "maths",
+   "title": "Statistiques à deux variables",
+   "goal": "Trouver la droite de régression.",
+   "steps": [
+    "Point moyen G : moyennes de x et de y.",
+    "cov(x, y) = moyenne des xy − (moyenne de x)(moyenne de y).",
+    "Droite de y en x : a = cov(x, y)/V(x). Elle passe par G.",
+    "r = cov(x, y)/(σₓσᵧ), entre −1 et 1."
+   ],
+   "example": {
+    "question": "cov = 6 et V(x) = 2. a = ?",
+    "steps": [
+     "6 ÷ 2 = 3."
+    ],
+    "answer": "3"
+   },
+   "hint": "La droite passe toujours par le point moyen.",
+   "questions": [
+    {
+     "q": "G(4 ; 10) et a = 2. b dans y = ax + b ?",
+     "choices": [
+      "2",
+      "18",
+      "6",
+      "−2"
+     ],
+     "answer": 0,
+     "because": "10 = 2 × 4 + b."
+    },
+    {
+     "q": "cov = 12, σₓ = 4, σᵧ = 3,2. r = ?",
+     "choices": [
+      "1,0667",
+      "3",
+      "0,9375",
+      "12,8"
+     ],
+     "answer": 2,
+     "because": "12 ÷ 12,8."
+    },
+    {
+     "q": "r = −0,98. L’ajustement affine est…",
+     "choices": [
+      "bon, et y diminue quand x augmente",
+      "mauvais",
+      "bon, et y augmente",
+      "impossible"
+     ],
+     "answer": 0,
+     "because": "|r| est proche de 1 et r est négatif."
+    },
+    {
+     "q": "Pour x = 1, 2, 3 et y = 2, 4, 9 : point moyen ?",
+     "choices": [
+      "G(3 ; 9)",
+      "G(2 ; 4)",
+      "G(2 ; 5)",
+      "G(6 ; 15)"
+     ],
+     "answer": 2,
+     "because": "15 ÷ 3 = 5."
+    },
+    {
+     "q": "Mêmes données : coefficient a de la droite de y en x ?",
+     "choices": [
+      "3,5",
+      "2",
+      "7",
+      "3"
+     ],
+     "answer": 0,
+     "because": "cov = 37/3 − 10 = 7/3 et V = 2/3."
+    }
+   ]
+  },
+  {
+   "id": "denombrement",
+   "subject": "maths",
+   "title": "Dénombrement et binôme",
+   "goal": "Choisir le bon outil pour compter.",
+   "steps": [
+    "p-liste (ordre, répétition) : nᵖ.",
+    "Arrangement (ordre, sans répétition) : n!/(n − p)!.",
+    "Combinaison (sans ordre) : n!/(p!(n − p)!).",
+    "Newton : (a + b)ⁿ = somme des C(n, k) aⁿ⁻ᵏ bᵏ."
+   ],
+   "example": {
+    "question": "Une urne a 5 boules. On en tire 2 en même temps. Combien de tirages ?",
+    "steps": [
+     "Pas d’ordre.",
+     "5 × 4 ÷ 2."
+    ],
+    "answer": "10"
+   },
+   "hint": "Deux questions : l’ordre compte-t-il ? Peut-on répéter ?",
+   "questions": [
+    {
+     "q": "Combien de codes de 3 chiffres (0 à 9, répétition permise) ?",
+     "choices": [
+      "720",
+      "1 000",
+      "120",
+      "30"
+     ],
+     "answer": 1,
+     "because": "10³."
+    },
+    {
+     "q": "Combien de façons de ranger 5 livres ?",
+     "choices": [
+      "25",
+      "10",
+      "60",
+      "120"
+     ],
+     "answer": 3,
+     "because": "5! = 120."
+    },
+    {
+     "q": "Un comité de 3 personnes parmi 10. Combien de choix ?",
+     "choices": [
+      "720",
+      "120",
+      "30",
+      "1 000"
+     ],
+     "answer": 1,
+     "because": "10 × 9 × 8 ÷ 6."
+    },
+    {
+     "q": "Quel est le coefficient de x² dans (1 + x)⁵ ?",
+     "choices": [
+      "5",
+      "20",
+      "2",
+      "10"
+     ],
+     "answer": 3,
+     "because": "C(5, 2) = 10."
+    }
+   ]
+  },
+  {
+   "id": "probabilites",
+   "subject": "maths",
+   "title": "Probabilités conditionnelles",
+   "goal": "Utiliser un arbre pondéré.",
+   "steps": [
+    "P(B sachant A) = P(A ∩ B)/P(A).",
+    "Sur un chemin, on multiplie. Entre chemins, on additionne.",
+    "Indépendants : P(A ∩ B) = P(A) × P(B)."
+   ],
+   "example": {
+    "question": "30 % des élèves sont au club. 80 % du club réussit, 50 % des autres. P(réussir) ?",
+    "steps": [
+     "0,3 × 0,8 + 0,7 × 0,5."
+    ],
+    "answer": "0,59"
+   },
+   "hint": "Dessine l’arbre.",
+   "questions": [
+    {
+     "q": "Même énoncé (club 30 %, réussite 80 % au club et 50 % ailleurs). P(club et réussite) ?",
+     "choices": [
+      "0,8",
+      "0,3",
+      "0,24",
+      "0,59"
+     ],
+     "answer": 2,
+     "because": "0,3 × 0,8."
+    },
+    {
+     "q": "Même énoncé. Un élève a réussi. P(il est au club) ?",
+     "choices": [
+      "0,407",
+      "0,24",
+      "0,8",
+      "0,3"
+     ],
+     "answer": 0,
+     "because": "0,24 ÷ 0,59."
+    },
+    {
+     "q": "P(A) = 0,4, P(B) = 0,5, A et B indépendants. P(A ∪ B) ?",
+     "choices": [
+      "0,9",
+      "0,2",
+      "0,7",
+      "0,45"
+     ],
+     "answer": 2,
+     "because": "0,4 + 0,5 − 0,2."
+    },
+    {
+     "q": "On tire 2 boules sans remise parmi 3 rouges et 2 vertes. P(2 rouges) ?",
+     "choices": [
+      "0,3",
+      "0,36",
+      "0,6",
+      "0,1"
+     ],
+     "answer": 0,
+     "because": "3/5 × 2/4."
+    }
+   ]
+  },
+  {
+   "id": "variables",
+   "subject": "maths",
+   "title": "Variables aléatoires",
+   "goal": "Calculer E(X), et utiliser une densité.",
+   "steps": [
+    "E(X) = somme des xᵢpᵢ. V(X) = E(X²) − E(X)².",
+    "Binomiale : P(X = k) = C(n, k) pᵏ(1 − p)ⁿ⁻ᵏ. E = np, V = np(1 − p).",
+    "Densité f sur [a ; b] : f ≥ 0 et l’intégrale vaut 1.",
+    "Uniforme sur [a ; b] : E(X) = (a + b)/2."
+   ],
+   "example": {
+    "question": "On lance 3 fois une pièce équilibrée. P(exactement 2 piles) ?",
+    "steps": [
+     "C(3, 2) × 0,5² × 0,5 = 3 × 0,125."
+    ],
+    "answer": "0,375"
+   },
+   "hint": "La somme des probabilités vaut 1.",
+   "questions": [
+    {
+     "q": "On gagne 500 F avec p = 0,2, sinon on perd 100 F. E(X) = ?",
+     "choices": [
+      "400 F",
+      "100 F",
+      "−100 F",
+      "20 F"
+     ],
+     "answer": 3,
+     "because": "500 × 0,2 − 100 × 0,8."
+    },
+    {
+     "q": "n = 4, p = 0,5. P(X = 0) = ?",
+     "choices": [
+      "0,5",
+      "0,0625",
+      "0,25",
+      "0"
+     ],
+     "answer": 1,
+     "because": "0,5⁴."
+    },
+    {
+     "q": "f(x) = kx sur [0 ; 2] est une densité. k = ?",
+     "choices": [
+      "1",
+      "2",
+      "0,25",
+      "0,5"
+     ],
+     "answer": 3,
+     "because": "∫kx de 0 à 2 = 2k = 1."
+    },
+    {
+     "q": "X est uniforme sur [0 ; 10]. P(3 ≤ X ≤ 7) = ?",
+     "choices": [
+      "0,7",
+      "0,4",
+      "0,3",
+      "0,5"
+     ],
+     "answer": 1,
+     "because": "4 ÷ 10."
+    }
+   ]
+  },
+  {
+   "id": "incertitudes",
+   "subject": "physique",
+   "title": "Mesures et incertitudes",
+   "goal": "Écrire un résultat avec son incertitude.",
+   "steps": [
+    "Écriture : G = (valeur ± ΔG) unité.",
+    "Somme ou différence : on ajoute les incertitudes absolues.",
+    "Produit ou quotient : on ajoute les incertitudes relatives.",
+    "Une puissance n multiplie l’incertitude relative par |n|."
+   ],
+   "example": {
+    "question": "a = 4,0 ± 0,1 et b = 5,0 ± 0,2. Δ(a + b) ?",
+    "steps": [
+     "0,1 + 0,2."
+    ],
+    "answer": "0,3"
+   },
+   "hint": "Somme : absolues. Produit : relatives.",
+   "questions": [
+    {
+     "q": "L = 20,0 ± 0,1 cm. Incertitude relative ?",
+     "choices": [
+      "0,5 %",
+      "0,1 %",
+      "5 %",
+      "2 %"
+     ],
+     "answer": 0,
+     "because": "0,1 ÷ 20 = 0,005."
+    },
+    {
+     "q": "R = U/I avec ΔU/U = 2 % et ΔI/I = 1 %. ΔR/R = ?",
+     "choices": [
+      "1 %",
+      "2 %",
+      "3 %",
+      "0,5 %"
+     ],
+     "answer": 2,
+     "because": "Quotient : on ajoute."
+    },
+    {
+     "q": "V = a³ et Δa/a = 1 %. ΔV/V = ?",
+     "choices": [
+      "3 %",
+      "1 %",
+      "0,33 %",
+      "9 %"
+     ],
+     "answer": 0,
+     "because": "L’exposant multiplie."
+    },
+    {
+     "q": "L’équation aux dimensions d’une vitesse est…",
+     "choices": [
+      "L·T",
+      "M·L",
+      "L·T⁻¹",
+      "L·T⁻²"
+     ],
+     "answer": 2,
+     "because": "Une longueur divisée par un temps."
+    }
+   ]
+  },
+  {
+   "id": "cinematique",
+   "subject": "physique",
+   "title": "Cinématique",
+   "goal": "Décrire un mouvement avec v et a.",
+   "steps": [
+    "v est la dérivée de la position, a est la dérivée de v.",
+    "Mouvement uniformément varié : x = ½at² + v₀t + x₀ et v² − v₀² = 2a(x − x₀).",
+    "Circulaire uniforme : v = Rω et a = v²/R, vers le centre.",
+    "Accéléré si v·a > 0, retardé si v·a < 0."
+   ],
+   "example": {
+    "question": "x = 2t² + 3t (m, s). v à t = 2 s ?",
+    "steps": [
+     "v = 4t + 3."
+    ],
+    "answer": "11 m/s"
+   },
+   "hint": "Dérive une fois pour v, deux fois pour a.",
+   "questions": [
+    {
+     "q": "x = 2t² + 3t (m, s). L’accélération est…",
+     "choices": [
+      "2 m/s²",
+      "4 m/s²",
+      "3 m/s²",
+      "7 m/s²"
+     ],
+     "answer": 1,
+     "because": "On dérive v = 4t + 3."
+    },
+    {
+     "q": "Une voiture part du repos avec a = 2 m/s². Distance en 5 s ?",
+     "choices": [
+      "10 m",
+      "50 m",
+      "5 m",
+      "25 m"
+     ],
+     "answer": 3,
+     "because": "½ × 2 × 25."
+    },
+    {
+     "q": "Un mobile passe de 20 m/s à 0 en 50 m. a = ?",
+     "choices": [
+      "−0,4 m/s²",
+      "−4 m/s²",
+      "−8 m/s²",
+      "4 m/s²"
+     ],
+     "answer": 1,
+     "because": "0 − 400 = 2a × 50."
+    },
+    {
+     "q": "Cercle de rayon 2 m parcouru à 4 m/s. a = ?",
+     "choices": [
+      "2 m/s²",
+      "32 m/s²",
+      "0 m/s²",
+      "8 m/s²"
+     ],
+     "answer": 3,
+     "because": "v²/R = 16/2."
+    }
+   ]
+  },
+  {
+   "id": "newton",
+   "subject": "physique",
+   "title": "Les lois de Newton",
+   "goal": "Appliquer le théorème du centre d’inertie.",
+   "steps": [
+    "Choisis un référentiel galiléen et le système.",
+    "Fais le bilan des forces.",
+    "Écris : somme des forces extérieures = m × a (vecteurs).",
+    "Projette sur les axes, puis calcule."
+   ],
+   "example": {
+    "question": "Une caisse glisse sans frottement sur un plan incliné de 30°. g = 10 m/s². a = ?",
+    "steps": [
+     "Sur la pente : mg sin 30° = ma."
+    ],
+    "answer": "5 m/s²"
+   },
+   "hint": "Un dessin avec toutes les forces, toujours.",
+   "questions": [
+    {
+     "q": "F = 12 N sur m = 4 kg, sans frottement. a = ?",
+     "choices": [
+      "48 m/s²",
+      "8 m/s²",
+      "3 m/s²",
+      "0,33 m/s²"
+     ],
+     "answer": 2,
+     "because": "12 ÷ 4."
+    },
+    {
+     "q": "Un ascenseur monte avec a = 2 m/s². Masse 60 kg, g = 10. Force du sol sur la personne ?",
+     "choices": [
+      "720 N",
+      "600 N",
+      "480 N",
+      "120 N"
+     ],
+     "answer": 0,
+     "because": "N = m(g + a)."
+    },
+    {
+     "q": "Une voiture avance à vitesse constante en ligne droite. La somme des forces est…",
+     "choices": [
+      "vers l’avant",
+      "vers l’arrière",
+      "nulle",
+      "égale au poids"
+     ],
+     "answer": 2,
+     "because": "C’est le principe d’inertie."
+    },
+    {
+     "q": "Une masse de 2 kg tire par un fil (poulie idéale) un chariot de 3 kg sans frottement. g = 10. a = ?",
+     "choices": [
+      "4 m/s²",
+      "10 m/s²",
+      "6,7 m/s²",
+      "2 m/s²"
+     ],
+     "answer": 0,
+     "because": "20 = (2 + 3)a."
+    }
+   ]
+  },
+  {
+   "id": "projectile",
+   "subject": "physique",
+   "title": "Champ de pesanteur et projectile",
+   "goal": "Étudier un tir parabolique.",
+   "steps": [
+    "Sans frottement, a = g, vers le bas.",
+    "Horizontal : vitesse constante v₀ cos α. Vertical : uniformément varié.",
+    "Portée au niveau du départ : v₀² sin 2α/g.",
+    "Hauteur maximale : (v₀ sin α)²/(2g)."
+   ],
+   "example": {
+    "question": "v₀ = 20 m/s, α = 45°, g = 10. Portée ?",
+    "steps": [
+     "400 × sin 90° ÷ 10."
+    ],
+    "answer": "40 m"
+   },
+   "hint": "Sépare l’horizontal et le vertical.",
+   "questions": [
+    {
+     "q": "v₀ = 20 m/s, α = 30°, g = 10. Hauteur maximale ?",
+     "choices": [
+      "20 m",
+      "10 m",
+      "40 m",
+      "5 m"
+     ],
+     "answer": 3,
+     "because": "(20 × 0,5)² ÷ 20."
+    },
+    {
+     "q": "Une bille est lâchée de 20 m, g = 10. Durée de la chute ?",
+     "choices": [
+      "4 s",
+      "2 s",
+      "1,4 s",
+      "20 s"
+     ],
+     "answer": 1,
+     "because": "20 = ½ × 10 × t²."
+    },
+    {
+     "q": "La trajectoire dans le vide est…",
+     "choices": [
+      "un cercle",
+      "une droite",
+      "une hyperbole",
+      "une parabole"
+     ],
+     "answer": 3,
+     "because": "y est du second degré en x."
+    },
+    {
+     "q": "Quel angle donne la plus grande portée (sol plat, sans air) ?",
+     "choices": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "answer": 1,
+     "because": "sin 2α est maximal pour 2α = 90°."
+    }
+   ]
+  },
+  {
+   "id": "satellites",
+   "subject": "physique",
+   "title": "Gravitation et satellites",
+   "goal": "Trouver la vitesse et la période.",
+   "steps": [
+    "F = G m m′/r².",
+    "Orbite circulaire : v = √(GM/r). La masse du satellite ne compte pas.",
+    "T = 2πr/v et T²/r³ est constant (Kepler).",
+    "Géostationnaire : orbite dans le plan de l’équateur, période égale à celle de la Terre."
+   ],
+   "example": {
+    "question": "r est multiplié par 4. Que devient v ?",
+    "steps": [
+     "v est proportionnelle à 1/√r."
+    ],
+    "answer": "v est divisée par 2"
+   },
+   "hint": "r se mesure depuis le centre de la Terre.",
+   "questions": [
+    {
+     "q": "r est multiplié par 4. T est multipliée par…",
+     "choices": [
+      "8",
+      "4",
+      "2",
+      "16"
+     ],
+     "answer": 0,
+     "because": "T² est proportionnelle à r³ : √64."
+    },
+    {
+     "q": "La distance double. La force de gravitation est…",
+     "choices": [
+      "divisée par 2",
+      "doublée",
+      "divisée par 4",
+      "inchangée"
+     ],
+     "answer": 2,
+     "because": "Elle varie en 1/r²."
+    },
+    {
+     "q": "Le mouvement d’un satellite sur une orbite circulaire est…",
+     "choices": [
+      "uniforme",
+      "accéléré",
+      "retardé",
+      "rectiligne"
+     ],
+     "answer": 0,
+     "because": "L’accélération est perpendiculaire à la vitesse."
+    },
+    {
+     "q": "Un satellite géostationnaire tourne au-dessus…",
+     "choices": [
+      "du pôle Nord",
+      "de Paris",
+      "de l’équateur",
+      "de n’importe quel point"
+     ],
+     "answer": 2,
+     "because": "Son plan contient le centre de la Terre et reste fixe par rapport au sol."
+    }
+   ]
+  },
+  {
+   "id": "rotation",
+   "subject": "physique",
+   "title": "Rotation d’un solide",
+   "goal": "Utiliser moment et énergie de rotation.",
+   "steps": [
+    "Somme des moments des forces = J × accélération angulaire.",
+    "Cylindre plein : J = ½MR². Point à distance R : J = MR².",
+    "Énergie de rotation : ½Jω².",
+    "v = Rω, avec ω en rad/s."
+   ],
+   "example": {
+    "question": "J = 0,2 kg·m² et moment 1 N·m. Accélération angulaire ?",
+    "steps": [
+     "1 ÷ 0,2."
+    ],
+    "answer": "5 rad/s²"
+   },
+   "hint": "J joue le rôle de la masse.",
+   "questions": [
+    {
+     "q": "Cylindre plein : M = 4 kg, R = 0,5 m. J = ?",
+     "choices": [
+      "1 kg·m²",
+      "0,5 kg·m²",
+      "2 kg·m²",
+      "0,25 kg·m²"
+     ],
+     "answer": 1,
+     "because": "½ × 4 × 0,25."
+    },
+    {
+     "q": "J = 0,5 kg·m² et ω = 10 rad/s. Énergie ?",
+     "choices": [
+      "50 J",
+      "5 J",
+      "2,5 J",
+      "25 J"
+     ],
+     "answer": 3,
+     "because": "½ × 0,5 × 100."
+    },
+    {
+     "q": "300 tours par minute, c’est…",
+     "choices": [
+      "5 rad/s",
+      "31,4 rad/s",
+      "300 rad/s",
+      "1 884 rad/s"
+     ],
+     "answer": 1,
+     "because": "5 tours/s × 2π."
+    }
+   ]
+  },
+  {
+   "id": "oscillateurs",
+   "subject": "physique",
+   "title": "Oscillateurs mécaniques",
+   "goal": "Écrire l’équation et la période.",
+   "steps": [
+    "Ressort : x″ + (k/m)x = 0, ω₀ = √(k/m), T₀ = 2π√(m/k).",
+    "Pendule simple, petits angles : T₀ = 2π√(ℓ/g).",
+    "x = Xₘ cos(ω₀t + φ).",
+    "Sans frottement, ½mv² + ½kx² = ½kXₘ²."
+   ],
+   "example": {
+    "question": "m = 0,1 kg, k = 10 N/m. ω₀ = ?",
+    "steps": [
+     "10 ÷ 0,1 = 100."
+    ],
+    "answer": "10 rad/s"
+   },
+   "hint": "La masse est en kg et la raideur en N/m.",
+   "questions": [
+    {
+     "q": "Même ressort (0,1 kg, 10 N/m). T₀ = ?",
+     "choices": [
+      "10 s",
+      "1,6 s",
+      "0,63 s",
+      "0,1 s"
+     ],
+     "answer": 2,
+     "because": "2π ÷ 10."
+    },
+    {
+     "q": "Pendule de 1 m, g = 9,8 m/s². T₀ = ?",
+     "choices": [
+      "2,0 s",
+      "1,0 s",
+      "9,8 s",
+      "0,32 s"
+     ],
+     "answer": 0,
+     "because": "2π√(1 ÷ 9,8)."
+    },
+    {
+     "q": "La masse est multipliée par 4. T₀ du ressort est…",
+     "choices": [
+      "quadruplée",
+      "divisée par 2",
+      "doublée",
+      "inchangée"
+     ],
+     "answer": 2,
+     "because": "T₀ varie en √m."
+    },
+    {
+     "q": "La vitesse est maximale quand…",
+     "choices": [
+      "x = 0",
+      "x = Xₘ",
+      "x = −Xₘ",
+      "l’accélération est maximale"
+     ],
+     "answer": 0,
+     "because": "Toute l’énergie est alors cinétique."
+    }
+   ]
+  },
+  {
+   "id": "ondes",
+   "subject": "physique",
+   "title": "Ondes et interférences",
+   "goal": "Calculer longueur d’onde et interfrange.",
+   "steps": [
+    "λ = v × T = v/f.",
+    "Frange brillante : différence de marche kλ. Sombre : (k + ½)λ.",
+    "Fentes de Young : interfrange i = λD/a.",
+    "Mets toutes les longueurs en mètres."
+   ],
+   "example": {
+    "question": "f = 100 Hz et v = 20 m/s. λ = ?",
+    "steps": [
+     "20 ÷ 100."
+    ],
+    "answer": "0,2 m"
+   },
+   "hint": "Convertis en mètres avant de calculer.",
+   "questions": [
+    {
+     "q": "Young : λ = 0,6 µm, D = 2 m, a = 1 mm. i = ?",
+     "choices": [
+      "0,3 mm",
+      "12 mm",
+      "0,6 mm",
+      "1,2 mm"
+     ],
+     "answer": 3,
+     "because": "0,6·10⁻⁶ × 2 ÷ 10⁻³ = 1,2·10⁻³ m."
+    },
+    {
+     "q": "On double la distance a entre les fentes. L’interfrange…",
+     "choices": [
+      "double",
+      "est divisé par 2",
+      "ne change pas",
+      "est divisé par 4"
+     ],
+     "answer": 1,
+     "because": "i = λD/a."
+    },
+    {
+     "q": "δ = 3λ. Le point est…",
+     "choices": [
+      "sombre",
+      "noir et blanc",
+      "sans lumière",
+      "brillant"
+     ],
+     "answer": 3,
+     "because": "La différence de marche est un multiple entier de λ."
+    },
+    {
+     "q": "La distance entre 5 interfranges est 6 mm. i = ?",
+     "choices": [
+      "30 mm",
+      "1,2 mm",
+      "1,5 mm",
+      "1 mm"
+     ],
+     "answer": 1,
+     "because": "6 ÷ 5."
+    }
+   ]
+  },
+  {
+   "id": "photoelectrique",
+   "subject": "physique",
+   "title": "Effet photoélectrique",
+   "goal": "Relier photon et électron.",
+   "steps": [
+    "Énergie du photon : E = hν = hc/λ.",
+    "Il faut E ≥ W₀, le travail d’extraction.",
+    "E = W₀ + Ec max.",
+    "Pratique : E (eV) ≈ 1 240 ÷ λ (nm)."
+   ],
+   "example": {
+    "question": "W₀ = 2,0 eV et E = 3,1 eV. Ec max ?",
+    "steps": [
+     "3,1 − 2,0."
+    ],
+    "answer": "1,1 eV"
+   },
+   "hint": "Compare d’abord E et W₀.",
+   "questions": [
+    {
+     "q": "λ = 400 nm. Énergie du photon (1 240/λ) ?",
+     "choices": [
+      "3,1 eV",
+      "0,32 eV",
+      "1,6 eV",
+      "400 eV"
+     ],
+     "answer": 0,
+     "because": "1 240 ÷ 400."
+    },
+    {
+     "q": "W₀ = 2,48 eV. Longueur d’onde seuil ?",
+     "choices": [
+      "248 nm",
+      "1 000 nm",
+      "500 nm",
+      "50 nm"
+     ],
+     "answer": 2,
+     "because": "1 240 ÷ 2,48."
+    },
+    {
+     "q": "On augmente la puissance d’une lumière dont λ est plus grand que le seuil. Il sort…",
+     "choices": [
+      "aucun électron",
+      "plus d’électrons",
+      "des électrons plus rapides",
+      "des protons"
+     ],
+     "answer": 0,
+     "because": "Chaque photon a trop peu d’énergie."
+    },
+    {
+     "q": "On augmente la fréquence au-dessus du seuil. L’énergie cinétique maximale…",
+     "choices": [
+      "diminue",
+      "reste la même",
+      "augmente",
+      "devient nulle"
+     ],
+     "answer": 2,
+     "because": "Ec max = hν − W₀."
+    }
+   ]
+  },
+  {
+   "id": "rlc",
+   "subject": "physique",
+   "title": "Circuit RLC et résonance",
+   "goal": "Calculer impédance, déphasage et puissance.",
+   "steps": [
+    "Z = √(R² + (Lω − 1/(Cω))²) et U = Z × I.",
+    "cos φ = R/Z.",
+    "Résonance : LCω₀² = 1, Z = R, I est maximale.",
+    "Puissance moyenne : P = U I cos φ = R I²."
+   ],
+   "example": {
+    "question": "R = 30 Ω, Lω = 60 Ω, 1/(Cω) = 20 Ω. Z = ?",
+    "steps": [
+     "X = 40 Ω.",
+     "√(900 + 1 600)."
+    ],
+    "answer": "50 Ω"
+   },
+   "hint": "Construis le triangle de Fresnel.",
+   "safety": "Même à basse tension d’entrée, un circuit résonant peut créer une forte tension sur le condensateur. Ne fais ce montage qu’avec un professeur.",
+   "questions": [
+    {
+     "q": "Même circuit (R = 30 Ω, Z = 50 Ω). cos φ = ?",
+     "choices": [
+      "0,8",
+      "0,6",
+      "1,67",
+      "0,4"
+     ],
+     "answer": 1,
+     "because": "30 ÷ 50."
+    },
+    {
+     "q": "Même circuit sous U = 100 V. P = ?",
+     "choices": [
+      "200 W",
+      "60 W",
+      "333 W",
+      "120 W"
+     ],
+     "answer": 3,
+     "because": "I = 2 A et 30 × 4 = 120."
+    },
+    {
+     "q": "L = 0,1 H et C = 10 µF. ω₀ = ?",
+     "choices": [
+      "100 rad/s",
+      "1 000 rad/s",
+      "1 rad/s",
+      "10 000 rad/s"
+     ],
+     "answer": 1,
+     "because": "LC = 10⁻⁶, donc ω₀ = 10³."
+    },
+    {
+     "q": "À la résonance, tension et courant sont…",
+     "choices": [
+      "en opposition",
+      "en quadrature",
+      "nuls",
+      "en phase"
+     ],
+     "answer": 3,
+     "because": "Le circuit se comporte comme une résistance."
+    }
+   ]
+  },
+  {
+   "id": "masse-molaire",
+   "subject": "chimie",
+   "title": "Masse molaire et densité d’un gaz",
+   "goal": "Trouver une masse molaire.",
+   "steps": [
+    "Gaz : M ≈ 29d (Avogadro-Ampère), d par rapport à l’air.",
+    "Gaz parfait : PV = nRT, T en kelvins.",
+    "Raoult : l’abaissement du point de congélation est ΔT = K × (m/M), avec m en grammes pour 1 kg de solvant.",
+    "T(K) = θ(°C) + 273."
+   ],
+   "example": {
+    "question": "Un gaz a une densité de 2. M ≈ ?",
+    "steps": [
+     "29 × 2."
+    ],
+    "answer": "58 g/mol"
+   },
+   "hint": "Vérifie les unités.",
+   "questions": [
+    {
+     "q": "Quelle est la densité du CO₂ (M = 44 g/mol) ?",
+     "choices": [
+      "0,66",
+      "44",
+      "1,52",
+      "2,9"
+     ],
+     "answer": 2,
+     "because": "44 ÷ 29."
+    },
+    {
+     "q": "27 °C = ? K",
+     "choices": [
+      "300 K",
+      "246 K",
+      "27 K",
+      "327 K"
+     ],
+     "answer": 0,
+     "because": "27 + 273."
+    },
+    {
+     "q": "18 g de glucose (M = 180) dans 1 kg d’eau, K = 1,86. ΔT = ?",
+     "choices": [
+      "1,86 °C",
+      "18,6 °C",
+      "0,186 °C",
+      "0,1 °C"
+     ],
+     "answer": 2,
+     "because": "1,86 × 0,1."
+    },
+    {
+     "q": "Un gaz a pour densité 0,55. Lequel est-ce ?",
+     "choices": [
+      "le méthane CH₄",
+      "le dioxyde de carbone CO₂",
+      "le dioxygène O₂",
+      "le butane C₄H₁₀"
+     ],
+     "answer": 0,
+     "because": "M ≈ 16 g/mol."
+    }
+   ]
+  },
+  {
+   "id": "hydrogene",
+   "subject": "chimie",
+   "title": "Le spectre de l’hydrogène",
+   "goal": "Calculer l’énergie d’une transition.",
+   "steps": [
+    "Eₙ = −13,6/n² eV.",
+    "Absorption : l’électron monte. Émission : il descend.",
+    "Énergie du photon = différence des deux niveaux.",
+    "Lyman arrive sur n = 1 (ultraviolet), Balmer sur n = 2 (en partie visible)."
+   ],
+   "example": {
+    "question": "E₂ = ?",
+    "steps": [
+     "−13,6 ÷ 4."
+    ],
+    "answer": "−3,4 eV"
+   },
+   "hint": "Écris les deux niveaux, puis soustrais.",
+   "questions": [
+    {
+     "q": "Énergie du photon émis de n = 2 vers n = 1 ?",
+     "choices": [
+      "3,4 eV",
+      "13,6 eV",
+      "17 eV",
+      "10,2 eV"
+     ],
+     "answer": 3,
+     "because": "−3,4 − (−13,6)."
+    },
+    {
+     "q": "Énergie du photon émis de n = 3 vers n = 2 ?",
+     "choices": [
+      "1,51 eV",
+      "1,89 eV",
+      "3,4 eV",
+      "12,1 eV"
+     ],
+     "answer": 1,
+     "because": "3,40 − 1,51."
+    },
+    {
+     "q": "Énergie d’ionisation depuis n = 1 ?",
+     "choices": [
+      "3,4 eV",
+      "0 eV",
+      "10,2 eV",
+      "13,6 eV"
+     ],
+     "answer": 3,
+     "because": "Il faut aller jusqu’à 0."
+    },
+    {
+     "q": "La série de Balmer arrive sur le niveau…",
+     "choices": [
+      "n = 1",
+      "n = 2",
+      "n = 3",
+      "n infini"
+     ],
+     "answer": 1,
+     "because": "Lyman : 1. Balmer : 2. Paschen : 3."
+    }
+   ]
+  },
+  {
+   "id": "nucleaire",
+   "subject": "chimie",
+   "title": "Réactions nucléaires",
+   "goal": "Équilibrer et utiliser la période.",
+   "steps": [
+    "On conserve la somme des A et la somme des Z.",
+    "α : noyau d’hélium 4 (Z = 2). β⁻ : électron. β⁺ : positon.",
+    "N = N₀e^(−λt), λ = ln 2/T.",
+    "Défaut de masse : E = Δm c². 1 u correspond à 931,5 MeV."
+   ],
+   "example": {
+    "question": "Uranium 238 (Z = 92) émet α. Noyau fils ?",
+    "steps": [
+     "A : 238 − 4 = 234.",
+     "Z : 92 − 2 = 90."
+    ],
+    "answer": "Thorium 234"
+   },
+   "hint": "Équilibre A en haut, Z en bas.",
+   "questions": [
+    {
+     "q": "Le carbone 14 (Z = 6) émet β⁻. Le noyau fils est…",
+     "choices": [
+      "l’azote 14 (Z = 7)",
+      "le bore 14 (Z = 5)",
+      "le carbone 13",
+      "le béryllium 10"
+     ],
+     "answer": 0,
+     "because": "A ne change pas, Z augmente de 1."
+    },
+    {
+     "q": "T = 8 jours. Quelle fraction reste après 24 jours ?",
+     "choices": [
+      "1/3",
+      "1/4",
+      "1/8",
+      "1/24"
+     ],
+     "answer": 2,
+     "because": "3 périodes."
+    },
+    {
+     "q": "T = 10 h. λ = ?",
+     "choices": [
+      "0,0693 h⁻¹",
+      "0,1 h⁻¹",
+      "6,93 h⁻¹",
+      "14,4 h⁻¹"
+     ],
+     "answer": 0,
+     "because": "0,693 ÷ 10."
+    },
+    {
+     "q": "Défaut de masse 0,03 u. Énergie de liaison ?",
+     "choices": [
+      "931,5 MeV",
+      "0,03 MeV",
+      "27,9 MeV",
+      "279 MeV"
+     ],
+     "answer": 2,
+     "because": "0,03 × 931,5."
+    }
+   ]
+  },
+  {
+   "id": "cinetique",
+   "subject": "chimie",
+   "title": "Cinétique chimique",
+   "goal": "Calculer une vitesse et un ordre.",
+   "steps": [
+    "Vitesse moyenne = variation de concentration ÷ durée.",
+    "Ordre 1 : v = k[A] et t½ = ln 2/k. t½ ne dépend pas de la concentration.",
+    "Ordre 2 : v = k[A]², avec t½ = 1/(k[A]₀) pour cette définition de k.",
+    "Température et catalyseur accélèrent la réaction."
+   ],
+   "example": {
+    "question": "[A] passe de 0,8 à 0,5 mol/L en 60 s. Vitesse moyenne ?",
+    "steps": [
+     "0,3 ÷ 60."
+    ],
+    "answer": "0,005 mol·L⁻¹·s⁻¹"
+   },
+   "hint": "Regarde comment v change quand la concentration double.",
+   "questions": [
+    {
+     "q": "Ordre 1, k = 0,0231 min⁻¹. t½ = ?",
+     "choices": [
+      "23 min",
+      "30 min",
+      "0,69 min",
+      "60 min"
+     ],
+     "answer": 1,
+     "because": "0,693 ÷ 0,0231."
+    },
+    {
+     "q": "[A] double et v est multipliée par 4. L’ordre est…",
+     "choices": [
+      "1",
+      "4",
+      "0",
+      "2"
+     ],
+     "answer": 3,
+     "because": "2² = 4."
+    },
+    {
+     "q": "Un catalyseur…",
+     "choices": [
+      "change l’équilibre final",
+      "accélère sans être consommé",
+      "est toujours consommé",
+      "arrête la réaction"
+     ],
+     "answer": 1,
+     "because": "On le retrouve à la fin."
+    },
+    {
+     "q": "Ordre 1. Après 3 demi-vies, il reste…",
+     "choices": [
+      "33 %",
+      "25 %",
+      "50 %",
+      "12,5 %"
+     ],
+     "answer": 3,
+     "because": "1/8."
+    }
+   ]
+  },
+  {
+   "id": "esterification",
+   "subject": "chimie",
+   "title": "Estérification et hydrolyse",
+   "goal": "Prévoir l’équilibre et le rendement.",
+   "steps": [
+    "Acide carboxylique + alcool ⇌ ester + eau.",
+    "La réaction est lente, limitée et presque sans échange de chaleur.",
+    "Avec 1 mol + 1 mol, le rendement est environ 67 % (alcool primaire), 60 % (secondaire).",
+    "Avec le chlorure ou l’anhydride d’acyle, la réaction est rapide et totale."
+   ],
+   "example": {
+    "question": "1 mol d’acide éthanoïque + 1 mol d’éthanol. Ester à l’équilibre ?",
+    "steps": [
+     "Alcool primaire : 67 %."
+    ],
+    "answer": "0,67 mol environ"
+   },
+   "hint": "Primaire, secondaire ou tertiaire ?",
+   "questions": [
+    {
+     "q": "CH₃COOH + C₂H₅OH donne de l’eau et…",
+     "choices": [
+      "le méthanoate de propyle",
+      "l’éthanal",
+      "l’éthanoate d’éthyle",
+      "le butane"
+     ],
+     "answer": 2,
+     "because": "L’acide donne « éthanoate », l’alcool « éthyle »."
+    },
+    {
+     "q": "0,67 mol d’ester pour 1 mol + 1 mol. K = ?",
+     "choices": [
+      "4,1",
+      "0,67",
+      "2,0",
+      "0,24"
+     ],
+     "answer": 0,
+     "because": "0,67² ÷ 0,33² ≈ 4,1."
+    },
+    {
+     "q": "Pour augmenter la quantité d’ester, on peut…",
+     "choices": [
+      "ajouter de l’eau",
+      "enlever l’alcool",
+      "enlever l’eau formée",
+      "attendre sans rien changer"
+     ],
+     "answer": 2,
+     "because": "L’équilibre se déplace vers l’ester."
+    },
+    {
+     "q": "L’acide sulfurique ajouté sert de…",
+     "choices": [
+      "catalyseur",
+      "solvant",
+      "indicateur coloré",
+      "produit"
+     ],
+     "answer": 0,
+     "because": "Il accélère, sans changer la composition finale."
+    },
+    {
+     "q": "La réaction d’un ester avec la soude est…",
+     "choices": [
+      "une estérification",
+      "une oxydation",
+      "une saponification, lente et totale",
+      "une polymérisation"
+     ],
+     "answer": 2,
+     "because": "Elle donne un carboxylate et un alcool."
+    }
+   ]
+  },
+  {
+   "id": "equilibres",
+   "subject": "chimie",
+   "title": "Équilibres et Le Chatelier",
+   "goal": "Prévoir le sens du déplacement.",
+   "steps": [
+    "Un système à l’équilibre s’oppose à la perturbation.",
+    "Température en hausse : sens endothermique.",
+    "Pression en hausse : sens qui diminue le nombre de moles de gaz.",
+    "Un solide pur n’apparaît pas dans K."
+   ],
+   "example": {
+    "question": "N₂ + 3 H₂ ⇌ 2 NH₃. On augmente la pression. Que se passe-t-il ?",
+    "steps": [
+     "4 moles de gaz à gauche, 2 à droite."
+    ],
+    "answer": "Plus de NH₃"
+   },
+   "hint": "Compte les moles de gaz.",
+   "questions": [
+    {
+     "q": "N₂ + 3 H₂ ⇌ 2 NH₃ est exothermique vers la droite. On chauffe : l’équilibre va…",
+     "choices": [
+      "vers la droite",
+      "nulle part",
+      "vers une réaction totale",
+      "vers la gauche"
+     ],
+     "answer": 3,
+     "because": "La chaleur favorise le sens endothermique."
+    },
+    {
+     "q": "H₂ + I₂ ⇌ 2 HI (gaz). On augmente la pression…",
+     "choices": [
+      "vers la droite",
+      "pas de déplacement",
+      "vers la gauche",
+      "explosion"
+     ],
+     "answer": 1,
+     "because": "2 moles de gaz de chaque côté."
+    },
+    {
+     "q": "Le produit de solubilité de AgCl est 1,8·10⁻¹⁰. Sa solubilité est environ…",
+     "choices": [
+      "1,8·10⁻¹⁰ mol/L",
+      "9·10⁻¹¹ mol/L",
+      "1,8·10⁻⁵ mol/L",
+      "1,3·10⁻⁵ mol/L"
+     ],
+     "answer": 3,
+     "because": "s = √Ks."
+    },
+    {
+     "q": "On ajoute du NaCl à une solution saturée de AgCl. La solubilité de AgCl…",
+     "choices": [
+      "augmente",
+      "diminue",
+      "ne change pas",
+      "double"
+     ],
+     "answer": 1,
+     "because": "C’est l’effet d’ion commun."
+    }
+   ]
+  },
+  {
+   "id": "acides-bases",
+   "subject": "chimie",
+   "title": "Acides, bases et pH",
+   "goal": "Calculer un pH et utiliser pKa.",
+   "steps": [
+    "pH = −log[H₃O⁺]. À 25 °C, [H₃O⁺][OH⁻] = 10⁻¹⁴.",
+    "Acide fort : pH = −log C. Base forte : pH = 14 + log C (solutions pas trop diluées).",
+    "pH = pKa + log([base]/[acide]).",
+    "pH < pKa : l’acide domine. pH > pKa : la base domine."
+   ],
+   "example": {
+    "question": "HCl à 10⁻² mol/L. pH ?",
+    "steps": [
+     "Acide fort."
+    ],
+    "answer": "2"
+   },
+   "hint": "Fort ou faible ? Acide ou base ?",
+   "questions": [
+    {
+     "q": "NaOH à 0,01 mol/L. pH à 25 °C ?",
+     "choices": [
+      "12",
+      "2",
+      "10",
+      "7"
+     ],
+     "answer": 0,
+     "because": "14 − 2."
+    },
+    {
+     "q": "Un acide à 0,1 mol/L a un pH de 2,9. Il est…",
+     "choices": [
+      "fort",
+      "neutre",
+      "faible",
+      "basique"
+     ],
+     "answer": 2,
+     "because": "Un acide fort aurait pH = 1."
+    },
+    {
+     "q": "[base] = 10 × [acide] et pKa = 4,8. pH = ?",
+     "choices": [
+      "5,8",
+      "3,8",
+      "4,8",
+      "14,8"
+     ],
+     "answer": 0,
+     "because": "4,8 + log 10."
+    },
+    {
+     "q": "[H₃O⁺] = 2·10⁻³ mol/L. pH = ?",
+     "choices": [
+      "3,3",
+      "3",
+      "2,7",
+      "2"
+     ],
+     "answer": 2,
+     "because": "3 − log 2."
+    }
+   ]
+  },
+  {
+   "id": "titrages",
+   "subject": "chimie",
+   "title": "Titrages acido-basiques",
+   "goal": "Trouver une concentration inconnue.",
+   "steps": [
+    "Équivalence (monoacide et monobase) : CₐVₐ = C_bV_b.",
+    "Acide fort et base forte : pH = 7 à l’équivalence (25 °C).",
+    "Acide faible et base forte : pH > 7 à l’équivalence.",
+    "À la demi-équivalence d’un acide faible : pH = pKa."
+   ],
+   "example": {
+    "question": "10 mL d’acide, équivalence avec 20 mL de NaOH à 0,1 mol/L. Cₐ ?",
+    "steps": [
+     "0,1 × 20 ÷ 10."
+    ],
+    "answer": "0,2 mol/L"
+   },
+   "hint": "Écris l’égalité des moles à l’équivalence.",
+   "safety": "Gants, lunettes et professeur : la soude et les acides brûlent la peau et les yeux.",
+   "questions": [
+    {
+     "q": "20 mL d’acide, équivalence à 15 mL de NaOH 0,2 mol/L. Cₐ = ?",
+     "choices": [
+      "0,27 mol/L",
+      "0,15 mol/L",
+      "0,3 mol/L",
+      "0,2 mol/L"
+     ],
+     "answer": 1,
+     "because": "0,2 × 15 ÷ 20."
+    },
+    {
+     "q": "À la demi-équivalence, pH = 4,8. pKa = ?",
+     "choices": [
+      "2,4",
+      "9,6",
+      "7",
+      "4,8"
+     ],
+     "answer": 3,
+     "because": "pH = pKa à cet instant."
+    },
+    {
+     "q": "Acide éthanoïque titré par la soude : pH à l’équivalence…",
+     "choices": [
+      "égal à 7",
+      "plus grand que 7",
+      "plus petit que 7",
+      "égal à 0"
+     ],
+     "answer": 1,
+     "because": "L’ion éthanoate est une base."
+    },
+    {
+     "q": "Une solution tampon…",
+     "choices": [
+      "a toujours pH 7",
+      "est un acide fort",
+      "ne contient pas d’eau",
+      "garde un pH presque constant"
+     ],
+     "answer": 3,
+     "because": "Elle contient un acide faible et sa base en quantités proches."
+    }
+   ]
+  },
+  {
+   "id": "tectonique",
+   "subject": "svt",
+   "title": "La tectonique des plaques",
+   "goal": "Relier mouvement des plaques et relief.",
+   "steps": [
+    "La lithosphère est découpée en plaques qui bougent sur l’asthénosphère.",
+    "Dorsale : les plaques s’écartent, la croûte océanique se forme.",
+    "Subduction : une plaque plonge. Séismes et volcans explosifs.",
+    "Collision : deux continents se rencontrent et une montagne se forme."
+   ],
+   "example": {
+    "question": "Deux plaques s’écartent au milieu de l’océan. Quel relief ?",
+    "steps": [
+     "Le magma monte et forme la croûte."
+    ],
+    "answer": "Une dorsale"
+   },
+   "hint": "Les plaques s’écartent, se rapprochent ou coulissent ?",
+   "questions": [
+    {
+     "q": "Une fosse océanique et des volcans explosifs indiquent…",
+     "choices": [
+      "une dorsale",
+      "une collision terminée",
+      "une subduction",
+      "un point chaud seul"
+     ],
+     "answer": 2,
+     "because": "Une plaque plonge sous l’autre."
+    },
+    {
+     "q": "Une plaque s’écarte de 4 cm par an. En 1 million d’années ?",
+     "choices": [
+      "40 km",
+      "4 km",
+      "400 km",
+      "4 000 km"
+     ],
+     "answer": 0,
+     "because": "4 cm × 10⁶ = 4 × 10⁶ cm = 40 km."
+    },
+    {
+     "q": "L’Atlantique s’élargit au niveau…",
+     "choices": [
+      "du Mayombe",
+      "de la fosse du Japon",
+      "de la dorsale médio-atlantique",
+      "du Sahara"
+     ],
+     "answer": 2,
+     "because": "La croûte neuve se forme à la dorsale."
+    },
+    {
+     "q": "Plus on s’éloigne de la dorsale, plus le plancher océanique est…",
+     "choices": [
+      "vieux",
+      "jeune",
+      "chaud",
+      "mince en sédiments"
+     ],
+     "answer": 0,
+     "because": "Il s’est formé plus tôt."
+    }
+   ]
+  },
+  {
+   "id": "cartes",
+   "subject": "svt",
+   "title": "Cartes et coupes géologiques",
+   "goal": "Dater les couches les unes par rapport aux autres.",
+   "steps": [
+    "Superposition : la couche du dessous est la plus ancienne, si rien n’a été retourné.",
+    "Recoupement : ce qui coupe est plus récent que ce qui est coupé.",
+    "Même fossile stratigraphique : même âge.",
+    "Anticlinal : couches anciennes au cœur. Synclinal : couches récentes au cœur."
+   ],
+   "example": {
+    "question": "Une faille coupe les couches A et B, pas C. Quand a-t-elle eu lieu ?",
+    "steps": [
+     "Après A et B, avant C."
+    ],
+    "answer": "Entre B et C"
+   },
+   "hint": "Demande : qui coupe qui ?",
+   "questions": [
+    {
+     "q": "Au cœur d’un anticlinal érodé, on trouve les couches…",
+     "choices": [
+      "les plus récentes",
+      "sans fossiles",
+      "de basalte",
+      "les plus anciennes"
+     ],
+     "answer": 3,
+     "because": "C’est l’inverse du synclinal."
+    },
+    {
+     "q": "Échelle 1/50 000. 2 cm sur la carte = ?",
+     "choices": [
+      "2 km",
+      "1 km",
+      "10 km",
+      "100 m"
+     ],
+     "answer": 1,
+     "because": "2 × 50 000 = 100 000 cm."
+    },
+    {
+     "q": "Un filon de granite traverse des calcaires. Le granite est…",
+     "choices": [
+      "plus ancien",
+      "du même âge",
+      "impossible à comparer",
+      "plus récent"
+     ],
+     "answer": 3,
+     "because": "Principe de recoupement."
+    },
+    {
+     "q": "Le potentiel pétrolier du Congo se trouve surtout dans…",
+     "choices": [
+      "les granites du Chaillu",
+      "le bassin sédimentaire côtier",
+      "les volcans actifs",
+      "les glaciers"
+     ],
+     "answer": 1,
+     "because": "Le pétrole se forme dans des roches sédimentaires."
+    }
+   ]
+  },
+  {
+   "id": "mitose-meiose",
+   "subject": "svt",
+   "title": "Mitose et méiose",
+   "goal": "Comparer les deux divisions.",
+   "steps": [
+    "Mitose : 1 cellule à 2n donne 2 cellules à 2n identiques.",
+    "Méiose : 1 cellule à 2n donne 4 cellules à n.",
+    "Ordre des phases : prophase, métaphase, anaphase, télophase.",
+    "Le brassage de la méiose crée des gamètes différents."
+   ],
+   "example": {
+    "question": "Une cellule humaine a 46 chromosomes. Combien dans un spermatozoïde ?",
+    "steps": [
+     "Méiose : on divise par 2."
+    ],
+    "answer": "23"
+   },
+   "hint": "Corps entier : mitose. Gamètes : méiose.",
+   "questions": [
+    {
+     "q": "2n = 8. Combien de sortes de gamètes par le seul brassage interchromosomique ?",
+     "choices": [
+      "16",
+      "8",
+      "4",
+      "64"
+     ],
+     "answer": 0,
+     "because": "2ⁿ avec n = 4."
+    },
+    {
+     "q": "Les chromosomes s’alignent à l’équateur pendant…",
+     "choices": [
+      "la prophase",
+      "l’anaphase",
+      "la métaphase",
+      "l’interphase"
+     ],
+     "answer": 2,
+     "because": "C’est là qu’on fait le caryotype."
+    },
+    {
+     "q": "L’ADN est copié pendant…",
+     "choices": [
+      "la phase S de l’interphase",
+      "la télophase",
+      "la méiose II",
+      "l’anaphase"
+     ],
+     "answer": 0,
+     "because": "S comme synthèse."
+    },
+    {
+     "q": "Le crossing-over a lieu en…",
+     "choices": [
+      "métaphase II",
+      "télophase I",
+      "prophase I",
+      "anaphase II"
+     ],
+     "answer": 2,
+     "because": "Les chromosomes homologues sont appariés."
+    }
+   ]
+  },
+  {
+   "id": "proteines",
+   "subject": "svt",
+   "title": "La synthèse des protéines",
+   "goal": "Passer de l’ADN à la protéine.",
+   "steps": [
+    "Transcription, dans le noyau : ADN → ARN messager (T devient U).",
+    "Traduction, dans le cytoplasme : les ribosomes lisent l’ARNm.",
+    "Un codon = 3 nucléotides = 1 acide aminé.",
+    "AUG démarre. UAA, UAG, UGA arrêtent."
+   ],
+   "example": {
+    "question": "Brin transcrit : TAC. Codon de l’ARNm ?",
+    "steps": [
+     "T → A, A → U, C → G."
+    ],
+    "answer": "AUG"
+   },
+   "hint": "Transcrire, puis traduire.",
+   "questions": [
+    {
+     "q": "Brin transcrit CGA. ARNm ?",
+     "choices": [
+      "GCT",
+      "GCU",
+      "CGA",
+      "CGU"
+     ],
+     "answer": 1,
+     "because": "C → G, G → C, A → U."
+    },
+    {
+     "q": "Un ARNm a 303 nucléotides codants, stop compris. Combien d’acides aminés ?",
+     "choices": [
+      "101",
+      "303",
+      "909",
+      "100"
+     ],
+     "answer": 3,
+     "because": "101 codons, moins le stop."
+    },
+    {
+     "q": "Qui apporte les acides aminés au ribosome ?",
+     "choices": [
+      "l’ADN",
+      "l’ARN de transfert",
+      "le noyau",
+      "la membrane"
+     ],
+     "answer": 1,
+     "because": "Il porte l’anticodon."
+    },
+    {
+     "q": "Une mutation change un codon, mais la protéine reste la même. Pourquoi ?",
+     "choices": [
+      "l’ADN ne sert à rien",
+      "le ribosome corrige toujours",
+      "l’ARN est circulaire",
+      "plusieurs codons donnent le même acide aminé"
+     ],
+     "answer": 3,
+     "because": "Le code génétique est redondant."
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "subject": "svt",
+   "title": "Reproduction humaine et hormones",
+   "goal": "Expliquer le contrôle du cycle.",
+   "steps": [
+    "L’hypothalamus libère la GnRH, l’hypophyse FSH et LH.",
+    "Le follicule produit des œstrogènes. Le corps jaune produit surtout la progestérone.",
+    "Le pic de LH déclenche l’ovulation.",
+    "La pilule combinée bloque l’ovulation. Le préservatif protège aussi des IST et du VIH."
+   ],
+   "example": {
+    "question": "Que se passe-t-il si la progestérone chute ?",
+    "steps": [
+     "La muqueuse utérine n’est plus maintenue."
+    ],
+    "answer": "Les règles arrivent"
+   },
+   "hint": "Du cerveau vers l’ovaire, puis vers l’utérus.",
+   "questions": [
+    {
+     "q": "L’hormone recherchée par le test de grossesse est…",
+     "choices": [
+      "FSH",
+      "l’insuline",
+      "hCG",
+      "l’adrénaline"
+     ],
+     "answer": 2,
+     "because": "Elle est produite par l’embryon après la nidation."
+    },
+    {
+     "q": "Le corps jaune produit surtout…",
+     "choices": [
+      "la progestérone",
+      "la FSH",
+      "la testostérone",
+      "la GnRH"
+     ],
+     "answer": 0,
+     "because": "Elle prépare l’utérus."
+    },
+    {
+     "q": "Quel moyen protège à la fois d’une grossesse et des IST ?",
+     "choices": [
+      "la pilule",
+      "le calcul des jours",
+      "le préservatif",
+      "l’implant"
+     ],
+     "answer": 2,
+     "because": "Les autres ne bloquent pas les microbes."
+    },
+    {
+     "q": "Les cellules de Leydig produisent…",
+     "choices": [
+      "la testostérone",
+      "les spermatozoïdes",
+      "la LH",
+      "l’ovule"
+     ],
+     "answer": 0,
+     "because": "Elles sont dans les testicules, entre les tubes."
+    }
+   ]
+  },
+  {
+   "id": "plantes",
+   "subject": "svt",
+   "title": "Reproduction des plantes à fleurs",
+   "goal": "Suivre la double fécondation.",
+   "steps": [
+    "Le pollen est produit par l’étamine. L’ovule est dans l’ovaire du pistil.",
+    "Le tube pollinique apporte deux gamètes mâles.",
+    "L’un féconde l’oosphère : embryon 2n. L’autre les deux noyaux polaires : albumen 3n.",
+    "Après la fécondation, l’ovule devient graine et l’ovaire devient fruit."
+   ],
+   "example": {
+    "question": "Que devient l’ovaire après la fécondation ?",
+    "steps": [
+     "L’ovule devient la graine."
+    ],
+    "answer": "Le fruit"
+   },
+   "hint": "Ovule → graine, ovaire → fruit.",
+   "questions": [
+    {
+     "q": "L’albumen a pour formule chromosomique…",
+     "choices": [
+      "2n",
+      "n",
+      "4n",
+      "3n"
+     ],
+     "answer": 3,
+     "because": "n + n + n."
+    },
+    {
+     "q": "Le transport du pollen vers le stigmate s’appelle…",
+     "choices": [
+      "la germination",
+      "la pollinisation",
+      "la méiose",
+      "la nidation"
+     ],
+     "answer": 1,
+     "because": "Le vent ou les insectes le font."
+    },
+    {
+     "q": "Le bouturage du manioc est une reproduction…",
+     "choices": [
+      "sexuée",
+      "par graines",
+      "par spores",
+      "asexuée"
+     ],
+     "answer": 3,
+     "because": "Les nouvelles plantes sont des clones."
+    },
+    {
+     "q": "Un grain de pollen contient…",
+     "choices": [
+      "un embryon",
+      "une cellule végétative et une cellule reproductrice",
+      "un albumen",
+      "une graine"
+     ],
+     "answer": 1,
+     "because": "La cellule reproductrice donnera deux gamètes."
+    }
+   ]
+  },
+  {
+   "id": "neurone",
+   "subject": "svt",
+   "title": "Neurone, synapse et muscle",
+   "goal": "Suivre le message nerveux.",
+   "steps": [
+    "Au repos, l’intérieur est négatif : environ −70 mV.",
+    "Potentiel d’action : entrée de Na⁺, puis sortie de K⁺.",
+    "Le potentiel d’action suit la loi du tout ou rien.",
+    "À la synapse, un neurotransmetteur passe. Au muscle, c’est l’acétylcholine."
+   ],
+   "example": {
+    "question": "Une fibre mesure 0,6 m. Le message met 0,01 s. Vitesse ?",
+    "steps": [
+     "0,6 ÷ 0,01."
+    ],
+    "answer": "60 m/s"
+   },
+   "hint": "Électrique dans la fibre, chimique à la synapse.",
+   "questions": [
+    {
+     "q": "Pendant la dépolarisation, quel ion entre ?",
+     "choices": [
+      "Na⁺",
+      "K⁺",
+      "Cl⁻",
+      "Ca²⁺ seulement"
+     ],
+     "answer": 0,
+     "because": "Les canaux à sodium s’ouvrent."
+    },
+    {
+     "q": "Une fibre nerveuse unique, stimulée plus fort que le seuil, donne…",
+     "choices": [
+      "une amplitude plus grande",
+      "aucune réponse",
+      "la même amplitude",
+      "une amplitude nulle"
+     ],
+     "answer": 2,
+     "because": "C’est la loi du tout ou rien."
+    },
+    {
+     "q": "Quel ion déclenche la contraction dans la fibre musculaire ?",
+     "choices": [
+      "Ca²⁺",
+      "Na⁺",
+      "Fe²⁺",
+      "I⁻"
+     ],
+     "answer": 0,
+     "because": "Il est libéré par le réticulum."
+    },
+    {
+     "q": "Le nerf parasympathique (nerf X) agit sur le cœur en…",
+     "choices": [
+      "l’accélérant",
+      "le stoppant toujours",
+      "le ralentissant",
+      "le grossissant"
+     ],
+     "answer": 2,
+     "because": "Le sympathique accélère."
+    }
+   ]
+  },
+  {
+   "id": "genetique",
+   "subject": "svt",
+   "title": "Génétique mendélienne",
+   "goal": "Interpréter un croisement.",
+   "steps": [
+    "Parents purs différents : F1 homogène (hors gènes liés au sexe).",
+    "F1 × F1, un gène : 3/4 et 1/4 si dominance.",
+    "Test-cross : on croise avec un double récessif.",
+    "Deux gènes indépendants, F2 : 9/16, 3/16, 3/16, 1/16. Test-cross : 4 × 25 %."
+   ],
+   "example": {
+    "question": "Test-cross : 45 %, 45 %, 5 %, 5 %. Que conclure ?",
+    "steps": [
+     "Ce n’est pas 4 × 25 %.",
+     "Recombinés : 10 %."
+    ],
+    "answer": "Gènes liés, à 10 cM"
+   },
+   "hint": "Combien de gènes ? Les proportions sont-elles égales ?",
+   "questions": [
+    {
+     "q": "Aa × Aa. Probabilité d’un enfant aa ?",
+     "choices": [
+      "50 %",
+      "25 %",
+      "75 %",
+      "0 %"
+     ],
+     "answer": 1,
+     "because": "Un cas sur quatre."
+    },
+    {
+     "q": "Aa × aa. Proportion de [a] ?",
+     "choices": [
+      "25 %",
+      "75 %",
+      "100 %",
+      "50 %"
+     ],
+     "answer": 3,
+     "because": "Aa et aa à parts égales."
+    },
+    {
+     "q": "Test-cross : 4 phénotypes à 25 %. Les gènes sont…",
+     "choices": [
+      "liés",
+      "indépendants",
+      "absents",
+      "sur le même locus"
+     ],
+     "answer": 1,
+     "because": "Le brassage interchromosomique est complet."
+    },
+    {
+     "q": "En F2, sur 320 plantes AaBb × AaBb (gènes indépendants), combien de doubles récessifs attendus ?",
+     "choices": [
+      "80",
+      "180",
+      "60",
+      "20"
+     ],
+     "answer": 3,
+     "because": "320 ÷ 16."
+    },
+    {
+     "q": "Une mère porteuse d’une maladie récessive liée à X, père sain. Risque pour chaque garçon ?",
+     "choices": [
+      "25 %",
+      "50 %",
+      "100 %",
+      "0 %"
+     ],
+     "answer": 1,
+     "because": "Il reçoit l’un des deux X de sa mère."
+    }
+   ]
+  },
+  {
+   "id": "immunologie",
+   "subject": "svt",
+   "title": "Immunologie",
+   "goal": "Distinguer les deux réponses immunitaires.",
+   "steps": [
+    "Réponse innée : rapide, la même pour tous les microbes (phagocytose).",
+    "Réponse humorale : lymphocytes B → plasmocytes → anticorps.",
+    "Réponse cellulaire : lymphocytes T cytotoxiques contre les cellules infectées.",
+    "Les T4 (auxiliaires) aident les deux. Le VIH les détruit."
+   ],
+   "example": {
+    "question": "Pourquoi le sida ouvre-t-il la porte à d’autres maladies ?",
+    "steps": [
+     "Les T4 disparaissent.",
+     "Les autres défenses ne sont plus aidées."
+    ],
+    "answer": "La défense entière est affaiblie"
+   },
+   "hint": "Anticorps dans le sang, ou cellules tueuses ?",
+   "questions": [
+    {
+     "q": "Les anticorps sont produits par…",
+     "choices": [
+      "les hématies",
+      "les macrophages",
+      "les plasmocytes",
+      "les T4"
+     ],
+     "answer": 2,
+     "because": "Ce sont des lymphocytes B transformés."
+    },
+    {
+     "q": "Une cellule infectée par un virus est détruite par…",
+     "choices": [
+      "un lymphocyte T cytotoxique",
+      "une plaquette",
+      "un neurone",
+      "une hématie"
+     ],
+     "answer": 0,
+     "because": "C’est la réponse cellulaire."
+    },
+    {
+     "q": "La deuxième réponse à un même antigène est…",
+     "choices": [
+      "plus lente",
+      "absente",
+      "plus rapide et plus forte",
+      "identique"
+     ],
+     "answer": 2,
+     "because": "Les cellules mémoire sont prêtes."
+    },
+    {
+     "q": "Un test VIH par anticorps est négatif 5 jours après un risque. Il faut…",
+     "choices": [
+      "refaire un test plus tard et consulter",
+      "conclure qu’il n’y a rien",
+      "arrêter tout suivi",
+      "prendre un antibiotique"
+     ],
+     "answer": 0,
+     "because": "Les anticorps apparaissent après quelques semaines. Un traitement d’urgence existe si on consulte très vite."
+    }
+   ]
+  },
+  {
+   "id": "ecologie",
+   "subject": "svt",
+   "title": "Écologie et ressources du Congo",
+   "goal": "Lire une pyramide et protéger la forêt.",
+   "steps": [
+    "Écosystème = milieu de vie + êtres vivants.",
+    "À chaque niveau, environ 10 % seulement de l’énergie passe au suivant.",
+    "Les décomposeurs rendent les minéraux au sol.",
+    "Le bassin du Congo stocke beaucoup de carbone, dans ses forêts et ses tourbières."
+   ],
+   "example": {
+    "question": "Les plantes stockent 10 000 kJ. Combien pour l’herbivore (10 %) ?",
+    "steps": [
+     "10 000 × 0,1."
+    ],
+    "answer": "1 000 kJ"
+   },
+   "hint": "Divise par 10 à chaque niveau.",
+   "questions": [
+    {
+     "q": "Même chaîne (10 000 kJ dans les plantes). Combien pour le carnivore qui mange l’herbivore ?",
+     "choices": [
+      "1 000 kJ",
+      "10 kJ",
+      "9 000 kJ",
+      "100 kJ"
+     ],
+     "answer": 3,
+     "because": "Deux niveaux : 10 000 ÷ 100."
+    },
+    {
+     "q": "Les champignons du sol sont surtout des…",
+     "choices": [
+      "producteurs",
+      "décomposeurs",
+      "prédateurs",
+      "herbivores"
+     ],
+     "answer": 1,
+     "because": "Ils transforment la matière morte."
+    },
+    {
+     "q": "Brûler la tourbe du bassin du Congo libérerait surtout…",
+     "choices": [
+      "du dioxygène",
+      "de l’hélium",
+      "de l’ozone",
+      "du dioxyde de carbone"
+     ],
+     "answer": 3,
+     "because": "Le carbone stocké part dans l’air."
+    },
+    {
+     "q": "Un parc national sert d’abord à…",
+     "choices": [
+      "extraire du pétrole",
+      "protéger les espèces et leur milieu",
+      "couper le bois",
+      "chasser"
+     ],
+     "answer": 1,
+     "because": "Par exemple Odzala-Kokoua et Nouabalé-Ndoki."
+    }
+   ]
+  }
+ ]
+}

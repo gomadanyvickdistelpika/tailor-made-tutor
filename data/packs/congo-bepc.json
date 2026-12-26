@@ -1,0 +1,3337 @@
+{
+ "format": "tailor-made-tutor/pack@1",
+ "id": "congo-bepc",
+ "name": "3e, préparation au BEPC, Congo-Brazzaville",
+ "language": "fr",
+ "ages": [
+  14,
+  17
+ ],
+ "author": "Tailor-Made Tutor",
+ "licence": "MIT",
+ "about": "Leçons et questions originales. Les maths suivent le guide INRAP du collège (2018). La physique-chimie et la SVT suivent les thèmes des sujets de BEPC passés, car nous n’avons pas trouvé la liste officielle. Aucun professeur ne les a encore relues.",
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Mathématiques",
+   "icon": "📐"
+  },
+  {
+   "id": "physique",
+   "name": "Physique-chimie",
+   "icon": "⚗️"
+  },
+  {
+   "id": "svt",
+   "name": "SVT",
+   "icon": "🧬"
+  },
+  {
+   "id": "francais",
+   "name": "Français",
+   "icon": "✍️"
+  },
+  {
+   "id": "geo",
+   "name": "Géographie",
+   "icon": "🌍"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "log-proprietes",
+   "subject": "maths",
+   "title": "Le logarithme décimal",
+   "goal": "Utiliser les propriétés de log.",
+   "steps": [
+    "log 10 = 1, log 1 = 0 et log 10ⁿ = n.",
+    "log (a × b) = log a + log b.",
+    "log (a ÷ b) = log a − log b et log aⁿ = n log a.",
+    "Le cologarithme est l’opposé : colog a = − log a."
+   ],
+   "example": {
+    "question": "On donne log 2 ≈ 0,301. Calcule log 20.",
+    "steps": [
+     "20 = 2 × 10.",
+     "log 20 = log 2 + log 10 = 0,301 + 1."
+    ],
+    "answer": "1,301"
+   },
+   "hint": "Écris le nombre avec 2, 3 et des puissances de 10.",
+   "questions": [
+    {
+     "q": "On donne log 2 ≈ 0,301. Combien vaut log 8 ?",
+     "choices": [
+      "0,903",
+      "2,408",
+      "1,301",
+      "0,602"
+     ],
+     "answer": 0,
+     "because": "8 = 2³, donc log 8 = 3 × 0,301."
+    },
+    {
+     "q": "On donne log 2 ≈ 0,301 et log 3 ≈ 0,477. Combien vaut log 6 ?",
+     "choices": [
+      "0,144",
+      "0,176",
+      "0,778",
+      "1,778"
+     ],
+     "answer": 2,
+     "because": "log 6 = log 2 + log 3."
+    },
+    {
+     "q": "On donne log 2 ≈ 0,301. Combien vaut log 5 ?",
+     "choices": [
+      "0,699",
+      "0,602",
+      "1,301",
+      "0,199"
+     ],
+     "answer": 0,
+     "because": "5 = 10 ÷ 2, donc log 5 = 1 − 0,301."
+    },
+    {
+     "q": "Combien vaut colog 100 ?",
+     "choices": [
+      "2",
+      "0,01",
+      "−2",
+      "100"
+     ],
+     "answer": 2,
+     "because": "colog 100 = − log 100 = −2."
+    },
+    {
+     "q": "Que vaut log 1 ?",
+     "choices": [
+      "0",
+      "1",
+      "10",
+      "−1"
+     ],
+     "answer": 0,
+     "because": "1 = 10⁰, donc log 1 = 0."
+    }
+   ]
+  },
+  {
+   "id": "caracteristique",
+   "subject": "maths",
+   "title": "Caractéristique et mantisse",
+   "goal": "Séparer les deux parties d’un logarithme.",
+   "steps": [
+    "log x = caractéristique + mantisse.",
+    "La caractéristique est un entier. La mantisse est entre 0 et 1.",
+    "Si x ≥ 1 : caractéristique = nombre de chiffres avant la virgule − 1.",
+    "Si x < 1 : compte les zéros avant le premier chiffre non nul, et mets le signe moins."
+   ],
+   "example": {
+    "question": "On donne log 3 ≈ 0,477. Donne la caractéristique et la mantisse de log 300.",
+    "steps": [
+     "300 a 3 chiffres : caractéristique 2.",
+     "La mantisse est celle de 3 : 0,477."
+    ],
+    "answer": "2 et 0,477"
+   },
+   "hint": "La mantisse ne change pas quand on multiplie par 10.",
+   "questions": [
+    {
+     "q": "Quelle est la caractéristique de log 4 527 ?",
+     "choices": [
+      "4",
+      "3",
+      "5",
+      "0"
+     ],
+     "answer": 1,
+     "because": "4 chiffres, donc 4 − 1 = 3."
+    },
+    {
+     "q": "Quelle est la caractéristique de log 0,02 ?",
+     "choices": [
+      "−1",
+      "2",
+      "0",
+      "−2"
+     ],
+     "answer": 3,
+     "because": "0,02 = 2 × 10⁻²."
+    },
+    {
+     "q": "log 7 ≈ 0,845. Quelle est la mantisse de log 700 ?",
+     "choices": [
+      "2,845",
+      "0,845",
+      "2",
+      "84,5"
+     ],
+     "answer": 1,
+     "because": "La mantisse ne dépend pas des puissances de 10."
+    },
+    {
+     "q": "log 3 ≈ 0,477. Combien vaut log 0,3 ?",
+     "choices": [
+      "−0,477",
+      "0,047",
+      "−1,477",
+      "−0,523"
+     ],
+     "answer": 3,
+     "because": "log 0,3 = 0,477 − 1."
+    }
+   ]
+  },
+  {
+   "id": "radicaux",
+   "subject": "maths",
+   "title": "Calculer avec les radicaux",
+   "goal": "Simplifier des sommes et rendre un dénominateur rationnel.",
+   "steps": [
+    "√(a × b) = √a × √b, si a et b sont positifs.",
+    "On ajoute seulement des radicaux identiques : 2√3 + 5√3 = 7√3.",
+    "Pour 1/√a, multiplie en haut et en bas par √a.",
+    "Pour 1/(√a + b), multiplie par l’expression conjuguée √a − b."
+   ],
+   "example": {
+    "question": "Rends rationnel le dénominateur de 6/√3.",
+    "steps": [
+     "Je multiplie en haut et en bas par √3.",
+     "6√3/3."
+    ],
+    "answer": "2√3"
+   },
+   "hint": "Cherche les carrés parfaits : 4, 9, 16, 25, 36…",
+   "questions": [
+    {
+     "q": "√12 + √27 = ?",
+     "choices": [
+      "√39",
+      "13√3",
+      "5√3",
+      "6√3"
+     ],
+     "answer": 2,
+     "because": "√12 = 2√3 et √27 = 3√3."
+    },
+    {
+     "q": "(√5 + 2)(√5 − 2) = ?",
+     "choices": [
+      "1",
+      "3",
+      "9",
+      "21"
+     ],
+     "answer": 0,
+     "because": "C’est a² − b² : 5 − 4 = 1."
+    },
+    {
+     "q": "1/(√2 − 1) est égal à…",
+     "choices": [
+      "√2 − 1",
+      "1 − √2",
+      "√2 + 1",
+      "√2/2"
+     ],
+     "answer": 2,
+     "because": "On multiplie par √2 + 1. En bas : 2 − 1 = 1."
+    },
+    {
+     "q": "(3√2)² = ?",
+     "choices": [
+      "18",
+      "6",
+      "12",
+      "36"
+     ],
+     "answer": 0,
+     "because": "9 × 2 = 18."
+    },
+    {
+     "q": "√((−5)²) = ?",
+     "choices": [
+      "−5",
+      "25",
+      "5",
+      "impossible"
+     ],
+     "answer": 2,
+     "because": "(−5)² = 25 et √25 = 5. C’est la valeur absolue."
+    }
+   ]
+  },
+  {
+   "id": "factoriser",
+   "subject": "maths",
+   "title": "Développer et factoriser",
+   "goal": "Utiliser les identités remarquables.",
+   "steps": [
+    "(a + b)² = a² + 2ab + b².",
+    "(a − b)² = a² − 2ab + b².",
+    "(a + b)(a − b) = a² − b².",
+    "Factoriser, c’est écrire un produit."
+   ],
+   "example": {
+    "question": "Factorise x² − 9.",
+    "steps": [
+     "9 = 3².",
+     "C’est a² − b² avec a = x et b = 3."
+    ],
+    "answer": "(x + 3)(x − 3)"
+   },
+   "hint": "Cherche un facteur commun, ou une identité remarquable.",
+   "questions": [
+    {
+     "q": "Développe (x + 5)².",
+     "choices": [
+      "x² + 25",
+      "x² + 5x + 25",
+      "2x + 10",
+      "x² + 10x + 25"
+     ],
+     "answer": 3,
+     "because": "Le double produit est 2 × x × 5 = 10x."
+    },
+    {
+     "q": "Factorise 4x² − 25.",
+     "choices": [
+      "(2x − 5)²",
+      "(2x + 5)(2x − 5)",
+      "(4x + 5)(x − 5)",
+      "4(x − 25)"
+     ],
+     "answer": 1,
+     "because": "4x² = (2x)² et 25 = 5²."
+    },
+    {
+     "q": "Factorise x² − 6x + 9.",
+     "choices": [
+      "(x + 3)²",
+      "(x − 3)(x + 3)",
+      "x(x − 6)",
+      "(x − 3)²"
+     ],
+     "answer": 3,
+     "because": "Le double produit est −2 × x × 3."
+    },
+    {
+     "q": "Factorise (x − 1)(x + 2) + 3(x − 1).",
+     "choices": [
+      "(x − 1)(x + 6)",
+      "(x − 1)(x + 5)",
+      "3(x − 1)(x + 2)",
+      "(x + 1)(x + 5)"
+     ],
+     "answer": 1,
+     "because": "Le facteur commun est x − 1. Il reste x + 2 + 3."
+    }
+   ]
+  },
+  {
+   "id": "fractions-rationnelles",
+   "subject": "maths",
+   "title": "Fractions rationnelles",
+   "goal": "Trouver l’ensemble de définition et simplifier.",
+   "steps": [
+    "On ne divise jamais par zéro.",
+    "Cherche les valeurs de x qui annulent le dénominateur et enlève-les.",
+    "Factorise en haut et en bas, puis simplifie."
+   ],
+   "example": {
+    "question": "Pour quelle valeur de x la fraction (x + 1)/(x − 4) n’existe-t-elle pas ?",
+    "steps": [
+     "Le dénominateur est nul si x − 4 = 0."
+    ],
+    "answer": "x = 4"
+   },
+   "hint": "Occupe-toi du dénominateur d’abord.",
+   "questions": [
+    {
+     "q": "Quelles valeurs faut-il enlever pour (x + 1)/(x² − 4) ?",
+     "choices": [
+      "2 et −2",
+      "−1",
+      "4",
+      "seulement 2"
+     ],
+     "answer": 0,
+     "because": "x² − 4 = (x + 2)(x − 2)."
+    },
+    {
+     "q": "Simplifie (x² − 9)/(x + 3), avec x différent de −3.",
+     "choices": [
+      "x + 3",
+      "x − 9",
+      "x − 3",
+      "x² − 3"
+     ],
+     "answer": 2,
+     "because": "x² − 9 = (x + 3)(x − 3)."
+    },
+    {
+     "q": "Combien vaut (x + 2)/(x − 1) pour x = 3 ?",
+     "choices": [
+      "5/2",
+      "5",
+      "2/5",
+      "1"
+     ],
+     "answer": 0,
+     "because": "(3 + 2)/(3 − 1) = 5/2."
+    },
+    {
+     "q": "Pour quel x la fraction (x − 5)/(x + 1) est-elle égale à 0 ?",
+     "choices": [
+      "−1",
+      "0",
+      "5",
+      "−5"
+     ],
+     "answer": 2,
+     "because": "Le numérateur doit être nul, et 5 est autorisé."
+    }
+   ]
+  },
+  {
+   "id": "inequations",
+   "subject": "maths",
+   "title": "Équations et inéquations",
+   "goal": "Résoudre une inéquation du premier degré.",
+   "steps": [
+    "Mets les x d’un côté et les nombres de l’autre.",
+    "Si tu divises par un nombre négatif, le sens change.",
+    "|x| = 3 veut dire x = 3 ou x = −3."
+   ],
+   "example": {
+    "question": "Résous −2x < 6.",
+    "steps": [
+     "Je divise par −2 et je change le sens."
+    ],
+    "answer": "x > −3"
+   },
+   "hint": "Attention au signe quand tu divises.",
+   "questions": [
+    {
+     "q": "Résous 3x − 5 > 7.",
+     "choices": [
+      "x < 4",
+      "x > 4",
+      "x > 2/3",
+      "x > 12"
+     ],
+     "answer": 1,
+     "because": "3x > 12, donc x > 4."
+    },
+    {
+     "q": "Résous 4 − x ≥ 1.",
+     "choices": [
+      "x ≥ 3",
+      "x ≤ −3",
+      "x ≥ 5",
+      "x ≤ 3"
+     ],
+     "answer": 3,
+     "because": "−x ≥ −3, donc x ≤ 3."
+    },
+    {
+     "q": "Quelles sont les solutions de |x − 2| = 5 ?",
+     "choices": [
+      "7",
+      "7 et −3",
+      "3 et −7",
+      "5 et −5"
+     ],
+     "answer": 1,
+     "because": "x − 2 = 5 ou x − 2 = −5."
+    },
+    {
+     "q": "Résous (x − 1)(x + 4) = 0.",
+     "choices": [
+      "−1 et 4",
+      "0",
+      "1 et 4",
+      "1 et −4"
+     ],
+     "answer": 3,
+     "because": "Un produit est nul si l’un des facteurs est nul."
+    }
+   ]
+  },
+  {
+   "id": "barycentre",
+   "subject": "maths",
+   "title": "Barycentre de deux points",
+   "goal": "Placer le barycentre.",
+   "steps": [
+    "G est le barycentre de (A, a) et (B, b) si aGA + bGB = 0 (en vecteurs), avec a + b non nul.",
+    "Alors AG = b/(a + b) × AB (en vecteurs).",
+    "Si a = b, G est le milieu."
+   ],
+   "example": {
+    "question": "G est le barycentre de (A, 1) et (B, 3). Où est G ?",
+    "steps": [
+     "a + b = 4.",
+     "AG = 3/4 AB."
+    ],
+    "answer": "Aux trois quarts de [AB] en partant de A"
+   },
+   "hint": "G est plus près du point qui a le plus grand coefficient.",
+   "questions": [
+    {
+     "q": "G est le barycentre de (A, 2) et (B, 1). Alors le vecteur AG = ?",
+     "choices": [
+      "2/3 AB",
+      "1/2 AB",
+      "1/3 AB",
+      "3 AB"
+     ],
+     "answer": 2,
+     "because": "AG = b/(a + b) AB = 1/3 AB."
+    },
+    {
+     "q": "G est le barycentre de (A, 5) et (B, 5). G est…",
+     "choices": [
+      "le milieu de [AB]",
+      "le point A",
+      "le point B",
+      "en dehors de [AB]"
+     ],
+     "answer": 0,
+     "because": "Les coefficients sont égaux."
+    },
+    {
+     "q": "Le barycentre de (A, 3) et (B, −3) existe-t-il ?",
+     "choices": [
+      "oui, c’est le milieu",
+      "oui, c’est A",
+      "non, car la somme est nulle",
+      "oui, c’est B"
+     ],
+     "answer": 2,
+     "because": "Il faut a + b différent de 0."
+    },
+    {
+     "q": "A et B sont à 12 cm. G est le barycentre de (A, 1) et (B, 2). AG = ?",
+     "choices": [
+      "8 cm",
+      "4 cm",
+      "6 cm",
+      "24 cm"
+     ],
+     "answer": 0,
+     "because": "AG = 2/3 × 12 = 8 cm."
+    }
+   ]
+  },
+  {
+   "id": "vecteurs-regles",
+   "subject": "maths",
+   "title": "Vecteurs : Chasles et colinéarité",
+   "goal": "Ajouter des vecteurs et tester s’ils ont la même direction.",
+   "steps": [
+    "Relation de Chasles : AB + BC = AC.",
+    "u(x ; y) et v(x′ ; y′) sont colinéaires si xy′ − yx′ = 0.",
+    "Ils sont orthogonaux si xx′ + yy′ = 0 (base orthonormée)."
+   ],
+   "example": {
+    "question": "u(2 ; 3) et v(4 ; 6) sont-ils colinéaires ?",
+    "steps": [
+     "2 × 6 − 3 × 4 = 12 − 12 = 0."
+    ],
+    "answer": "Oui"
+   },
+   "hint": "Colinéaires : produits en croix. Orthogonaux : produit scalaire.",
+   "questions": [
+    {
+     "q": "En vecteurs, AB + BC + CD = ?",
+     "choices": [
+      "AC",
+      "DA",
+      "BD",
+      "AD"
+     ],
+     "answer": 3,
+     "because": "On enchaîne les lettres : de A à D."
+    },
+    {
+     "q": "u(3 ; m) et v(6 ; 10) sont colinéaires. m = ?",
+     "choices": [
+      "20",
+      "5",
+      "−5",
+      "7"
+     ],
+     "answer": 1,
+     "because": "3 × 10 − m × 6 = 0, donc m = 5."
+    },
+    {
+     "q": "u(2 ; 5) et v(−5 ; 2) sont…",
+     "choices": [
+      "colinéaires",
+      "égaux",
+      "opposés",
+      "orthogonaux"
+     ],
+     "answer": 3,
+     "because": "2 × (−5) + 5 × 2 = 0."
+    },
+    {
+     "q": "En vecteurs, AB − AC = ?",
+     "choices": [
+      "BC",
+      "CB",
+      "AB",
+      "CA"
+     ],
+     "answer": 1,
+     "because": "AB − AC = AB + CA = CA + AB = CB."
+    }
+   ]
+  },
+  {
+   "id": "droites",
+   "subject": "maths",
+   "title": "Équation d’une droite",
+   "goal": "Trouver et lire une équation cartésienne.",
+   "steps": [
+    "Une équation cartésienne s’écrit ax + by + c = 0.",
+    "Un point est sur la droite si ses coordonnées vérifient l’équation.",
+    "Avec y = mx + p, m est le coefficient directeur.",
+    "Parallèles : mêmes m. Perpendiculaires : m × m′ = −1."
+   ],
+   "example": {
+    "question": "A(1 ; 2) est-il sur la droite 3x − y − 1 = 0 ?",
+    "steps": [
+     "3 × 1 − 2 − 1 = 0."
+    ],
+    "answer": "Oui"
+   },
+   "hint": "Remplace x et y par les coordonnées du point.",
+   "questions": [
+    {
+     "q": "Quel est le coefficient directeur de la droite passant par A(1 ; 2) et B(3 ; 8) ?",
+     "choices": [
+      "3",
+      "6",
+      "1/3",
+      "2"
+     ],
+     "answer": 0,
+     "because": "(8 − 2) ÷ (3 − 1) = 3."
+    },
+    {
+     "q": "Quel est le coefficient directeur de 2x − y + 5 = 0 ?",
+     "choices": [
+      "−2",
+      "5",
+      "2",
+      "−1"
+     ],
+     "answer": 2,
+     "because": "On écrit y = 2x + 5."
+    },
+    {
+     "q": "Une droite a pour coefficient directeur 2. Une perpendiculaire a pour coefficient…",
+     "choices": [
+      "−1/2",
+      "1/2",
+      "−2",
+      "2"
+     ],
+     "answer": 0,
+     "because": "2 × (−1/2) = −1."
+    },
+    {
+     "q": "Quel point est sur la droite y = −x + 4 ?",
+     "choices": [
+      "(1 ; 5)",
+      "(4 ; 4)",
+      "(1 ; 3)",
+      "(0 ; −4)"
+     ],
+     "answer": 2,
+     "because": "−1 + 4 = 3."
+    }
+   ]
+  },
+  {
+   "id": "trigonometrie",
+   "subject": "maths",
+   "title": "Trigonométrie du triangle rectangle",
+   "goal": "Utiliser cosinus, sinus et tangente.",
+   "steps": [
+    "cos = côté adjacent ÷ hypoténuse.",
+    "sin = côté opposé ÷ hypoténuse.",
+    "tan = côté opposé ÷ côté adjacent.",
+    "cos² a + sin² a = 1."
+   ],
+   "example": {
+    "question": "ABC est rectangle en A, AB = 3, AC = 4, BC = 5. Combien vaut cos B ?",
+    "steps": [
+     "Pour l’angle B, le côté adjacent est AB.",
+     "cos B = 3/5."
+    ],
+    "answer": "0,6"
+   },
+   "hint": "Montre d’abord l’hypoténuse, puis l’angle.",
+   "questions": [
+    {
+     "q": "Même triangle (AB = 3, AC = 4, BC = 5, angle droit en A). sin B = ?",
+     "choices": [
+      "0,6",
+      "0,8",
+      "0,75",
+      "1,25"
+     ],
+     "answer": 1,
+     "because": "Le côté opposé à B est AC : 4/5."
+    },
+    {
+     "q": "cos 60° = ?",
+     "choices": [
+      "0,87",
+      "1",
+      "0",
+      "0,5"
+     ],
+     "answer": 3,
+     "because": "C’est une valeur à connaître : 1/2."
+    },
+    {
+     "q": "cos a = 0,8 et a est aigu. sin a = ?",
+     "choices": [
+      "0,2",
+      "0,6",
+      "0,36",
+      "0,8"
+     ],
+     "answer": 1,
+     "because": "sin² a = 1 − 0,64 = 0,36."
+    },
+    {
+     "q": "tan 45° = ?",
+     "choices": [
+      "0",
+      "0,5",
+      "√3",
+      "1"
+     ],
+     "answer": 3,
+     "because": "Les deux côtés de l’angle droit sont égaux."
+    }
+   ]
+  },
+  {
+   "id": "relations-metriques",
+   "subject": "maths",
+   "title": "Relations métriques du triangle rectangle",
+   "goal": "Utiliser la hauteur issue de l’angle droit.",
+   "steps": [
+    "ABC est rectangle en A et H est le pied de la hauteur issue de A.",
+    "AH² = HB × HC.",
+    "AB² = BH × BC et AC² = CH × CB.",
+    "AB × AC = AH × BC."
+   ],
+   "example": {
+    "question": "HB = 4 et HC = 9. Combien vaut AH ?",
+    "steps": [
+     "AH² = 4 × 9 = 36."
+    ],
+    "answer": "6"
+   },
+   "hint": "Fais un dessin et place H sur l’hypoténuse.",
+   "questions": [
+    {
+     "q": "AB = 6, AC = 8, BC = 10, angle droit en A. AH = ?",
+     "choices": [
+      "5",
+      "48",
+      "4,8",
+      "7"
+     ],
+     "answer": 2,
+     "because": "AH = 6 × 8 ÷ 10."
+    },
+    {
+     "q": "BH = 2 et BC = 8. AB = ?",
+     "choices": [
+      "4",
+      "16",
+      "10",
+      "6"
+     ],
+     "answer": 0,
+     "because": "AB² = 2 × 8 = 16."
+    },
+    {
+     "q": "HB = 3 et HC = 12. AH = ?",
+     "choices": [
+      "36",
+      "15",
+      "6",
+      "7,5"
+     ],
+     "answer": 2,
+     "because": "AH² = 3 × 12 = 36."
+    },
+    {
+     "q": "Quelle formule est juste ?",
+     "choices": [
+      "AH² = HB × HC",
+      "AH² = HB + HC",
+      "AH = AB × AC",
+      "AH² = AB × AC"
+     ],
+     "answer": 0,
+     "because": "La hauteur au carré est le produit des deux morceaux."
+    }
+   ]
+  },
+  {
+   "id": "cercle",
+   "subject": "maths",
+   "title": "Angles et cercle",
+   "goal": "Comparer angle inscrit et angle au centre.",
+   "steps": [
+    "L’angle au centre est le double de l’angle inscrit qui coupe le même arc.",
+    "Deux angles inscrits qui coupent le même arc sont égaux.",
+    "Un angle inscrit dans un demi-cercle est droit."
+   ],
+   "example": {
+    "question": "L’angle au centre vaut 80°. Combien vaut l’angle inscrit sur le même arc ?",
+    "steps": [
+     "Je prends la moitié."
+    ],
+    "answer": "40°"
+   },
+   "hint": "Où est le sommet : au centre, ou sur le cercle ?",
+   "questions": [
+    {
+     "q": "Un angle inscrit vaut 35°. L’angle au centre du même arc vaut…",
+     "choices": [
+      "35°",
+      "17,5°",
+      "145°",
+      "70°"
+     ],
+     "answer": 3,
+     "because": "2 × 35 = 70."
+    },
+    {
+     "q": "[AB] est un diamètre et M est sur le cercle. L’angle AMB vaut…",
+     "choices": [
+      "60°",
+      "90°",
+      "180°",
+      "45°"
+     ],
+     "answer": 1,
+     "because": "C’est un angle inscrit dans un demi-cercle."
+    },
+    {
+     "q": "La tangente en A et le rayon [OA] sont…",
+     "choices": [
+      "parallèles",
+      "confondus",
+      "égaux",
+      "perpendiculaires"
+     ],
+     "answer": 3,
+     "because": "C’est la propriété de la tangente."
+    }
+   ]
+  },
+  {
+   "id": "transformations",
+   "subject": "maths",
+   "title": "Transformations du plan",
+   "goal": "Reconnaître une transformation et son effet.",
+   "steps": [
+    "Translation, rotation et symétrie gardent les longueurs.",
+    "Une homothétie de rapport k multiplie les longueurs par |k| et les aires par k².",
+    "Deux symétries centrales à la suite donnent une translation.",
+    "Deux symétries axiales d’axes sécants donnent une rotation."
+   ],
+   "example": {
+    "question": "Un segment de 4 cm subit une homothétie de rapport 3. Quelle est sa nouvelle longueur ?",
+    "steps": [
+     "4 × 3 = 12."
+    ],
+    "answer": "12 cm"
+   },
+   "hint": "Est-ce que la taille change ?",
+   "questions": [
+    {
+     "q": "Une aire de 5 cm² subit une homothétie de rapport 2. Nouvelle aire ?",
+     "choices": [
+      "20 cm²",
+      "10 cm²",
+      "25 cm²",
+      "7 cm²"
+     ],
+     "answer": 0,
+     "because": "5 × 2² = 20."
+    },
+    {
+     "q": "Quelle transformation peut changer les longueurs ?",
+     "choices": [
+      "la rotation",
+      "la translation",
+      "l’homothétie",
+      "la symétrie centrale"
+     ],
+     "answer": 2,
+     "because": "Les trois autres sont des isométries."
+    },
+    {
+     "q": "Deux symétries axiales d’axes parallèles donnent…",
+     "choices": [
+      "une translation",
+      "une rotation",
+      "une homothétie de rapport 2",
+      "une symétrie centrale"
+     ],
+     "answer": 0,
+     "because": "La translation est perpendiculaire aux axes."
+    },
+    {
+     "q": "Une homothétie de rapport −1 est…",
+     "choices": [
+      "une translation",
+      "l’identité",
+      "une symétrie centrale",
+      "une symétrie axiale"
+     ],
+     "answer": 2,
+     "because": "Chaque point passe de l’autre côté du centre, à la même distance."
+    }
+   ]
+  },
+  {
+   "id": "statistiques",
+   "subject": "maths",
+   "title": "Statistique",
+   "goal": "Calculer une moyenne pondérée et lire un effectif.",
+   "steps": [
+    "Effectif : combien de fois. Fréquence : effectif ÷ total.",
+    "Mode : la valeur la plus fréquente.",
+    "Médiane : la valeur du milieu, une fois rangé.",
+    "Moyenne pondérée : somme des (valeur × coefficient) ÷ somme des coefficients."
+   ],
+   "example": {
+    "question": "Notes : 12 (coef 4) et 9 (coef 2). Moyenne ?",
+    "steps": [
+     "12 × 4 + 9 × 2 = 66.",
+     "66 ÷ 6 = 11."
+    ],
+    "answer": "11"
+   },
+   "hint": "Multiplie d’abord chaque note par son coefficient.",
+   "questions": [
+    {
+     "q": "Notes : 10 (coef 4), 14 (coef 2), 8 (coef 2). Moyenne ?",
+     "choices": [
+      "10,67",
+      "10,5",
+      "32",
+      "11"
+     ],
+     "answer": 1,
+     "because": "40 + 28 + 16 = 84, et 84 ÷ 8 = 10,5."
+    },
+    {
+     "q": "Dans 3, 5, 5, 7, 12, quel est le mode ?",
+     "choices": [
+      "12",
+      "3",
+      "32",
+      "5"
+     ],
+     "answer": 3,
+     "because": "5 apparaît deux fois."
+    },
+    {
+     "q": "Quelle est la médiane de 4, 9, 2, 7, 11 ?",
+     "choices": [
+      "2",
+      "7",
+      "9",
+      "6,6"
+     ],
+     "answer": 1,
+     "because": "Rangé : 2, 4, 7, 9, 11."
+    },
+    {
+     "q": "Dans une classe de 40, 10 élèves viennent à vélo. Dans un diagramme circulaire, quel angle ?",
+     "choices": [
+      "25°",
+      "100°",
+      "36°",
+      "90°"
+     ],
+     "answer": 3,
+     "because": "10/40 × 360 = 90."
+    }
+   ]
+  },
+  {
+   "id": "lentilles",
+   "subject": "physique",
+   "title": "Les lentilles convergentes",
+   "goal": "Décrire l’image donnée par une lentille.",
+   "steps": [
+    "Une lentille convergente a des bords minces.",
+    "Les rayons parallèles à l’axe passent par le foyer image F′.",
+    "Un rayon qui passe par le centre optique O ne change pas de direction.",
+    "Vergence : C = 1/f, avec f en mètres. Unité : la dioptrie (δ)."
+   ],
+   "example": {
+    "question": "f = 20 cm. Quelle est la vergence ?",
+    "steps": [
+     "20 cm = 0,20 m.",
+     "C = 1 ÷ 0,20."
+    ],
+    "answer": "5 δ"
+   },
+   "hint": "Mets toujours la distance focale en mètres.",
+   "questions": [
+    {
+     "q": "Une lentille à bords minces est…",
+     "choices": [
+      "divergente",
+      "un miroir",
+      "convergente",
+      "opaque"
+     ],
+     "answer": 2,
+     "because": "Bords minces : convergente. Bords épais : divergente."
+    },
+    {
+     "q": "f = 12,5 cm. C = ?",
+     "choices": [
+      "8 δ",
+      "12,5 δ",
+      "0,08 δ",
+      "80 δ"
+     ],
+     "answer": 0,
+     "because": "1 ÷ 0,125 = 8."
+    },
+    {
+     "q": "Un objet est à 40 cm d’une lentille de focale 20 cm. L’image est…",
+     "choices": [
+      "droite et agrandie",
+      "virtuelle",
+      "réelle, renversée, de même taille",
+      "inexistante"
+     ],
+     "answer": 2,
+     "because": "À la distance 2f, l’image a la même taille."
+    },
+    {
+     "q": "Pour servir de loupe, l’objet doit être…",
+     "choices": [
+      "entre le foyer et la lentille",
+      "très loin",
+      "à 2f",
+      "derrière l’écran"
+     ],
+     "answer": 0,
+     "because": "L’image est alors virtuelle, droite et agrandie."
+    }
+   ]
+  },
+  {
+   "id": "appareil-photo",
+   "subject": "physique",
+   "title": "L’appareil photo et l’œil",
+   "goal": "Relier les pièces de l’appareil à celles de l’œil.",
+   "steps": [
+    "L’objectif est une lentille convergente, comme le cristallin.",
+    "Le diaphragme règle la lumière, comme l’iris.",
+    "Le capteur ou la pellicule reçoit l’image, comme la rétine."
+   ],
+   "example": {
+    "question": "Quelle partie de l’œil joue le rôle de la pellicule ?",
+    "steps": [
+     "La pellicule reçoit l’image."
+    ],
+    "answer": "La rétine"
+   },
+   "hint": "Demande-toi à quoi sert chaque pièce.",
+   "questions": [
+    {
+     "q": "Le diaphragme règle…",
+     "choices": [
+      "la couleur",
+      "le son",
+      "la masse",
+      "la quantité de lumière"
+     ],
+     "answer": 3,
+     "because": "Il s’ouvre plus ou moins."
+    },
+    {
+     "q": "Sur la pellicule, l’image est…",
+     "choices": [
+      "virtuelle et droite",
+      "réelle et renversée",
+      "toujours plus grande",
+      "invisible"
+     ],
+     "answer": 1,
+     "because": "On peut la recevoir : elle est réelle."
+    },
+    {
+     "q": "Un œil myope voit mal…",
+     "choices": [
+      "de près",
+      "les couleurs",
+      "à toutes distances",
+      "de loin"
+     ],
+     "answer": 3,
+     "because": "L’image des objets éloignés se forme devant la rétine."
+    },
+    {
+     "q": "On corrige la myopie avec une lentille…",
+     "choices": [
+      "convergente",
+      "divergente",
+      "plate",
+      "colorée"
+     ],
+     "answer": 1,
+     "because": "Elle éloigne l’image vers la rétine."
+    }
+   ]
+  },
+  {
+   "id": "vitesse",
+   "subject": "physique",
+   "title": "La vitesse",
+   "goal": "Calculer une vitesse moyenne et changer d’unité.",
+   "steps": [
+    "v = d ÷ t.",
+    "Pour passer de m/s à km/h, multiplie par 3,6.",
+    "La vitesse moyenne se calcule sur tout le trajet. La vitesse instantanée se lit au compteur."
+   ],
+   "example": {
+    "question": "Une voiture fait 150 km en 2 h. Vitesse moyenne ?",
+    "steps": [
+     "150 ÷ 2 = 75."
+    ],
+    "answer": "75 km/h"
+   },
+   "hint": "Vérifie les unités avant de calculer.",
+   "questions": [
+    {
+     "q": "20 m/s = ? km/h",
+     "choices": [
+      "72 km/h",
+      "5,6 km/h",
+      "20 km/h",
+      "200 km/h"
+     ],
+     "answer": 0,
+     "because": "20 × 3,6 = 72."
+    },
+    {
+     "q": "54 km/h = ? m/s",
+     "choices": [
+      "194,4 m/s",
+      "5,4 m/s",
+      "15 m/s",
+      "54 m/s"
+     ],
+     "answer": 2,
+     "because": "54 ÷ 3,6 = 15."
+    },
+    {
+     "q": "Un train fait 510 km en 10 h. Sa vitesse moyenne est…",
+     "choices": [
+      "51 km/h",
+      "5 100 km/h",
+      "500 km/h",
+      "5,1 km/h"
+     ],
+     "answer": 0,
+     "because": "510 ÷ 10 = 51."
+    },
+    {
+     "q": "À 60 km/h, combien de kilomètres en 30 minutes ?",
+     "choices": [
+      "60 km",
+      "1 800 km",
+      "30 km",
+      "2 km"
+     ],
+     "answer": 2,
+     "because": "30 minutes, c’est 0,5 h."
+    }
+   ]
+  },
+  {
+   "id": "energie",
+   "subject": "physique",
+   "title": "Énergie potentielle, cinétique, mécanique",
+   "goal": "Suivre la transformation de l’énergie.",
+   "steps": [
+    "Énergie potentielle : Ep = m × g × h.",
+    "Énergie cinétique : Ec = ½ × m × v².",
+    "Énergie mécanique : Em = Ep + Ec.",
+    "Sans frottement, Em ne change pas : Ep se transforme en Ec."
+   ],
+   "example": {
+    "question": "Une mangue de 0,5 kg est à 4 m du sol. g = 10 N/kg. Ep = ?",
+    "steps": [
+     "0,5 × 10 × 4 = 20."
+    ],
+    "answer": "20 J"
+   },
+   "hint": "Masse en kg, hauteur en m, vitesse en m/s.",
+   "questions": [
+    {
+     "q": "La même mangue (0,5 kg, 4 m) tombe sans frottement. Ec juste avant le sol ?",
+     "choices": [
+      "0 J",
+      "20 J",
+      "40 J",
+      "2 J"
+     ],
+     "answer": 1,
+     "because": "Toute l’énergie potentielle est devenue cinétique."
+    },
+    {
+     "q": "Une voiture de 1 000 kg roule à 10 m/s. Ec = ?",
+     "choices": [
+      "100 000 J",
+      "10 000 J",
+      "5 000 J",
+      "50 000 J"
+     ],
+     "answer": 3,
+     "because": "½ × 1 000 × 100 = 50 000."
+    },
+    {
+     "q": "Si la vitesse double, l’énergie cinétique est multipliée par…",
+     "choices": [
+      "2",
+      "4",
+      "8",
+      "1"
+     ],
+     "answer": 1,
+     "because": "La vitesse est au carré."
+    },
+    {
+     "q": "Dans un barrage, l’eau qui tombe transforme son énergie potentielle en énergie…",
+     "choices": [
+      "chimique",
+      "nucléaire",
+      "lumineuse",
+      "cinétique, puis électrique"
+     ],
+     "answer": 3,
+     "because": "L’eau prend de la vitesse et fait tourner la turbine."
+    }
+   ]
+  },
+  {
+   "id": "bicyclette",
+   "subject": "physique",
+   "title": "La bicyclette",
+   "goal": "Calculer le développement.",
+   "steps": [
+    "Braquet = nombre de dents du plateau ÷ nombre de dents du pignon.",
+    "Il dit combien de tours fait la roue pour un tour de pédale.",
+    "Développement = braquet × périmètre de la roue."
+   ],
+   "example": {
+    "question": "Plateau 48 dents, pignon 16 dents, roue de 2 m de tour. Développement ?",
+    "steps": [
+     "48 ÷ 16 = 3 tours.",
+     "3 × 2 = 6."
+    ],
+    "answer": "6 m"
+   },
+   "hint": "Trouve d’abord combien de tours fait la roue.",
+   "questions": [
+    {
+     "q": "Plateau 42 dents, pignon 14 dents. Le braquet vaut…",
+     "choices": [
+      "28",
+      "56",
+      "3",
+      "0,33"
+     ],
+     "answer": 2,
+     "because": "42 ÷ 14 = 3."
+    },
+    {
+     "q": "Braquet 2,5 et roue de 2 m de tour. Développement ?",
+     "choices": [
+      "5 m",
+      "4,5 m",
+      "1,25 m",
+      "0,8 m"
+     ],
+     "answer": 0,
+     "because": "2,5 × 2 = 5."
+    },
+    {
+     "q": "Développement 6 m. Combien de tours de pédale pour 300 m ?",
+     "choices": [
+      "1 800",
+      "306",
+      "50",
+      "294"
+     ],
+     "answer": 2,
+     "because": "300 ÷ 6 = 50."
+    },
+    {
+     "q": "Pour monter une côte facilement, on choisit…",
+     "choices": [
+      "un petit développement",
+      "un grand développement",
+      "des freins serrés",
+      "un pneu plat"
+     ],
+     "answer": 0,
+     "because": "On avance moins à chaque tour, mais on force moins."
+    }
+   ]
+  },
+  {
+   "id": "ohm",
+   "subject": "physique",
+   "title": "Tension, intensité, résistance",
+   "goal": "Utiliser la loi d’Ohm.",
+   "steps": [
+    "U = R × I : volts = ohms × ampères.",
+    "L’ampèremètre se branche en série, le voltmètre en dérivation.",
+    "En série : même intensité, et R = R₁ + R₂.",
+    "En dérivation : même tension, et 1/R = 1/R₁ + 1/R₂."
+   ],
+   "example": {
+    "question": "R = 10 Ω et I = 0,5 A. U = ?",
+    "steps": [
+     "10 × 0,5 = 5."
+    ],
+    "answer": "5 V"
+   },
+   "hint": "Écris U = R × I, puis remplace.",
+   "safety": "Ne fais jamais d’expérience avec le courant du secteur (220 V). Il peut tuer.",
+   "questions": [
+    {
+     "q": "U = 12 V et R = 48 Ω. I = ?",
+     "choices": [
+      "4 A",
+      "576 A",
+      "36 A",
+      "0,25 A"
+     ],
+     "answer": 3,
+     "because": "12 ÷ 48 = 0,25."
+    },
+    {
+     "q": "Deux résistances de 6 Ω et 3 Ω en dérivation. R = ?",
+     "choices": [
+      "9 Ω",
+      "2 Ω",
+      "18 Ω",
+      "4,5 Ω"
+     ],
+     "answer": 1,
+     "because": "6 × 3 ÷ (6 + 3) = 2."
+    },
+    {
+     "q": "Comment branche-t-on un voltmètre ?",
+     "choices": [
+      "en série",
+      "sans fil",
+      "à la place du générateur",
+      "en dérivation"
+     ],
+     "answer": 3,
+     "because": "Il mesure la tension entre deux points."
+    },
+    {
+     "q": "À la maison, les lampes sont branchées…",
+     "choices": [
+      "en série",
+      "en dérivation",
+      "en court-circuit",
+      "sans fusible"
+     ],
+     "answer": 1,
+     "because": "Si une lampe s’éteint, les autres restent allumées."
+    }
+   ]
+  },
+  {
+   "id": "alternatif",
+   "subject": "physique",
+   "title": "Tension alternative et transformateur",
+   "goal": "Lire une tension et utiliser le rapport de transformation.",
+   "steps": [
+    "Une tension continue garde la même valeur. Une tension alternative change de sens.",
+    "Fréquence : f = 1/T, en hertz.",
+    "Transformateur : K = Us/Ue = Ns/Ne.",
+    "Un pont de diodes redresse la tension alternative."
+   ],
+   "example": {
+    "question": "Un transformateur a Ne = 1 000 et Ns = 100. Ue = 220 V. Us = ?",
+    "steps": [
+     "K = 100 ÷ 1 000 = 0,1.",
+     "220 × 0,1 = 22."
+    ],
+    "answer": "22 V"
+   },
+   "hint": "Si K est plus petit que 1, la tension diminue.",
+   "questions": [
+    {
+     "q": "T = 0,02 s. f = ?",
+     "choices": [
+      "50 Hz",
+      "0,02 Hz",
+      "200 Hz",
+      "5 Hz"
+     ],
+     "answer": 0,
+     "because": "1 ÷ 0,02 = 50."
+    },
+    {
+     "q": "Ue = 220 V et Us = 11 V. K = ?",
+     "choices": [
+      "20",
+      "209",
+      "0,05",
+      "0,5"
+     ],
+     "answer": 2,
+     "because": "11 ÷ 220 = 0,05."
+    },
+    {
+     "q": "Ne = 500, Ns = 2 000. Le transformateur est…",
+     "choices": [
+      "élévateur",
+      "abaisseur",
+      "en panne",
+      "continu"
+     ],
+     "answer": 0,
+     "because": "K = 4, plus grand que 1."
+    },
+    {
+     "q": "Quel composant laisse passer le courant dans un seul sens ?",
+     "choices": [
+      "la résistance",
+      "la lampe",
+      "la diode",
+      "le fil de cuivre"
+     ],
+     "answer": 2,
+     "because": "C’est pourquoi elle sert au redressement."
+    },
+    {
+     "q": "Un transformateur fonctionne avec une tension…",
+     "choices": [
+      "alternative",
+      "continue",
+      "nulle",
+      "de pile"
+     ],
+     "answer": 0,
+     "because": "Il faut un champ magnétique qui varie."
+    }
+   ]
+  },
+  {
+   "id": "facture",
+   "subject": "physique",
+   "title": "Puissance et facture d’électricité",
+   "goal": "Calculer une énergie et son prix.",
+   "steps": [
+    "P = U × I, en watts.",
+    "E = P × t. Avec des kW et des heures, on obtient des kWh.",
+    "1 kWh = 3 600 000 J.",
+    "Prix = énergie en kWh × prix du kWh."
+   ],
+   "example": {
+    "question": "Un ventilateur de 50 W tourne 10 h. Énergie ?",
+    "steps": [
+     "50 W = 0,05 kW.",
+     "0,05 × 10 = 0,5."
+    ],
+    "answer": "0,5 kWh"
+   },
+   "hint": "Mets la puissance en kilowatts.",
+   "questions": [
+    {
+     "q": "Un fer de 1 100 W sous 220 V. I = ?",
+     "choices": [
+      "0,2 A",
+      "5 A",
+      "242 000 A",
+      "880 A"
+     ],
+     "answer": 1,
+     "because": "1 100 ÷ 220 = 5."
+    },
+    {
+     "q": "Un téléviseur de 100 W marche 5 h par jour pendant 30 jours. Énergie ?",
+     "choices": [
+      "15 000 kWh",
+      "1,5 kWh",
+      "500 kWh",
+      "15 kWh"
+     ],
+     "answer": 3,
+     "because": "0,1 × 150 = 15."
+    },
+    {
+     "q": "15 kWh à 50 F CFA le kWh (prix d’exercice), c’est…",
+     "choices": [
+      "65 F CFA",
+      "750 F CFA",
+      "7 500 F CFA",
+      "300 F CFA"
+     ],
+     "answer": 1,
+     "because": "15 × 50 = 750."
+    },
+    {
+     "q": "Quel appareil mesure l’énergie de la maison ?",
+     "choices": [
+      "le voltmètre",
+      "le fusible",
+      "l’interrupteur",
+      "le compteur"
+     ],
+     "answer": 3,
+     "because": "Il compte les kWh."
+    }
+   ]
+  },
+  {
+   "id": "metaux",
+   "subject": "physique",
+   "title": "Les métaux et l’oxydation",
+   "goal": "Reconnaître un métal et équilibrer une oxydation.",
+   "steps": [
+    "Les métaux conduisent la chaleur et le courant.",
+    "Ductile : on en fait des fils. Malléable : on en fait des feuilles.",
+    "Un alliage est un mélange qui contient surtout des métaux. Acier = fer + un peu de carbone.",
+    "Le fer rouille avec l’eau et le dioxygène."
+   ],
+   "example": {
+    "question": "Équilibre : Zn + O₂ → ZnO",
+    "steps": [
+     "Il y a 2 O à gauche, donc 2 ZnO.",
+     "Il faut alors 2 Zn."
+    ],
+    "answer": "2 Zn + O₂ → 2 ZnO"
+   },
+   "hint": "Compte chaque sorte d’atome des deux côtés.",
+   "questions": [
+    {
+     "q": "Quelle équation est équilibrée ?",
+     "choices": [
+      "Al + O₂ → Al₂O₃",
+      "2 Al + O₂ → Al₂O₃",
+      "4 Al + 3 O₂ → 2 Al₂O₃",
+      "4 Al + O₂ → 2 Al₂O₃"
+     ],
+     "answer": 2,
+     "because": "4 Al et 6 O de chaque côté."
+    },
+    {
+     "q": "Pour protéger le fer de la rouille, on peut…",
+     "choices": [
+      "le peindre",
+      "le mouiller",
+      "le laisser dehors",
+      "le saler"
+     ],
+     "answer": 0,
+     "because": "La peinture empêche le contact avec l’eau et l’air."
+    },
+    {
+     "q": "L’acier est un alliage de fer et de…",
+     "choices": [
+      "cuivre",
+      "plastique",
+      "carbone",
+      "soufre"
+     ],
+     "answer": 2,
+     "because": "C’est un peu de carbone."
+    },
+    {
+     "q": "Pourquoi fait-on des fils électriques en cuivre ?",
+     "choices": [
+      "il est ductile et bon conducteur",
+      "il est isolant",
+      "il est aimanté",
+      "il est léger comme l’air"
+     ],
+     "answer": 0,
+     "because": "On l’étire facilement et il conduit bien."
+    },
+    {
+     "q": "Pourquoi l’aluminium résiste-t-il à la corrosion ?",
+     "choices": [
+      "il ne réagit jamais",
+      "il est peint",
+      "une couche d’alumine le protège",
+      "il contient du fer"
+     ],
+     "answer": 2,
+     "because": "La couche d’oxyde Al₂O₃ est étanche."
+    }
+   ]
+  },
+  {
+   "id": "ph-solutions",
+   "subject": "physique",
+   "title": "Acides, bases et concentration",
+   "goal": "Lire un pH et calculer une concentration.",
+   "steps": [
+    "pH < 7 : acide. pH = 7 : neutre. pH > 7 : basique (à 25 °C).",
+    "Le BBT est jaune dans un acide, vert si neutre, bleu dans une base.",
+    "Concentration : C = n ÷ V, en mol/L.",
+    "Acide + base : la neutralisation donne un sel et de l’eau et libère de la chaleur."
+   ],
+   "example": {
+    "question": "On dissout 0,5 mol dans 2 L. C = ?",
+    "steps": [
+     "0,5 ÷ 2 = 0,25."
+    ],
+    "answer": "0,25 mol/L"
+   },
+   "hint": "Le volume doit être en litres.",
+   "safety": "Un acide ou une base concentrés brûlent. On verse toujours l’acide dans l’eau, avec un professeur, des gants et des lunettes.",
+   "questions": [
+    {
+     "q": "Une solution bleuit le BBT. Elle est…",
+     "choices": [
+      "acide",
+      "neutre",
+      "sucrée",
+      "basique"
+     ],
+     "answer": 3,
+     "because": "Bleu : base."
+    },
+    {
+     "q": "On dissout 0,1 mol dans 500 mL. C = ?",
+     "choices": [
+      "0,05 mol/L",
+      "0,2 mol/L",
+      "50 mol/L",
+      "5 mol/L"
+     ],
+     "answer": 1,
+     "because": "500 mL = 0,5 L et 0,1 ÷ 0,5 = 0,2."
+    },
+    {
+     "q": "Quelle équation montre une neutralisation ?",
+     "choices": [
+      "2 H₂ + O₂ → 2 H₂O",
+      "C + O₂ → CO₂",
+      "Fe → Fe²⁺ + 2 e⁻",
+      "H₃O⁺ + OH⁻ → 2 H₂O"
+     ],
+     "answer": 3,
+     "because": "L’ion acide et l’ion basique donnent de l’eau."
+    },
+    {
+     "q": "On ajoute de l’eau à un acide fort. Son pH…",
+     "choices": [
+      "descend vers 0",
+      "monte vers 7",
+      "dépasse 7",
+      "devient 14"
+     ],
+     "answer": 1,
+     "because": "La solution est moins acide, mais elle ne devient pas basique."
+    }
+   ]
+  },
+  {
+   "id": "hydrocarbures",
+   "subject": "physique",
+   "title": "Les hydrocarbures",
+   "goal": "Nommer et brûler un hydrocarbure.",
+   "steps": [
+    "Un hydrocarbure ne contient que du carbone et de l’hydrogène.",
+    "Alcanes : CₙH₂ₙ₊₂. Alcènes : CₙH₂ₙ. Alcynes : CₙH₂ₙ₋₂.",
+    "Méthane, éthane, propane, butane : 1, 2, 3, 4 carbones.",
+    "Combustion complète : dioxyde de carbone et eau."
+   ],
+   "example": {
+    "question": "Quelle est la formule du propane ?",
+    "steps": [
+     "3 carbones, alcane.",
+     "2 × 3 + 2 = 8."
+    ],
+    "answer": "C₃H₈"
+   },
+   "hint": "Compte les carbones, puis applique la formule.",
+   "questions": [
+    {
+     "q": "Quelle est la formule du butane ?",
+     "choices": [
+      "C₄H₁₀",
+      "C₄H₈",
+      "C₄H₄",
+      "C₃H₈"
+     ],
+     "answer": 0,
+     "because": "2 × 4 + 2 = 10."
+    },
+    {
+     "q": "C₂H₄ est…",
+     "choices": [
+      "un alcane",
+      "un alcyne",
+      "un alcène",
+      "un alcool"
+     ],
+     "answer": 2,
+     "because": "Il suit CₙH₂ₙ. C’est l’éthylène."
+    },
+    {
+     "q": "Équilibre : CH₄ + ? O₂ → CO₂ + 2 H₂O",
+     "choices": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "because": "À droite il y a 4 atomes d’oxygène."
+    },
+    {
+     "q": "Deux molécules de même formule brute mais de formes différentes sont…",
+     "choices": [
+      "des isotopes",
+      "des ions",
+      "des isomères",
+      "des alliages"
+     ],
+     "answer": 2,
+     "because": "Par exemple, le butane et l’isobutane."
+    },
+    {
+     "q": "Une combustion incomplète peut produire un gaz mortel, le…",
+     "choices": [
+      "monoxyde de carbone",
+      "dioxygène",
+      "diazote",
+      "hélium"
+     ],
+     "answer": 0,
+     "because": "Le CO n’a pas d’odeur. Il faut aérer."
+    }
+   ]
+  },
+  {
+   "id": "mole",
+   "subject": "physique",
+   "title": "La mole et le volume des gaz",
+   "goal": "Passer des moles aux grammes et aux litres.",
+   "steps": [
+    "n = m ÷ M.",
+    "Pour un gaz, n = V ÷ Vₘ.",
+    "Dans les conditions normales, Vₘ = 22,4 L/mol.",
+    "Masses molaires : H = 1, C = 12, O = 16 g/mol."
+   ],
+   "example": {
+    "question": "Combien de moles dans 36 g d’eau ?",
+    "steps": [
+     "M = 2 × 1 + 16 = 18 g/mol.",
+     "36 ÷ 18 = 2."
+    ],
+    "answer": "2 mol"
+   },
+   "hint": "Calcule d’abord la masse molaire.",
+   "questions": [
+    {
+     "q": "Quelle est la masse molaire de CO₂ ?",
+     "choices": [
+      "28 g/mol",
+      "44 g/mol",
+      "56 g/mol",
+      "192 g/mol"
+     ],
+     "answer": 1,
+     "because": "12 + 2 × 16 = 44."
+    },
+    {
+     "q": "Quel volume occupent 0,5 mol de gaz (22,4 L/mol) ?",
+     "choices": [
+      "44,8 L",
+      "22,9 L",
+      "5,6 L",
+      "11,2 L"
+     ],
+     "answer": 3,
+     "because": "0,5 × 22,4 = 11,2."
+    },
+    {
+     "q": "On brûle 16 g de méthane CH₄. Quelle masse de CO₂ obtient-on ?",
+     "choices": [
+      "16 g",
+      "44 g",
+      "32 g",
+      "88 g"
+     ],
+     "answer": 1,
+     "because": "16 g, c’est 1 mol. On obtient 1 mol de CO₂."
+    },
+    {
+     "q": "Combien de moles dans 64 g de dioxygène O₂ ?",
+     "choices": [
+      "4 mol",
+      "32 mol",
+      "1 mol",
+      "2 mol"
+     ],
+     "answer": 3,
+     "because": "M = 32 g/mol, 64 ÷ 32 = 2."
+    }
+   ]
+  },
+  {
+   "id": "plastiques",
+   "subject": "physique",
+   "title": "Les matières plastiques",
+   "goal": "Distinguer les deux façons de faire un polymère.",
+   "steps": [
+    "Un polymère est une longue chaîne de petites molécules, les monomères.",
+    "Polyaddition : les monomères s’ajoutent, sans perte.",
+    "Polycondensation : une petite molécule, souvent l’eau, est éliminée.",
+    "Les plastiques durent très longtemps dans la nature."
+   ],
+   "example": {
+    "question": "Le polyéthylène vient de l’éthylène sans perte. Quelle réaction est-ce ?",
+    "steps": [
+     "Rien n’est éliminé."
+    ],
+    "answer": "Une polyaddition"
+   },
+   "hint": "Est-ce qu’une petite molécule part ?",
+   "questions": [
+    {
+     "q": "Le monomère du polyéthylène est…",
+     "choices": [
+      "l’eau",
+      "le méthane",
+      "l’éthylène",
+      "le chlore"
+     ],
+     "answer": 2,
+     "because": "Son nom le dit."
+    },
+    {
+     "q": "Le nylon se forme en éliminant une petite molécule. C’est une…",
+     "choices": [
+      "polycondensation",
+      "polyaddition",
+      "combustion",
+      "neutralisation"
+     ],
+     "answer": 0,
+     "because": "Il y a une petite molécule éliminée."
+    },
+    {
+     "q": "Pourquoi ne faut-il pas brûler les sacs en plastique ?",
+     "choices": [
+      "ils refroidissent l’air",
+      "ils deviennent de l’eau pure",
+      "ils libèrent des gaz toxiques",
+      "ils ne brûlent jamais"
+     ],
+     "answer": 2,
+     "because": "Certains plastiques libèrent des gaz dangereux."
+    }
+   ]
+  },
+  {
+   "id": "aliments",
+   "subject": "svt",
+   "title": "Aliments et vitamines",
+   "goal": "Relier un aliment à son rôle.",
+   "steps": [
+    "Aliments bâtisseurs : protides. Énergétiques : glucides et lipides. Protecteurs : vitamines et minéraux.",
+    "Un aliment simple contient une seule sorte de substance (l’eau, le sel). Un aliment composé en contient plusieurs (le lait).",
+    "Manque de vitamine C : scorbut. Vitamine D : rachitisme. Vitamine PP : pellagre. Vitamine A : mauvaise vision la nuit."
+   ],
+   "example": {
+    "question": "Le poisson aide surtout à construire le corps. Pourquoi ?",
+    "steps": [
+     "Il est riche en protides."
+    ],
+    "answer": "Parce qu’il est riche en protides"
+   },
+   "hint": "Construire, donner de l’énergie, ou protéger ?",
+   "questions": [
+    {
+     "q": "Le rachitisme vient d’un manque de vitamine…",
+     "choices": [
+      "C",
+      "K",
+      "PP",
+      "D"
+     ],
+     "answer": 3,
+     "because": "La vitamine D aide à fixer le calcium sur les os."
+    },
+    {
+     "q": "Le manioc apporte surtout…",
+     "choices": [
+      "des protides",
+      "des glucides",
+      "de la vitamine D",
+      "des lipides"
+     ],
+     "answer": 1,
+     "because": "Il est riche en amidon."
+    },
+    {
+     "q": "Où trouve-t-on beaucoup de vitamine C ?",
+     "choices": [
+      "dans l’huile",
+      "dans le sel",
+      "dans le riz blanc",
+      "dans les fruits frais"
+     ],
+     "answer": 3,
+     "because": "Par exemple l’orange et la goyave."
+    },
+    {
+     "q": "Un enfant qui manque de protides peut souffrir de…",
+     "choices": [
+      "myopie",
+      "kwashiorkor",
+      "rhume",
+      "scorbut"
+     ],
+     "answer": 1,
+     "because": "C’est une malnutrition grave. Il faut un centre de santé."
+    }
+   ]
+  },
+  {
+   "id": "os-muscles",
+   "subject": "svt",
+   "title": "Os, articulations et muscles",
+   "goal": "Expliquer un mouvement.",
+   "steps": [
+    "L’os long grandit grâce au cartilage de conjugaison.",
+    "Une articulation mobile contient du cartilage et la synovie, un liquide qui facilite le mouvement.",
+    "Les tendons attachent les muscles aux os. Les ligaments relient les os.",
+    "Deux muscles antagonistes font des mouvements contraires."
+   ],
+   "example": {
+    "question": "Quand le biceps se contracte, que fait l’avant-bras ?",
+    "steps": [
+     "Le biceps est le fléchisseur."
+    ],
+    "answer": "Il se plie"
+   },
+   "hint": "Un muscle tire, il ne pousse jamais.",
+   "questions": [
+    {
+     "q": "Le muscle antagoniste du biceps est…",
+     "choices": [
+      "le triceps",
+      "le cœur",
+      "le mollet",
+      "le diaphragme"
+     ],
+     "answer": 0,
+     "because": "Le triceps étend le bras."
+    },
+    {
+     "q": "Que fait la synovie ?",
+     "choices": [
+      "elle fabrique le sang",
+      "elle nourrit la peau",
+      "elle facilite le glissement",
+      "elle commande le muscle"
+     ],
+     "answer": 2,
+     "because": "Elle agit comme l’huile dans une machine."
+    },
+    {
+     "q": "L’os contient de l’osséine et des sels…",
+     "choices": [
+      "de calcium",
+      "de fer",
+      "de cuisine",
+      "d’or"
+     ],
+     "answer": 0,
+     "because": "Les sels de calcium le rendent dur."
+    },
+    {
+     "q": "Pendant un gros effort sans assez de dioxygène, le muscle produit…",
+     "choices": [
+      "de la vitamine C",
+      "de l’urine",
+      "de l’acide lactique",
+      "du cartilage"
+     ],
+     "answer": 2,
+     "because": "Cela va avec la fatigue du muscle."
+    }
+   ]
+  },
+  {
+   "id": "nerveux",
+   "subject": "svt",
+   "title": "Le système nerveux et le réflexe",
+   "goal": "Suivre le chemin d’un message nerveux.",
+   "steps": [
+    "Organe des sens → nerf sensitif → centre nerveux → nerf moteur → muscle.",
+    "Mouvement volontaire : le cerveau commande.",
+    "Réflexe : la moelle épinière commande, vite et sans décider."
+   ],
+   "example": {
+    "question": "Tu retires ta main d’une marmite chaude avant de réfléchir. Quel centre a commandé ?",
+    "steps": [
+     "C’est un réflexe."
+    ],
+    "answer": "La moelle épinière"
+   },
+   "hint": "As-tu décidé de faire ce geste ?",
+   "questions": [
+    {
+     "q": "Quel nerf porte le message vers le muscle ?",
+     "choices": [
+      "le nerf sensitif",
+      "le nerf moteur",
+      "le nerf optique",
+      "le tendon"
+     ],
+     "answer": 1,
+     "because": "Moteur : il fait bouger."
+    },
+    {
+     "q": "Lever la main pour répondre est un acte…",
+     "choices": [
+      "réflexe",
+      "involontaire",
+      "digestif",
+      "volontaire"
+     ],
+     "answer": 3,
+     "because": "Tu l’as décidé."
+    },
+    {
+     "q": "Dans l’arc réflexe, la peau joue le rôle de…",
+     "choices": [
+      "centre nerveux",
+      "récepteur",
+      "effecteur",
+      "nerf moteur"
+     ],
+     "answer": 1,
+     "because": "Elle reçoit la piqûre ou la chaleur."
+    },
+    {
+     "q": "L’alcool agit sur le système nerveux et…",
+     "choices": [
+      "améliore les réflexes",
+      "n’a aucun effet",
+      "guérit la fatigue",
+      "ralentit les réactions"
+     ],
+     "answer": 3,
+     "because": "C’est pourquoi conduire après avoir bu est dangereux."
+    }
+   ]
+  },
+  {
+   "id": "oeil",
+   "subject": "svt",
+   "title": "L’œil et ses défauts",
+   "goal": "Expliquer myopie, hypermétropie et presbytie.",
+   "steps": [
+    "La lumière traverse la cornée, la pupille et le cristallin, puis arrive sur la rétine.",
+    "Myopie : image devant la rétine, on voit mal de loin.",
+    "Hypermétropie : image derrière la rétine.",
+    "Presbytie : avec l’âge, le cristallin devient moins souple."
+   ],
+   "example": {
+    "question": "Ton grand-père éloigne son journal pour lire. Quel défaut est-ce ?",
+    "steps": [
+     "Cela vient avec l’âge."
+    ],
+    "answer": "La presbytie"
+   },
+   "hint": "Où se forme l’image ?",
+   "questions": [
+    {
+     "q": "Quelle partie règle l’entrée de lumière ?",
+     "choices": [
+      "la rétine",
+      "le nerf optique",
+      "l’iris",
+      "la paupière"
+     ],
+     "answer": 2,
+     "because": "Il change la taille de la pupille."
+    },
+    {
+     "q": "On corrige l’hypermétropie avec des verres…",
+     "choices": [
+      "convergents",
+      "divergents",
+      "noirs",
+      "plats"
+     ],
+     "answer": 0,
+     "because": "Ils ramènent l’image vers l’avant."
+    },
+    {
+     "q": "La conjonctivite est…",
+     "choices": [
+      "un défaut du cristallin",
+      "un os cassé",
+      "une inflammation de l’œil",
+      "une maladie du cœur"
+     ],
+     "answer": 2,
+     "because": "L’œil est rouge et coule. Il faut consulter."
+    },
+    {
+     "q": "Le nerf optique porte le message vers…",
+     "choices": [
+      "le cerveau",
+      "le cœur",
+      "la moelle osseuse",
+      "la rétine"
+     ],
+     "answer": 0,
+     "because": "C’est le cerveau qui voit."
+    }
+   ]
+  },
+  {
+   "id": "respiration",
+   "subject": "svt",
+   "title": "La respiration",
+   "goal": "Expliquer les échanges de gaz.",
+   "steps": [
+    "L’air arrive aux alvéoles pulmonaires.",
+    "Le dioxygène passe dans le sang et se fixe sur l’hémoglobine : oxyhémoglobine.",
+    "Le dioxyde de carbone fait le chemin inverse.",
+    "Les cellules utilisent le dioxygène pour libérer de l’énergie."
+   ],
+   "example": {
+    "question": "Où le sang prend-il le dioxygène ?",
+    "steps": [
+     "Là où la paroi est très fine."
+    ],
+    "answer": "Dans les alvéoles"
+   },
+   "hint": "Suis le dioxygène depuis le nez.",
+   "questions": [
+    {
+     "q": "L’hémoglobine se trouve dans…",
+     "choices": [
+      "les globules blancs",
+      "les plaquettes",
+      "les os",
+      "les globules rouges"
+     ],
+     "answer": 3,
+     "because": "Elle donne la couleur rouge."
+    },
+    {
+     "q": "Quel gaz est plus abondant dans l’air expiré que dans l’air inspiré ?",
+     "choices": [
+      "le dioxygène",
+      "le dioxyde de carbone",
+      "l’hélium",
+      "l’hydrogène"
+     ],
+     "answer": 1,
+     "because": "Les cellules le produisent."
+    },
+    {
+     "q": "À chaque inspiration on prend 0,5 L d’air, 16 fois par minute. Combien d’air par minute ?",
+     "choices": [
+      "32 L",
+      "16,5 L",
+      "0,5 L",
+      "8 L"
+     ],
+     "answer": 3,
+     "because": "0,5 × 16 = 8."
+    },
+    {
+     "q": "Le tabac abîme surtout…",
+     "choices": [
+      "les ongles",
+      "les poumons et le cœur",
+      "les cheveux seulement",
+      "rien"
+     ],
+     "answer": 1,
+     "because": "La fumée contient des goudrons, de la nicotine et du CO."
+    }
+   ]
+  },
+  {
+   "id": "sang",
+   "subject": "svt",
+   "title": "Le sang et la circulation",
+   "goal": "Connaître le rôle du sang et du cœur.",
+   "steps": [
+    "Globules rouges : transport du dioxygène. Globules blancs : défense. Plaquettes : coagulation.",
+    "Les artères partent du cœur. Les veines y reviennent.",
+    "Petite circulation : cœur et poumons. Grande circulation : cœur et tout le corps.",
+    "O donne ses globules à tous, AB reçoit de tous (système ABO)."
+   ],
+   "example": {
+    "question": "Un patient du groupe A a besoin de sang. Quels groupes ABO conviennent ?",
+    "steps": [
+     "Il faut éviter l’antigène B."
+    ],
+    "answer": "A et O"
+   },
+   "hint": "Regarde ce que la personne ne supporte pas.",
+   "questions": [
+    {
+     "q": "Quelles cellules arrêtent un saignement ?",
+     "choices": [
+      "les plaquettes",
+      "les globules rouges",
+      "les neurones",
+      "les ovules"
+     ],
+     "answer": 0,
+     "because": "Elles aident à former le caillot."
+    },
+    {
+     "q": "Un vaisseau qui part du cœur est…",
+     "choices": [
+      "une veine",
+      "un nerf",
+      "une artère",
+      "un tendon"
+     ],
+     "answer": 2,
+     "because": "Artère : départ. Veine : retour."
+    },
+    {
+     "q": "Le receveur est du groupe O. Dans le système ABO, il peut recevoir…",
+     "choices": [
+      "seulement O",
+      "A et O",
+      "B et O",
+      "tous les groupes"
+     ],
+     "answer": 0,
+     "because": "Il a des anticorps anti-A et anti-B."
+    },
+    {
+     "q": "La partie liquide du sang s’appelle…",
+     "choices": [
+      "la lymphe",
+      "la synovie",
+      "le plasma",
+      "la bile"
+     ],
+     "answer": 2,
+     "because": "Les cellules du sang nagent dans le plasma."
+    }
+   ]
+  },
+  {
+   "id": "reproduction",
+   "subject": "svt",
+   "title": "La reproduction humaine",
+   "goal": "Comprendre le cycle et la fécondation.",
+   "steps": [
+    "Les testicules produisent les spermatozoïdes. Les ovaires libèrent les ovules.",
+    "L’ovulation a lieu environ 14 jours avant les règles suivantes.",
+    "Fécondation : un spermatozoïde et un ovule donnent une cellule-œuf.",
+    "La nidation est la fixation dans l’utérus."
+   ],
+   "example": {
+    "question": "Un cycle dure 30 jours. Vers quel jour a lieu l’ovulation ?",
+    "steps": [
+     "30 − 14 = 16."
+    ],
+    "answer": "Vers le 16e jour"
+   },
+   "hint": "Compte 14 jours en arrière depuis la fin du cycle.",
+   "questions": [
+    {
+     "q": "Cycle de 28 jours : ovulation vers le…",
+     "choices": [
+      "28e jour",
+      "14e jour",
+      "1er jour",
+      "21e jour"
+     ],
+     "answer": 1,
+     "because": "28 − 14 = 14."
+    },
+    {
+     "q": "Où a lieu la fécondation ?",
+     "choices": [
+      "dans l’ovaire",
+      "dans l’estomac",
+      "dans la vessie",
+      "dans la trompe"
+     ],
+     "answer": 3,
+     "because": "L’œuf descend ensuite vers l’utérus."
+    },
+    {
+     "q": "Quel organe nourrit le fœtus ?",
+     "choices": [
+      "l’ovaire",
+      "le placenta",
+      "le poumon",
+      "le rein"
+     ],
+     "answer": 1,
+     "because": "Il échange avec le sang de la mère."
+    },
+    {
+     "q": "Le calcul des jours est-il un moyen sûr d’éviter une grossesse ?",
+     "choices": [
+      "oui, toujours",
+      "oui, avant 18 ans",
+      "oui, la nuit",
+      "non, le cycle peut varier"
+     ],
+     "answer": 3,
+     "because": "La date de l’ovulation peut changer. Un centre de santé peut conseiller."
+    }
+   ]
+  },
+  {
+   "id": "microbes",
+   "subject": "svt",
+   "title": "Les microbes",
+   "goal": "Savoir comment ils agissent et comment les éviter.",
+   "steps": [
+    "Bactéries, virus, champignons et protozoaires sont des microbes.",
+    "Une bactérie se multiplie par division : 1, 2, 4, 8…",
+    "Certains microbes produisent des toxines.",
+    "Asepsie : empêcher les microbes d’arriver. Antisepsie : les détruire sur le corps."
+   ],
+   "example": {
+    "question": "Une bactérie se divise toutes les 20 minutes. Combien après 1 heure ?",
+    "steps": [
+     "1 heure = 3 divisions.",
+     "1, 2, 4, 8."
+    ],
+    "answer": "8"
+   },
+   "hint": "Double à chaque division.",
+   "questions": [
+    {
+     "q": "Même bactérie : combien après 2 heures ?",
+     "choices": [
+      "12",
+      "6",
+      "64",
+      "128"
+     ],
+     "answer": 2,
+     "because": "6 divisions : 2 × 2 × 2 × 2 × 2 × 2 = 64."
+    },
+    {
+     "q": "Stériliser les instruments avant une opération, c’est…",
+     "choices": [
+      "l’asepsie",
+      "la vaccination",
+      "la digestion",
+      "la contagion"
+     ],
+     "answer": 0,
+     "because": "On empêche les microbes d’entrer."
+    },
+    {
+     "q": "La pasteurisation du lait consiste à…",
+     "choices": [
+      "le sucrer",
+      "le congeler un an",
+      "le chauffer puis le refroidir vite",
+      "le colorer"
+     ],
+     "answer": 2,
+     "because": "La chaleur détruit la plupart des microbes dangereux."
+    },
+    {
+     "q": "Les antibiotiques n’agissent pas sur…",
+     "choices": [
+      "les virus",
+      "les bactéries",
+      "la tuberculose",
+      "les infections bactériennes"
+     ],
+     "answer": 0,
+     "because": "Prendre un antibiotique sans ordonnance est inutile contre un virus, et peut être dangereux."
+    }
+   ]
+  },
+  {
+   "id": "immunite",
+   "subject": "svt",
+   "title": "Vaccin et sérum",
+   "goal": "Distinguer prévenir et soigner.",
+   "steps": [
+    "L’antigène est l’élément étranger. L’anticorps est la défense.",
+    "Vaccin : le corps fabrique ses anticorps. C’est lent mais durable.",
+    "Sérum : on donne des anticorps tout prêts. C’est rapide mais court.",
+    "Le VIH attaque des globules blancs, les lymphocytes T4."
+   ],
+   "example": {
+    "question": "Un blessé non vacciné risque le tétanos. Que donne-t-on pour agir vite ?",
+    "steps": [
+     "Il faut des anticorps tout prêts."
+    ],
+    "answer": "Le sérum"
+   },
+   "hint": "Rapide et court, ou lent et durable ?",
+   "questions": [
+    {
+     "q": "Le vaccin sert surtout à…",
+     "choices": [
+      "guérir une fracture",
+      "nourrir",
+      "endormir",
+      "prévenir"
+     ],
+     "answer": 3,
+     "because": "On vaccine avant la maladie."
+    },
+    {
+     "q": "Quelles cellules fabriquent les anticorps ?",
+     "choices": [
+      "des globules rouges",
+      "des lymphocytes B transformés",
+      "des plaquettes",
+      "des neurones"
+     ],
+     "answer": 1,
+     "because": "Ils deviennent des plasmocytes."
+    },
+    {
+     "q": "Comment le VIH ne se transmet-il pas ?",
+     "choices": [
+      "par le sang",
+      "par rapport sexuel non protégé",
+      "de la mère à l’enfant",
+      "en serrant la main"
+     ],
+     "answer": 3,
+     "because": "On peut toucher et saluer une personne séropositive sans risque."
+    },
+    {
+     "q": "Le rappel de vaccin sert à…",
+     "choices": [
+      "effacer le vaccin",
+      "renforcer la mémoire du corps",
+      "remplacer le sang",
+      "donner la maladie"
+     ],
+     "answer": 1,
+     "because": "La deuxième réponse est plus rapide et plus forte."
+    }
+   ]
+  },
+  {
+   "id": "drepanocytose",
+   "subject": "svt",
+   "title": "La drépanocytose",
+   "goal": "Prévoir le risque pour les enfants.",
+   "steps": [
+    "C’est une maladie héréditaire de l’hémoglobine. Elle n’est pas contagieuse.",
+    "AA : sain. AS : porteur, en général sans maladie. SS : malade.",
+    "Chaque parent donne un seul gène.",
+    "Le test sanguin avant le mariage aide un couple à connaître le risque."
+   ],
+   "example": {
+    "question": "Les deux parents sont AS. Quel est le risque d’avoir un enfant SS à chaque grossesse ?",
+    "steps": [
+     "Cas possibles : AA, AS, AS, SS."
+    ],
+    "answer": "1 sur 4"
+   },
+   "hint": "Fais un petit tableau avec les gènes des parents.",
+   "questions": [
+    {
+     "q": "Parents AA et AS. Risque d’enfant SS ?",
+     "choices": [
+      "0 %",
+      "25 %",
+      "50 %",
+      "100 %"
+     ],
+     "answer": 0,
+     "because": "Un enfant reçoit toujours un A du parent AA."
+    },
+    {
+     "q": "Parents AS et SS. Risque d’enfant SS ?",
+     "choices": [
+      "25 %",
+      "75 %",
+      "50 %",
+      "0 %"
+     ],
+     "answer": 2,
+     "because": "Cas possibles : AS, SS, AS, SS."
+    },
+    {
+     "q": "Les globules rouges d’un malade peuvent prendre la forme…",
+     "choices": [
+      "d’une faucille",
+      "d’une étoile",
+      "d’un carré",
+      "d’un fil"
+     ],
+     "answer": 0,
+     "because": "Ils bouchent alors les petits vaisseaux."
+    },
+    {
+     "q": "Peut-on attraper la drépanocytose par contact ?",
+     "choices": [
+      "oui, par la toux",
+      "oui, par l’eau",
+      "non, elle est héréditaire",
+      "oui, par les moustiques"
+     ],
+     "answer": 2,
+     "because": "Elle vient des gènes des parents."
+    }
+   ]
+  },
+  {
+   "id": "parasites",
+   "subject": "svt",
+   "title": "Paludisme et autres parasitoses",
+   "goal": "Relier la maladie à l’animal qui la transmet.",
+   "steps": [
+    "Paludisme : le parasite Plasmodium, transmis par l’anophèle femelle.",
+    "Trypanosomiase (maladie du sommeil) : la mouche tsé-tsé (glossine).",
+    "Onchocercose (cécité des rivières) : la simulie, une petite mouche.",
+    "Prévenir : moustiquaire imprégnée, pas d’eau stagnante, soins rapides."
+   ],
+   "example": {
+    "question": "Pourquoi vider les vieux pneus pleins d’eau ?",
+    "steps": [
+     "Les moustiques pondent dans l’eau stagnante."
+    ],
+    "answer": "Pour empêcher les moustiques de pondre"
+   },
+   "hint": "Quel animal pique ?",
+   "questions": [
+    {
+     "q": "Le paludisme est transmis par…",
+     "choices": [
+      "la mouche tsé-tsé",
+      "l’anophèle femelle",
+      "l’eau de pluie",
+      "le chien"
+     ],
+     "answer": 1,
+     "because": "C’est un moustique."
+    },
+    {
+     "q": "La maladie du sommeil est transmise par…",
+     "choices": [
+      "la simulie",
+      "l’anophèle",
+      "la puce",
+      "la glossine"
+     ],
+     "answer": 3,
+     "because": "Glossine est l’autre nom de la mouche tsé-tsé."
+    },
+    {
+     "q": "L’onchocercose peut rendre…",
+     "choices": [
+      "sourd",
+      "aveugle",
+      "plus grand",
+      "myope"
+     ],
+     "answer": 1,
+     "because": "On l’appelle la cécité des rivières."
+    },
+    {
+     "q": "Un enfant a une forte fièvre. Que faire ?",
+     "choices": [
+      "attendre une semaine",
+      "lui donner un médicament au hasard",
+      "le priver d’eau",
+      "aller vite au centre de santé"
+     ],
+     "answer": 3,
+     "because": "Le paludisme peut devenir grave en peu de temps."
+    }
+   ]
+  },
+  {
+   "id": "ecologie-geologie",
+   "subject": "svt",
+   "title": "Chaîne alimentaire et séismes",
+   "goal": "Lire une chaîne et décrire un séisme.",
+   "steps": [
+    "Une chaîne alimentaire commence par une plante verte.",
+    "Flèche : « est mangé par ».",
+    "Symbiose : deux êtres vivent ensemble et y gagnent tous les deux.",
+    "Séisme : le foyer est en profondeur, l’épicentre est juste au-dessus, à la surface."
+   ],
+   "example": {
+    "question": "Range : aigle, herbe, sauterelle, lézard.",
+    "steps": [
+     "La plante d’abord."
+    ],
+    "answer": "herbe → sauterelle → lézard → aigle"
+   },
+   "hint": "Cherche la plante, puis qui la mange.",
+   "questions": [
+    {
+     "q": "Dans une chaîne, la plante verte est…",
+     "choices": [
+      "le consommateur I",
+      "le décomposeur",
+      "le producteur",
+      "le prédateur"
+     ],
+     "answer": 2,
+     "because": "Elle fabrique sa matière avec la lumière."
+    },
+    {
+     "q": "Quel appareil enregistre les séismes ?",
+     "choices": [
+      "le sismographe",
+      "le thermomètre",
+      "le baromètre",
+      "le télescope"
+     ],
+     "answer": 0,
+     "because": "Il trace un sismogramme."
+    },
+    {
+     "q": "Le point de la surface situé juste au-dessus du foyer est…",
+     "choices": [
+      "le cratère",
+      "le manteau",
+      "l’épicentre",
+      "la faille"
+     ],
+     "answer": 2,
+     "because": "C’est souvent là que les dégâts sont les plus forts."
+    },
+    {
+     "q": "Si toutes les sauterelles disparaissent, les lézards qui les mangent…",
+     "choices": [
+      "diminuent",
+      "augmentent beaucoup",
+      "deviennent des plantes",
+      "ne changent jamais"
+     ],
+     "answer": 0,
+     "because": "Ils perdent une partie de leur nourriture."
+    }
+   ]
+  },
+  {
+   "id": "participe",
+   "subject": "francais",
+   "title": "L’accord du participe passé",
+   "goal": "Accorder avec être, avoir et les verbes pronominaux.",
+   "steps": [
+    "Avec être : accord avec le sujet.",
+    "Avec avoir : accord avec le COD s’il est placé avant.",
+    "Pronominal : cherche si « se » est COD. « Elle s’est lavée », mais « Elle s’est lavé les mains »."
+   ],
+   "example": {
+    "question": "Les mangues que j’ai (acheter).",
+    "steps": [
+     "COD : « que », mis pour les mangues.",
+     "Il est avant le verbe : féminin pluriel."
+    ],
+    "answer": "achetées"
+   },
+   "hint": "Pose la question « quoi ? » après le verbe.",
+   "questions": [
+    {
+     "q": "Elles sont ___ hier.",
+     "choices": [
+      "arrivés",
+      "arrivé",
+      "arriver",
+      "arrivées"
+     ],
+     "answer": 3,
+     "because": "Avec être, accord avec « elles »."
+    },
+    {
+     "q": "J’ai ___ les lettres.",
+     "choices": [
+      "écrites",
+      "écrit",
+      "écrits",
+      "écrite"
+     ],
+     "answer": 1,
+     "because": "Le COD « les lettres » est après le verbe."
+    },
+    {
+     "q": "La chanson que nous avons ___ est belle.",
+     "choices": [
+      "chanté",
+      "chantés",
+      "chanter",
+      "chantée"
+     ],
+     "answer": 3,
+     "because": "« que » remplace la chanson, avant le verbe."
+    },
+    {
+     "q": "Elle s’est ___ les mains.",
+     "choices": [
+      "lavée",
+      "lavé",
+      "lavées",
+      "lavés"
+     ],
+     "answer": 1,
+     "because": "Le COD est « les mains », après le verbe."
+    },
+    {
+     "q": "Ils se sont ___ longtemps. (parler)",
+     "choices": [
+      "parlés",
+      "parlées",
+      "parler",
+      "parlé"
+     ],
+     "answer": 3,
+     "because": "On parle à quelqu’un : « se » n’est pas COD."
+    }
+   ]
+  },
+  {
+   "id": "subordonnees",
+   "subject": "francais",
+   "title": "Les propositions subordonnées",
+   "goal": "Reconnaître relative, complétive et circonstancielle.",
+   "steps": [
+    "Relative : elle complète un nom. « Le livre que je lis ».",
+    "Complétive : elle complète un verbe. « Je sais que tu viens ».",
+    "Circonstancielle : temps, cause, but, conséquence, condition, comparaison."
+   ],
+   "example": {
+    "question": "« Je reste parce qu’il pleut. » Quelle subordonnée ?",
+    "steps": [
+     "« parce que » donne une raison."
+    ],
+    "answer": "Circonstancielle de cause"
+   },
+   "hint": "Que complète-t-elle : un nom, un verbe ou toute la phrase ?",
+   "questions": [
+    {
+     "q": "« Je pense que tu as raison. » La subordonnée est…",
+     "choices": [
+      "complétive",
+      "relative",
+      "de but",
+      "de temps"
+     ],
+     "answer": 0,
+     "because": "Elle est COD de « pense »."
+    },
+    {
+     "q": "« La ville où je suis né est belle. » La subordonnée est…",
+     "choices": [
+      "complétive",
+      "de condition",
+      "relative",
+      "de cause"
+     ],
+     "answer": 2,
+     "because": "Elle complète le nom « ville »."
+    },
+    {
+     "q": "« Il a tant couru qu’il est tombé. » Elle exprime…",
+     "choices": [
+      "la conséquence",
+      "le but",
+      "la condition",
+      "la comparaison"
+     ],
+     "answer": 0,
+     "because": "Tomber est le résultat."
+    },
+    {
+     "q": "« Si tu travailles, tu réussiras. » Elle exprime…",
+     "choices": [
+      "la cause",
+      "le temps passé",
+      "la condition",
+      "la comparaison"
+     ],
+     "answer": 2,
+     "because": "« Si » introduit la condition."
+    },
+    {
+     "q": "« Parle fort pour que je t’entende. » Elle exprime…",
+     "choices": [
+      "le but",
+      "la cause",
+      "la conséquence",
+      "le lieu"
+     ],
+     "answer": 0,
+     "because": "« Pour que » est suivi du subjonctif."
+    }
+   ]
+  },
+  {
+   "id": "concordance",
+   "subject": "francais",
+   "title": "La concordance des temps",
+   "goal": "Choisir le bon temps.",
+   "steps": [
+    "Si + présent → futur : « Si tu viens, je serai content ».",
+    "Si + imparfait → conditionnel présent.",
+    "Si + plus-que-parfait → conditionnel passé.",
+    "Il a dit qu’il viendrait : le futur devient conditionnel après un verbe au passé."
+   ],
+   "example": {
+    "question": "Si j’avais le temps, je (lire) ce roman.",
+    "steps": [
+     "Si + imparfait.",
+     "Donc conditionnel présent."
+    ],
+    "answer": "lirais"
+   },
+   "hint": "Regarde le temps après « si ». Jamais de « si j’aurais ».",
+   "questions": [
+    {
+     "q": "Si tu m’avais appelé, je ___ venu.",
+     "choices": [
+      "serai",
+      "serais",
+      "suis",
+      "étais"
+     ],
+     "answer": 1,
+     "because": "Si + plus-que-parfait → conditionnel passé."
+    },
+    {
+     "q": "S’il pleut demain, nous ___ à la maison.",
+     "choices": [
+      "resterions",
+      "sommes restés",
+      "restions",
+      "resterons"
+     ],
+     "answer": 3,
+     "because": "Si + présent → futur."
+    },
+    {
+     "q": "Il a promis qu’il ___ le lendemain.",
+     "choices": [
+      "viendra",
+      "viendrait",
+      "vient",
+      "est venu"
+     ],
+     "answer": 1,
+     "because": "Le futur dans le passé se dit au conditionnel."
+    },
+    {
+     "q": "Il faut que tu ___ attention.",
+     "choices": [
+      "fais",
+      "feras",
+      "faisais",
+      "fasses"
+     ],
+     "answer": 3,
+     "because": "« Il faut que » veut le subjonctif."
+    }
+   ]
+  },
+  {
+   "id": "pronoms",
+   "subject": "francais",
+   "title": "Pronoms indéfinis et interrogatifs",
+   "goal": "Reconnaître et accorder ces pronoms.",
+   "steps": [
+    "Indéfinis : chacun, personne, rien, tous, quelqu’un, aucun.",
+    "Interrogatifs : qui, que, quoi, lequel, laquelle.",
+    "Chacun et personne sont suivis d’un verbe au singulier."
+   ],
+   "example": {
+    "question": "Chacun (prendre) son cahier. (présent)",
+    "steps": [
+     "Chacun : singulier."
+    ],
+    "answer": "prend"
+   },
+   "hint": "Le mot remplace-t-il un nom ?",
+   "questions": [
+    {
+     "q": "Dans « Personne n’est venu », « personne » est…",
+     "choices": [
+      "un nom",
+      "un adjectif",
+      "un pronom indéfini",
+      "un verbe"
+     ],
+     "answer": 2,
+     "because": "Il n’a pas de déterminant."
+    },
+    {
+     "q": "« ___ de ces deux robes préfères-tu ? »",
+     "choices": [
+      "Laquelle",
+      "Lequel",
+      "Qui",
+      "Quelle"
+     ],
+     "answer": 0,
+     "because": "Robe est féminin, et on choisit dans un groupe."
+    },
+    {
+     "q": "Dans « Chaque élève écrit », « chaque » est…",
+     "choices": [
+      "un pronom",
+      "un adverbe",
+      "un déterminant",
+      "un nom"
+     ],
+     "answer": 2,
+     "because": "Il est placé devant un nom."
+    },
+    {
+     "q": "« Tous ___ réussi. »",
+     "choices": [
+      "ont",
+      "a",
+      "on",
+      "sont"
+     ],
+     "answer": 0,
+     "because": "Tous est au pluriel : ils ont réussi."
+    }
+   ]
+  },
+  {
+   "id": "figures",
+   "subject": "francais",
+   "title": "Les figures de style",
+   "goal": "Reconnaître les figures les plus demandées.",
+   "steps": [
+    "Comparaison : avec « comme ». Métaphore : sans mot de comparaison.",
+    "Personnification : une chose agit comme une personne.",
+    "Anaphore : le même mot en début de phrase, plusieurs fois.",
+    "Hyperbole : on exagère. Gradation : les mots montent ou descendent en force."
+   ],
+   "example": {
+    "question": "« Le fleuve dort sous la lune. » Quelle figure ?",
+    "steps": [
+     "Dormir est une action d’être vivant."
+    ],
+    "answer": "Une personnification"
+   },
+   "hint": "Y a-t-il « comme » ? Une exagération ? Une répétition ?",
+   "questions": [
+    {
+     "q": "« Il est fort comme un lion. »",
+     "choices": [
+      "métaphore",
+      "anaphore",
+      "hyperbole",
+      "comparaison"
+     ],
+     "answer": 3,
+     "because": "Il y a « comme »."
+    },
+    {
+     "q": "« Je t’ai appelé mille fois ! »",
+     "choices": [
+      "comparaison",
+      "hyperbole",
+      "personnification",
+      "anaphore"
+     ],
+     "answer": 1,
+     "because": "C’est une exagération."
+    },
+    {
+     "q": "« Mon pays, je te chante. Mon pays, je te garde. Mon pays, je t’attends. »",
+     "choices": [
+      "métaphore",
+      "comparaison",
+      "hyperbole",
+      "anaphore"
+     ],
+     "answer": 3,
+     "because": "« Mon pays » revient au début de chaque phrase."
+    },
+    {
+     "q": "« Cette fille est un soleil. »",
+     "choices": [
+      "comparaison",
+      "métaphore",
+      "anaphore",
+      "gradation"
+     ],
+     "answer": 1,
+     "because": "Pas de mot de comparaison."
+    }
+   ]
+  },
+  {
+   "id": "sens",
+   "subject": "francais",
+   "title": "Le sens des mots",
+   "goal": "Distinguer dénotation, connotation et champs.",
+   "steps": [
+    "Dénotation : le sens du dictionnaire.",
+    "Connotation : ce que le mot fait penser.",
+    "Champ lexical : des mots sur le même thème.",
+    "Champ sémantique : tous les sens d’un même mot."
+   ],
+   "example": {
+    "question": "« Pirogue, pagaie, filet, rive » : quel champ ?",
+    "steps": [
+     "Ce sont des mots sur le même thème."
+    ],
+    "answer": "Champ lexical du fleuve"
+   },
+   "hint": "Plusieurs mots, ou un seul mot ?",
+   "questions": [
+    {
+     "q": "Les différents sens du mot « pièce » forment…",
+     "choices": [
+      "son champ sémantique",
+      "un champ lexical",
+      "une rime",
+      "une anaphore"
+     ],
+     "answer": 0,
+     "because": "Un seul mot, plusieurs sens."
+    },
+    {
+     "q": "« Rouge » fait penser au danger. C’est…",
+     "choices": [
+      "une dénotation",
+      "un verbe",
+      "une connotation",
+      "un antonyme"
+     ],
+     "answer": 2,
+     "because": "Ce n’est pas le sens du dictionnaire."
+    },
+    {
+     "q": "« Craie, tableau, maître, cahier » : champ lexical de…",
+     "choices": [
+      "l’école",
+      "la mer",
+      "la cuisine",
+      "la guerre"
+     ],
+     "answer": 0,
+     "because": "Tous ces mots parlent de l’école."
+    },
+    {
+     "q": "Le contraire d’« accepter » est…",
+     "choices": [
+      "recevoir",
+      "prendre",
+      "refuser",
+      "approuver"
+     ],
+     "answer": 2,
+     "because": "Ce sont des antonymes."
+    }
+   ]
+  },
+  {
+   "id": "redaction",
+   "subject": "francais",
+   "title": "Réussir la rédaction",
+   "goal": "Construire un devoir clair.",
+   "steps": [
+    "Lis le sujet deux fois et souligne les mots importants.",
+    "Introduction : présente le sujet et annonce ton plan.",
+    "Développement : une idée par paragraphe, avec un exemple.",
+    "Conclusion : réponds au sujet. Garde 10 minutes pour relire."
+   ],
+   "example": {
+    "question": "Quelle place donner à l’exemple ?",
+    "steps": [
+     "L’idée d’abord, l’exemple juste après."
+    ],
+    "answer": "Juste après l’idée"
+   },
+   "hint": "Chaque partie a un rôle.",
+   "questions": [
+    {
+     "q": "Que met-on dans l’introduction ?",
+     "choices": [
+      "tous les exemples",
+      "le sujet et l’annonce du plan",
+      "la conclusion",
+      "une liste de fautes"
+     ],
+     "answer": 1,
+     "because": "Le lecteur doit savoir où tu vas."
+    },
+    {
+     "q": "Combien d’idées principales par paragraphe ?",
+     "choices": [
+      "cinq",
+      "aucune",
+      "dix",
+      "une"
+     ],
+     "answer": 3,
+     "because": "C’est plus clair."
+    },
+    {
+     "q": "Quel mot montre une opposition ?",
+     "choices": [
+      "de plus",
+      "cependant",
+      "donc",
+      "par exemple"
+     ],
+     "answer": 1,
+     "because": "« Cependant » oppose deux idées."
+    },
+    {
+     "q": "Quel mot introduit une conséquence ?",
+     "choices": [
+      "mais",
+      "car",
+      "pourtant",
+      "donc"
+     ],
+     "answer": 3,
+     "because": "« Donc » annonce le résultat."
+    }
+   ]
+  },
+  {
+   "id": "congo-economie",
+   "subject": "geo",
+   "title": "L’économie du Congo",
+   "goal": "Citer les grandes activités du pays.",
+   "steps": [
+    "Le pétrole est la première richesse d’exportation. Il vient surtout de la côte, près de Pointe-Noire.",
+    "La forêt couvre plus de la moitié du pays et fournit le bois.",
+    "L’agriculture vivrière donne le manioc, la banane, l’arachide.",
+    "Un pays qui dépend d’un seul produit souffre quand son prix baisse : il faut diversifier."
+   ],
+   "example": {
+    "question": "Pourquoi faut-il diversifier l’économie ?",
+    "steps": [
+     "Le prix du pétrole change souvent."
+    ],
+    "answer": "Pour moins dépendre du pétrole"
+   },
+   "hint": "Pense à ce que le pays vend et à ce qu’il mange.",
+   "questions": [
+    {
+     "q": "Quel est le grand port maritime du Congo ?",
+     "choices": [
+      "Ouesso",
+      "Dolisie",
+      "Pointe-Noire",
+      "Owando"
+     ],
+     "answer": 2,
+     "because": "Il est sur l’océan Atlantique."
+    },
+    {
+     "q": "Le manioc est une culture…",
+     "choices": [
+      "vivrière",
+      "industrielle",
+      "interdite",
+      "d’exportation du pétrole"
+     ],
+     "answer": 0,
+     "because": "On la cultive surtout pour se nourrir."
+    },
+    {
+     "q": "Quel produit rapporte le plus à l’exportation ?",
+     "choices": [
+      "le manioc",
+      "le lait",
+      "le pétrole",
+      "le blé"
+     ],
+     "answer": 2,
+     "because": "C’est la première exportation du pays."
+    },
+    {
+     "q": "Couper la forêt sans replanter provoque…",
+     "choices": [
+      "l’érosion et la perte d’espèces",
+      "plus de pluie",
+      "plus de poissons",
+      "rien"
+     ],
+     "answer": 0,
+     "because": "Les racines tiennent le sol."
+    }
+   ]
+  },
+  {
+   "id": "congo-transports",
+   "subject": "geo",
+   "title": "Les transports du Congo",
+   "goal": "Situer les grands axes.",
+   "steps": [
+    "Le Chemin de fer Congo-Océan (CFCO) relie Brazzaville à Pointe-Noire.",
+    "La route nationale 1 relie aussi ces deux villes. La nationale 2 va vers le nord.",
+    "Le fleuve Congo, l’Oubangui et la Sangha servent au transport par bateau.",
+    "De bons transports aident à vendre les récoltes."
+   ],
+   "example": {
+    "question": "Une marchandise arrive par mer et doit aller à Brazzaville. Quel train ?",
+    "steps": [
+     "Le port est à Pointe-Noire."
+    ],
+    "answer": "Le Congo-Océan"
+   },
+   "hint": "Imagine la carte : la mer à l’ouest, Brazzaville au bord du fleuve.",
+   "questions": [
+    {
+     "q": "Le CFCO relie Pointe-Noire à…",
+     "choices": [
+      "Ouesso",
+      "Impfondo",
+      "Libreville",
+      "Brazzaville"
+     ],
+     "answer": 3,
+     "because": "C’est la ligne Congo-Océan."
+    },
+    {
+     "q": "En face de Brazzaville, de l’autre côté du fleuve, on trouve…",
+     "choices": [
+      "Luanda",
+      "Kinshasa",
+      "Bangui",
+      "Yaoundé"
+     ],
+     "answer": 1,
+     "because": "Kinshasa est la capitale de la RD Congo."
+    },
+    {
+     "q": "La Sangha est…",
+     "choices": [
+      "une montagne",
+      "un port de mer",
+      "une route",
+      "une rivière"
+     ],
+     "answer": 3,
+     "because": "Elle passe à Ouesso."
+    },
+    {
+     "q": "Pourquoi les routes comptent-elles pour les paysans ?",
+     "choices": [
+      "pour attirer la pluie",
+      "pour vendre avant que la récolte se gâte",
+      "pour remplacer les champs",
+      "pour rien"
+     ],
+     "answer": 1,
+     "because": "Sans route, les produits frais se perdent."
+    }
+   ]
+  },
+  {
+   "id": "cemac",
+   "subject": "geo",
+   "title": "L’Afrique centrale et la CEMAC",
+   "goal": "Connaître les pays et la monnaie.",
+   "steps": [
+    "La CEMAC compte six pays : Cameroun, Centrafrique, Congo, Gabon, Guinée équatoriale, Tchad.",
+    "Leur monnaie commune est le franc CFA de la BEAC.",
+    "Près de l’équateur, le climat est chaud et humide, avec une grande forêt.",
+    "Le bassin du Congo porte la deuxième forêt tropicale du monde."
+   ],
+   "example": {
+    "question": "La RD Congo est-elle dans la CEMAC ?",
+    "steps": [
+     "Elle n’est pas dans la liste des six."
+    ],
+    "answer": "Non"
+   },
+   "hint": "Récite les six pays.",
+   "questions": [
+    {
+     "q": "Combien de pays dans la CEMAC ?",
+     "choices": [
+      "6",
+      "4",
+      "10",
+      "15"
+     ],
+     "answer": 0,
+     "because": "Cameroun, Centrafrique, Congo, Gabon, Guinée équatoriale, Tchad."
+    },
+    {
+     "q": "Quel pays est membre de la CEMAC ?",
+     "choices": [
+      "le Sénégal",
+      "l’Angola",
+      "le Gabon",
+      "le Rwanda"
+     ],
+     "answer": 2,
+     "because": "Le Gabon est un voisin du Congo."
+    },
+    {
+     "q": "Quelle banque émet la monnaie de la CEMAC ?",
+     "choices": [
+      "la BEAC",
+      "la BCEAO",
+      "la BCE",
+      "la Banque de France"
+     ],
+     "answer": 0,
+     "because": "BEAC : Banque des États de l’Afrique centrale."
+    },
+    {
+     "q": "La plus grande forêt tropicale du monde est en Amazonie. La deuxième est…",
+     "choices": [
+      "au Sahara",
+      "en Europe",
+      "dans le bassin du Congo",
+      "au Tchad"
+     ],
+     "answer": 2,
+     "because": "Elle s’étend sur plusieurs pays d’Afrique centrale."
+    }
+   ]
+  }
+ ]
+}

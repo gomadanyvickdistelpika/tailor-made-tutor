@@ -1,7 +1,7 @@
 // One activity: an optional worked example, then the questions, then a treasure.
 import { h, dayKey } from '../util.js';
 import { t, tr, lang } from '../i18n.js';
-import { makeRound } from '../skills.js';
+import { makeRound, canBeNegative } from '../skills.js';
 import { lessonRound } from '../packs.js';
 import { newSkill, recordAnswer, scheduleSkill } from '../learn.js';
 import { topicsFor, programmeOf, classOf } from '../school.js';
@@ -64,7 +64,9 @@ export function practice({ learner: l, topicId, go, session }) {
 
     const choose = q.options.map((o, k) => h('button', { type: 'button', class: 'opt' + (o.emoji || o.shape ? ' pic' : ''), onclick: () => answer(k) }, optionFace(o)));
     const input = typed && h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', 'aria-label': t('q_type'), placeholder: t('q_type') });
-    const form = typed && h('form', { class: 'typed', onsubmit: (e) => { e.preventDefault(); typedAnswer(); } }, input, h('button', { class: 'btn', type: 'submit' }, t('q_check')));
+    // Some phone number pads have no minus key.
+    const minus = typed && canBeNegative(topicId) && h('button', { type: 'button', class: 'btn quiet minus', 'aria-label': t('q_minus'), onclick: () => { if (over) return; const v = input.value.trim(); input.value = /^[-−–]/.test(v) ? v.slice(1) : '-' + v; input.focus(); } }, '+/−');
+    const form = typed && h('form', { class: 'typed', onsubmit: (e) => { e.preventDefault(); typedAnswer(); } }, minus, input, h('button', { class: 'btn', type: 'submit' }, t('q_check')));
 
     function typedAnswer() {
       if (over) return;
@@ -99,7 +101,7 @@ export function practice({ learner: l, topicId, go, session }) {
       if (!l.progress.days.includes(today)) l.progress.days.push(today);
       store.save();
       choose.forEach((b, k) => { b.setAttribute('aria-disabled', 'true'); if (k === q.answer) b.classList.add('yes'); else b.classList.add('rest'); });
-      if (typed) { input.readOnly = true; form.querySelector('button').hidden = true; }
+      if (typed) { input.readOnly = true; form.querySelectorAll('button').forEach((b) => { b.hidden = true; }); }
       hintBtn.hidden = true;
       const cheer = result !== 'shown'; mood(cheer ? 'cheer' : 'kind'); say.textContent = line(l, cheer ? 'right' : 'shown');
       const last = i === qs.length - 1; const go2 = h('button', { type: 'button', class: 'btn go', onclick: () => { hush(); i++; if (last) close(); else ask(); } }, last ? t('q_finish') : t('q_next'));
@@ -132,7 +134,7 @@ export function practice({ learner: l, topicId, go, session }) {
       h('section', { class: 'card', lang: q.lang },
         h('div', { class: 'card-top' }, h('h1', { class: 'qtitle', tabindex: '-1' }, q.title), sayButton(l, readAll(), q.lang)),
         q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, t('q_read_first')), h('p', {}, q.passage)),
-        visual(q.visual), typed ? form : h('div', { class: 'opts n' + q.options.length + (q.options.some((o) => (o.text || '').length > 22) ? ' long' : '') }, choose),
+        visual(q.visual), typed ? form : h('div', { class: 'opts n' + q.options.length + (q.options.some((o) => (o.text || '').length > 22) ? ' long' : q.options.some((o) => /[^\s-]{8}/.test(o.text || '')) ? ' wide' : '') }, choose),
         help, h('div', { class: 'row' }, hintBtn), after, chatBox)));
     root.querySelector('h1').focus({ preventScroll: true }); scrollTo({ top: 0 });
     if (L.readAloud || q.speak) speak(readAll(), voice);

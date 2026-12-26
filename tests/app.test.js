@@ -9,7 +9,7 @@ import { SKILLS } from '../js/skills.js';
 import { checkPack, lessonRound, packPrompt } from '../js/packs.js';
 import { cleanLearner, cleanData, shareable } from '../js/store.js';
 import { line, checkReply, checkChildText, systemPrompt, allowedUrl, askAI, STYLES, listModels, numberWords } from '../js/tutor.js';
-import { topicsFor, bandFor } from '../js/school.js';
+import { topicsFor, levelsOf } from '../js/school.js';
 import { LANGS } from '../js/i18n.js';
 import { build } from '../tools/build-offline-list.mjs';
 
@@ -73,19 +73,19 @@ test('the tutor has lines for every style, with and without a name', () => {
 
 test('countries, classes and examples fit together', () => {
   const bands = json('data/bands.json'); const programmes = json('data/programmes/index.json').map((id) => json(`data/programmes/${id}.json`));
-  for (const p of programmes) { assert.ok(p.name.en && p.name.fr && p.voice && p.currency, p.id); for (const c of p.classes) { assert.ok(Object.keys(bandFor(c.age, bands)).length >= 6, `${p.id} ${c.id}`); (c.packs || []).forEach((k) => json(`data/packs/${k}.json`)); } }
+  for (const p of programmes) { assert.ok(p.name.en && p.name.fr && p.voice && p.currency, p.id); for (const c of p.classes) { const lv = levelsOf(c, bands); assert.ok(Object.keys(lv).length >= 6, `${p.id} ${c.id}`); for (const [id, v] of Object.entries(lv)) assert.ok(SKILLS[id] && [1, 2, 3].includes(v), `${p.id} ${c.id} ${id}`); (c.packs || []).forEach((k) => json(`data/packs/${k}.json`)); } }
   for (const b of Object.values(bands)) for (const [id, lv] of Object.entries(b)) assert.ok(SKILLS[id] && [1, 2, 3].includes(lv), id);
   for (const id of json('data/learners/index.json')) {
     const raw = json(`data/learners/${id}.json`), l = cleanLearner(raw); const p = programmes.find((x) => x.id === l.school.programme);
     for (const k of ['look', 'buddy', 'learning', 'tutor']) for (const [f, v] of Object.entries(raw[k])) assert.deepEqual(l[k][f], v, `${id} ${k}.${f} is not a valid choice`);
     const c = p.classes.find((x) => x.id === l.school.classId); assert.ok(c, id);
-    assert.ok(topicsFor(l, { bands, age: c.age, packs: [] }).length >= 6, id);
+    assert.ok(topicsFor(l, { bands, cls: c, packs: [] }).length >= 6, id);
   }
 });
 test('topics follow the language and the grown-up choices', () => {
   const bands = json('data/bands.json');
-  const fr = topicsFor(cleanLearner({ language: 'fr' }), { bands, age: 5, packs: [] }).map((x) => x.id); assert.ok(!fr.includes('letter-sounds'));
-  assert.deepEqual(topicsFor(cleanLearner({ school: { skills: { times: 2, adding: 0, nonsense: 3 } } }), { bands, age: 5, packs: [] }).map((x) => [x.id, x.level]), [['times', 2]]);
+  const fr = topicsFor(cleanLearner({ language: 'fr' }), { bands, cls: { age: 5 }, packs: [] }).map((x) => x.id); assert.ok(!fr.includes('letter-sounds'));
+  assert.deepEqual(topicsFor(cleanLearner({ school: { skills: { times: 2, adding: 0, nonsense: 3 } } }), { bands, cls: { age: 5 }, packs: [] }).map((x) => [x.id, x.level]), [['times', 2]]);
 });
 
 test('built-in lesson packs are valid and every question has its right answer on screen', () => {

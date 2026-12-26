@@ -1,0 +1,2703 @@
+{
+ "format": "tailor-made-tutor/pack@1",
+ "id": "congo-cp2",
+ "name": "CP2, Congo-Brazzaville",
+ "language": "fr",
+ "ages": [
+  7,
+  8
+ ],
+ "author": "Tailor-Made Tutor",
+ "licence": "MIT",
+ "about": "Leçons originales. La lecture suit l’ordre du programme éducatif de français CP1-CP2 (ministère, 2022). Aucun professeur ne les a encore relues : comparez avec le livre de classe.",
+ "subjects": [
+  {
+   "id": "lecture",
+   "name": "Lecture",
+   "icon": "📖"
+  },
+  {
+   "id": "langage",
+   "name": "Langage",
+   "icon": "💬"
+  },
+  {
+   "id": "maths",
+   "name": "Mathématiques",
+   "icon": "🔢"
+  },
+  {
+   "id": "sciences",
+   "name": "Éducation scientifique",
+   "icon": "🌱"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "voyelles",
+   "subject": "lecture",
+   "title": "i, u, o, a",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "i comme dans « lit ».",
+    "u comme dans « lune ».",
+    "o comme dans « moto ».",
+    "a comme dans « papa »."
+   ],
+   "example": {
+    "question": "Quelle voyelle entends-tu deux fois dans « papa » ?",
+    "steps": [
+     "Dis le mot lentement : pa, pa.",
+     "La bouche s’ouvre grand : a, a."
+    ],
+    "answer": "a"
+   },
+   "hint": "Dis le mot lentement.",
+   "questions": [
+    {
+     "q": "Quelle voyelle entends-tu deux fois dans « moto » ?",
+     "choices": [
+      "o",
+      "i",
+      "u"
+     ],
+     "answer": 0,
+     "because": "mo, to : on entend o deux fois."
+    },
+    {
+     "q": "Quel mot commence par i ?",
+     "choices": [
+      "ananas",
+      "olive",
+      "image"
+     ],
+     "answer": 2,
+     "because": "image commence par i."
+    },
+    {
+     "q": "Quelle voyelle manque ? l_ne 🌙",
+     "choices": [
+      "a",
+      "u",
+      "i"
+     ],
+     "answer": 1,
+     "because": "l, u, n, e : lune."
+    },
+    {
+     "q": "Quel mot commence par a ?",
+     "choices": [
+      "ami",
+      "usine",
+      "orange"
+     ],
+     "answer": 0,
+     "because": "ami commence par a."
+    },
+    {
+     "q": "Quelle voyelle manque ? l_t 🛏️",
+     "choices": [
+      "o",
+      "u",
+      "i"
+     ],
+     "answer": 2,
+     "because": "l, i, t : lit."
+    }
+   ]
+  },
+  {
+   "id": "e-accents",
+   "subject": "lecture",
+   "title": "e, é, è, ê",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "é se dit comme dans « école ».",
+    "è se dit comme dans « mère ».",
+    "ê se dit comme dans « tête ».",
+    "e se dit comme dans « petit »."
+   ],
+   "example": {
+    "question": "Dans « bébé », quel e vois-tu ?",
+    "steps": [
+     "Regarde le petit trait sur le e.",
+     "Il monte : é."
+    ],
+    "answer": "é"
+   },
+   "hint": "Regarde bien le chapeau ou le petit trait.",
+   "questions": [
+    {
+     "q": "Quel mot commence par é ?",
+     "choices": [
+      "elle",
+      "école",
+      "ami"
+     ],
+     "answer": 1,
+     "because": "école commence par é."
+    },
+    {
+     "q": "Quelle lettre manque ? t_te",
+     "choices": [
+      "ê",
+      "é",
+      "u"
+     ],
+     "answer": 0,
+     "because": "On écrit tête, avec un chapeau."
+    },
+    {
+     "q": "Quelle lettre manque ? m_re (la maman)",
+     "choices": [
+      "i",
+      "o",
+      "è"
+     ],
+     "answer": 2,
+     "because": "On écrit mère."
+    },
+    {
+     "q": "Quel mot contient é ?",
+     "choices": [
+      "lune",
+      "bébé",
+      "papa"
+     ],
+     "answer": 1,
+     "because": "bébé a deux é."
+    },
+    {
+     "q": "Quel mot contient ê ?",
+     "choices": [
+      "fête",
+      "été",
+      "père"
+     ],
+     "answer": 0,
+     "because": "fête a un ê avec un chapeau."
+    }
+   ]
+  },
+  {
+   "id": "t-d",
+   "subject": "lecture",
+   "title": "t et d",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "t avec a fait ta : table.",
+    "d avec o fait do : dodo.",
+    "t et d se ressemblent. Écoute bien."
+   ],
+   "example": {
+    "question": "t et o, ça fait…",
+    "steps": [
+     "Dis t, puis o, sans t’arrêter."
+    ],
+    "answer": "to"
+   },
+   "hint": "Dis les deux lettres l’une après l’autre.",
+   "questions": [
+    {
+     "q": "d et i, ça fait…",
+     "choices": [
+      "ti",
+      "do",
+      "di"
+     ],
+     "answer": 2,
+     "because": "d puis i : di."
+    },
+    {
+     "q": "t et a, ça fait…",
+     "choices": [
+      "da",
+      "ta",
+      "tu"
+     ],
+     "answer": 1,
+     "because": "t puis a : ta."
+    },
+    {
+     "q": "Quel mot commence par t ?",
+     "choices": [
+      "tomate",
+      "dame",
+      "midi"
+     ],
+     "answer": 0,
+     "because": "tomate commence par t."
+    },
+    {
+     "q": "Quelle syllabe manque ? mo__ 🏍️",
+     "choices": [
+      "do",
+      "ta",
+      "to"
+     ],
+     "answer": 2,
+     "because": "mo et to : moto."
+    },
+    {
+     "q": "Quel mot commence par d ?",
+     "choices": [
+      "tasse",
+      "dame",
+      "tête"
+     ],
+     "answer": 1,
+     "because": "dame commence par d."
+    }
+   ]
+  },
+  {
+   "id": "m-n",
+   "subject": "lecture",
+   "title": "m et n",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "m a trois jambes : m.",
+    "n a deux jambes : n.",
+    "ma, me, mi, mo, mu. na, ne, ni, no, nu."
+   ],
+   "example": {
+    "question": "m et a, ça fait…",
+    "steps": [
+     "Ferme la bouche pour m, puis ouvre pour a."
+    ],
+    "answer": "ma"
+   },
+   "hint": "Compte les jambes de la lettre.",
+   "questions": [
+    {
+     "q": "n et i, ça fait…",
+     "choices": [
+      "ni",
+      "mi",
+      "nu"
+     ],
+     "answer": 0,
+     "because": "n puis i : ni."
+    },
+    {
+     "q": "Quel mot commence par m ?",
+     "choices": [
+      "nid",
+      "nuit",
+      "manioc"
+     ],
+     "answer": 2,
+     "because": "manioc commence par m."
+    },
+    {
+     "q": "Quel mot commence par n ?",
+     "choices": [
+      "main",
+      "nez",
+      "mur"
+     ],
+     "answer": 1,
+     "because": "nez commence par n."
+    },
+    {
+     "q": "Quelle syllabe manque ? to_te 🍅",
+     "choices": [
+      "ma",
+      "na",
+      "mi"
+     ],
+     "answer": 0,
+     "because": "to, ma, te : tomate."
+    },
+    {
+     "q": "Quel mot lis-tu ? m, a, m, a, n",
+     "choices": [
+      "manie",
+      "maison",
+      "maman"
+     ],
+     "answer": 2,
+     "because": "ma puis man : maman."
+    }
+   ]
+  },
+  {
+   "id": "l-r",
+   "subject": "lecture",
+   "title": "l et r",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "l : la langue touche le haut de la bouche.",
+    "r : le son gratte un peu dans la gorge.",
+    "la, le, li, lo, lu. ra, re, ri, ro, ru."
+   ],
+   "example": {
+    "question": "r et i, ça fait…",
+    "steps": [
+     "Dis r, puis i."
+    ],
+    "answer": "ri"
+   },
+   "hint": "Dis le début du mot tout haut.",
+   "questions": [
+    {
+     "q": "l et u, ça fait…",
+     "choices": [
+      "ru",
+      "lu",
+      "li"
+     ],
+     "answer": 1,
+     "because": "l puis u : lu."
+    },
+    {
+     "q": "Quel mot commence par r ?",
+     "choices": [
+      "riz",
+      "lit",
+      "lune"
+     ],
+     "answer": 0,
+     "because": "riz commence par r."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🌙",
+     "choices": [
+      "rue",
+      "riz",
+      "lune"
+     ],
+     "answer": 2,
+     "because": "l, u, n, e : lune."
+    },
+    {
+     "q": "Quelle lettre manque ? _adio 📻",
+     "choices": [
+      "l",
+      "r",
+      "d"
+     ],
+     "answer": 1,
+     "because": "r : radio."
+    },
+    {
+     "q": "Quel mot commence par l ?",
+     "choices": [
+      "livre",
+      "robe",
+      "rame"
+     ],
+     "answer": 0,
+     "because": "livre commence par l."
+    }
+   ]
+  },
+  {
+   "id": "p-b",
+   "subject": "lecture",
+   "title": "p et b",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "p : la barre descend, le ventre est en haut.",
+    "b : la barre monte, le ventre est en bas.",
+    "pa, pe, pi. ba, be, bi."
+   ],
+   "example": {
+    "question": "b et a, ça fait…",
+    "steps": [
+     "Dis b, puis a."
+    ],
+    "answer": "ba"
+   },
+   "hint": "Regarde si la barre monte ou descend.",
+   "questions": [
+    {
+     "q": "p et i, ça fait…",
+     "choices": [
+      "bi",
+      "po",
+      "pi"
+     ],
+     "answer": 2,
+     "because": "p puis i : pi."
+    },
+    {
+     "q": "Quel mot commence par b ?",
+     "choices": [
+      "papa",
+      "banane",
+      "pilon"
+     ],
+     "answer": 1,
+     "because": "banane commence par b."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🍌",
+     "choices": [
+      "banane",
+      "panier",
+      "bidon"
+     ],
+     "answer": 0,
+     "because": "ba, na, ne : banane."
+    },
+    {
+     "q": "Quelle lettre manque ? _anier 🧺",
+     "choices": [
+      "b",
+      "d",
+      "p"
+     ],
+     "answer": 2,
+     "because": "p : panier."
+    },
+    {
+     "q": "Quel mot commence par p ?",
+     "choices": [
+      "bateau",
+      "pirogue",
+      "balle"
+     ],
+     "answer": 1,
+     "because": "pirogue commence par p."
+    }
+   ]
+  },
+  {
+   "id": "ou-oi",
+   "subject": "lecture",
+   "title": "ou et oi",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "o et u ensemble font ou : loup.",
+    "o et i ensemble font oi : roi.",
+    "Deux lettres, un seul son."
+   ],
+   "example": {
+    "question": "Que lis-tu dans « poule » : ou, ou bien oi ?",
+    "steps": [
+     "Je vois o et u ensemble.",
+     "Ils font ou."
+    ],
+    "answer": "ou"
+   },
+   "hint": "Regarde la lettre après le o.",
+   "questions": [
+    {
+     "q": "Quel mot contient ou ?",
+     "choices": [
+      "mouton",
+      "voiture",
+      "moto"
+     ],
+     "answer": 0,
+     "because": "m, ou, ton : mouton."
+    },
+    {
+     "q": "Quel mot contient oi ?",
+     "choices": [
+      "poule",
+      "souris",
+      "poisson"
+     ],
+     "answer": 2,
+     "because": "p, oi, sson : poisson."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🐟",
+     "choices": [
+      "boisson",
+      "poisson",
+      "mouton"
+     ],
+     "answer": 1,
+     "because": "poisson commence par p."
+    },
+    {
+     "q": "Que faut-il ? un r__ 👑",
+     "choices": [
+      "oi",
+      "ou",
+      "o"
+     ],
+     "answer": 0,
+     "because": "r et oi : roi."
+    },
+    {
+     "q": "Que faut-il ? une p__le 🐔",
+     "choices": [
+      "oi",
+      "u",
+      "ou"
+     ],
+     "answer": 2,
+     "because": "p, ou, le : poule."
+    }
+   ]
+  },
+  {
+   "id": "ch-h",
+   "subject": "lecture",
+   "title": "h et ch",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "Le h tout seul ne se dit pas : habit.",
+    "c et h ensemble font ch : chat."
+   ],
+   "example": {
+    "question": "Comment commence « cheval » ?",
+    "steps": [
+     "Je vois c et h ensemble.",
+     "Ils font ch, comme chut !"
+    ],
+    "answer": "ch"
+   },
+   "hint": "Pense au bruit « chut ! ».",
+   "questions": [
+    {
+     "q": "Quel mot va avec l’image ? 🐱",
+     "choices": [
+      "rat",
+      "chat",
+      "plat"
+     ],
+     "answer": 1,
+     "because": "ch et a : chat."
+    },
+    {
+     "q": "Dans quel mot le h ne se dit pas ?",
+     "choices": [
+      "habit",
+      "cheval",
+      "chaise"
+     ],
+     "answer": 0,
+     "because": "Dans habit, on dit « abit »."
+    },
+    {
+     "q": "Quel mot commence par ch ?",
+     "choices": [
+      "cahier",
+      "sac",
+      "chemise"
+     ],
+     "answer": 2,
+     "because": "chemise commence par ch."
+    },
+    {
+     "q": "Que faut-il ? un __ien 🐶",
+     "choices": [
+      "h",
+      "ch",
+      "c"
+     ],
+     "answer": 1,
+     "because": "ch et ien : chien."
+    },
+    {
+     "q": "Quel mot contient ch ?",
+     "choices": [
+      "vache",
+      "homme",
+      "herbe"
+     ],
+     "answer": 0,
+     "because": "va, che : vache."
+    }
+   ]
+  },
+  {
+   "id": "f-ph",
+   "subject": "lecture",
+   "title": "f et ph",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "f fait f : fête.",
+    "p et h ensemble font aussi f : photo."
+   ],
+   "example": {
+    "question": "Comment se lit ph dans « photo » ?",
+    "steps": [
+     "p et h ensemble font un seul son.",
+     "C’est le même son que f."
+    ],
+    "answer": "f"
+   },
+   "hint": "p et h ensemble ont un secret : ils font f.",
+   "questions": [
+    {
+     "q": "Quel mot commence par le même son que « fille » ?",
+     "choices": [
+      "pilon",
+      "porte",
+      "photo"
+     ],
+     "answer": 2,
+     "because": "ph se lit f : photo."
+    },
+    {
+     "q": "Quel mot commence par f ?",
+     "choices": [
+      "verre",
+      "forêt",
+      "porte"
+     ],
+     "answer": 1,
+     "because": "forêt commence par f."
+    },
+    {
+     "q": "Que faut-il ? un télé__one 📞",
+     "choices": [
+      "ph",
+      "v",
+      "p"
+     ],
+     "answer": 0,
+     "because": "On écrit téléphone avec ph."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🔥",
+     "choices": [
+      "jeu",
+      "peu",
+      "feu"
+     ],
+     "answer": 2,
+     "because": "f et eu : feu."
+    },
+    {
+     "q": "Quel mot contient ph ?",
+     "choices": [
+      "fourmi",
+      "éléphant",
+      "girafe"
+     ],
+     "answer": 1,
+     "because": "éléphant s’écrit avec ph."
+    }
+   ]
+  },
+  {
+   "id": "c-k-qu",
+   "subject": "lecture",
+   "title": "c, k et qu",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "c devant a, o, u se dit k : café.",
+    "k se dit k : kilo.",
+    "q et u ensemble se disent k : quatre."
+   ],
+   "example": {
+    "question": "Quel son entends-tu au début de « quatre » ?",
+    "steps": [
+     "q et u ensemble font un seul son.",
+     "C’est le son k."
+    ],
+    "answer": "k"
+   },
+   "hint": "Trois écritures, un seul son.",
+   "questions": [
+    {
+     "q": "Quel mot commence par le son k ?",
+     "choices": [
+      "cahier",
+      "cerise",
+      "gâteau"
+     ],
+     "answer": 0,
+     "because": "c devant a se dit k : cahier."
+    },
+    {
+     "q": "Que faut-il ? __atre (4)",
+     "choices": [
+      "k",
+      "c",
+      "qu"
+     ],
+     "answer": 2,
+     "because": "On écrit quatre avec qu."
+    },
+    {
+     "q": "Que faut-il ? un _ilo de riz",
+     "choices": [
+      "c",
+      "k",
+      "q"
+     ],
+     "answer": 1,
+     "because": "On écrit kilo avec k."
+    },
+    {
+     "q": "Quel mot commence par qu ?",
+     "choices": [
+      "question",
+      "carotte",
+      "kilo"
+     ],
+     "answer": 0,
+     "because": "question commence par qu."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🥥",
+     "choices": [
+      "kilo",
+      "cacao",
+      "coco"
+     ],
+     "answer": 2,
+     "because": "co, co : coco."
+    }
+   ]
+  },
+  {
+   "id": "j-g",
+   "subject": "lecture",
+   "title": "j, g, gu et gn",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "j comme dans « jupe ».",
+    "g devant e et i se dit j : girafe.",
+    "g devant a, o, u est dur : gâteau.",
+    "gu garde le son dur : guitare. gn comme dans « montagne »."
+   ],
+   "example": {
+    "question": "Dans « girafe », le g se dit comme…",
+    "steps": [
+     "Après g, je vois i.",
+     "g devant i se dit j."
+    ],
+    "answer": "j"
+   },
+   "hint": "Regarde la lettre après le g.",
+   "questions": [
+    {
+     "q": "Quel mot commence par le même son que « jupe » ?",
+     "choices": [
+      "gâteau",
+      "girafe",
+      "guitare"
+     ],
+     "answer": 1,
+     "because": "g devant i se dit j."
+    },
+    {
+     "q": "Quel mot contient gn ?",
+     "choices": [
+      "montagne",
+      "mangue",
+      "garçon"
+     ],
+     "answer": 0,
+     "because": "monta, gne : montagne."
+    },
+    {
+     "q": "Que faut-il ? une __itare 🎸",
+     "choices": [
+      "g",
+      "j",
+      "gu"
+     ],
+     "answer": 2,
+     "because": "Avec gu, le son reste dur : guitare."
+    },
+    {
+     "q": "Quel mot commence par un g dur ?",
+     "choices": [
+      "genou",
+      "gare",
+      "girafe"
+     ],
+     "answer": 1,
+     "because": "g devant a est dur : gare."
+    },
+    {
+     "q": "Quelle lettre manque ? un _ardin",
+     "choices": [
+      "j",
+      "g",
+      "gu"
+     ],
+     "answer": 0,
+     "because": "On écrit jardin avec j."
+    }
+   ]
+  },
+  {
+   "id": "s-c",
+   "subject": "lecture",
+   "title": "s, c et ç",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "s au début se dit s : sac.",
+    "c devant e et i se dit s : citron.",
+    "ç se dit toujours s : garçon."
+   ],
+   "example": {
+    "question": "Dans « citron », le c se dit…",
+    "steps": [
+     "Après c, je vois i.",
+     "c devant i se dit s."
+    ],
+    "answer": "s"
+   },
+   "hint": "Regarde la lettre après le c.",
+   "questions": [
+    {
+     "q": "Quel mot commence par le son s ?",
+     "choices": [
+      "café",
+      "colle",
+      "cerise"
+     ],
+     "answer": 2,
+     "because": "c devant e se dit s : cerise."
+    },
+    {
+     "q": "Quelle lettre manque ? gar_on",
+     "choices": [
+      "c",
+      "ç",
+      "k"
+     ],
+     "answer": 1,
+     "because": "ç se dit s devant o : garçon."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🍋",
+     "choices": [
+      "citron",
+      "savon",
+      "camion"
+     ],
+     "answer": 0,
+     "because": "ci, tron : citron."
+    },
+    {
+     "q": "Quel mot commence par s ?",
+     "choices": [
+      "cacao",
+      "zèbre",
+      "savon"
+     ],
+     "answer": 2,
+     "because": "savon commence par s."
+    },
+    {
+     "q": "Dans quel mot le c se dit k ?",
+     "choices": [
+      "ciel",
+      "colle",
+      "cerise"
+     ],
+     "answer": 1,
+     "because": "c devant o se dit k."
+    }
+   ]
+  },
+  {
+   "id": "on-an",
+   "subject": "lecture",
+   "title": "on, an et en",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "on comme dans « maison ».",
+    "an comme dans « maman ».",
+    "en se dit souvent an : enfant.",
+    "Devant p, b et m, on écrit m : jambe, pompe."
+   ],
+   "example": {
+    "question": "Que faut-il ? un ball__ ⚽",
+    "steps": [
+     "Dis le mot : bal, lon.",
+     "À la fin j’entends on."
+    ],
+    "answer": "on"
+   },
+   "hint": "Écoute la fin ou le milieu du mot.",
+   "questions": [
+    {
+     "q": "Quel mot contient on ?",
+     "choices": [
+      "maison",
+      "maman",
+      "enfant"
+     ],
+     "answer": 0,
+     "because": "mai, son : maison."
+    },
+    {
+     "q": "Quel mot contient an ?",
+     "choices": [
+      "savon",
+      "mouton",
+      "maman"
+     ],
+     "answer": 2,
+     "because": "ma, man : maman."
+    },
+    {
+     "q": "Que faut-il ? la j__be 🦵",
+     "choices": [
+      "an",
+      "am",
+      "on"
+     ],
+     "answer": 1,
+     "because": "Devant b, on écrit am : jambe."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🦁",
+     "choices": [
+      "lion",
+      "pion",
+      "savon"
+     ],
+     "answer": 0,
+     "because": "li, on : lion."
+    },
+    {
+     "q": "Que faut-il ? un __fant",
+     "choices": [
+      "on",
+      "in",
+      "en"
+     ],
+     "answer": 2,
+     "because": "On écrit enfant avec en."
+    }
+   ]
+  },
+  {
+   "id": "x-z",
+   "subject": "lecture",
+   "title": "x et z",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "z fait le bruit de l’abeille : zèbre.",
+    "x se dit ks dans « taxi ».",
+    "À la fin, x ne se dit souvent pas : deux."
+   ],
+   "example": {
+    "question": "Que lis-tu : z, é, r, o ?",
+    "steps": [
+     "zé, puis ro."
+    ],
+    "answer": "zéro"
+   },
+   "hint": "Pense au bruit de l’abeille.",
+   "questions": [
+    {
+     "q": "Quel mot commence par z ?",
+     "choices": [
+      "sac",
+      "zèbre",
+      "savon"
+     ],
+     "answer": 1,
+     "because": "zèbre commence par z."
+    },
+    {
+     "q": "Quelle lettre manque ? un ta_i 🚕",
+     "choices": [
+      "x",
+      "z",
+      "s"
+     ],
+     "answer": 0,
+     "because": "On écrit taxi avec x."
+    },
+    {
+     "q": "Quel nombre s’écrit avec un z au début ?",
+     "choices": [
+      "six",
+      "dix",
+      "zéro"
+     ],
+     "answer": 2,
+     "because": "zéro commence par z."
+    },
+    {
+     "q": "Quel mot finit par x ?",
+     "choices": [
+      "nez",
+      "deux",
+      "bus"
+     ],
+     "answer": 1,
+     "because": "deux finit par un x qu’on n’entend pas."
+    }
+   ]
+  },
+  {
+   "id": "eu-in",
+   "subject": "lecture",
+   "title": "eu, in et ain",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "eu comme dans « feu ».",
+    "œu comme dans « cœur ».",
+    "in comme dans « lapin ».",
+    "ain et ein se disent pareil : pain, plein."
+   ],
+   "example": {
+    "question": "Que faut-il ? un lap__ 🐰",
+    "steps": [
+     "Dis le mot : la, pin.",
+     "À la fin j’entends in."
+    ],
+    "answer": "in"
+   },
+   "hint": "Dis le mot et écoute la fin.",
+   "questions": [
+    {
+     "q": "Quel mot contient eu ?",
+     "choices": [
+      "four",
+      "foin",
+      "feu"
+     ],
+     "answer": 2,
+     "because": "f et eu : feu."
+    },
+    {
+     "q": "Quel mot finit par le même son que « lapin » ?",
+     "choices": [
+      "lion",
+      "pain",
+      "maman"
+     ],
+     "answer": 1,
+     "because": "ain se dit comme in."
+    },
+    {
+     "q": "Quel mot va avec l’image ? ❤️",
+     "choices": [
+      "cœur",
+      "sœur",
+      "fleur"
+     ],
+     "answer": 0,
+     "because": "cœur commence par c."
+    },
+    {
+     "q": "Que faut-il ? la m__n ✋",
+     "choices": [
+      "i",
+      "a",
+      "ai"
+     ],
+     "answer": 2,
+     "because": "On écrit main avec ain."
+    },
+    {
+     "q": "Quel mot contient in ?",
+     "choices": [
+      "mouton",
+      "matin",
+      "maman"
+     ],
+     "answer": 1,
+     "because": "ma, tin : matin."
+    }
+   ]
+  },
+  {
+   "id": "ai-au",
+   "subject": "lecture",
+   "title": "ai, ei, au et eau",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "ai et ei se disent è : lait, neige.",
+    "au et eau se disent o : jaune, bateau."
+   ],
+   "example": {
+    "question": "Comment se dit eau dans « bateau » ?",
+    "steps": [
+     "e, a et u font un seul son.",
+     "C’est le son o."
+    ],
+    "answer": "o"
+   },
+   "hint": "Plusieurs lettres, un seul son.",
+   "questions": [
+    {
+     "q": "Quel mot finit par le son o ?",
+     "choices": [
+      "bateau",
+      "maison",
+      "lait"
+     ],
+     "answer": 0,
+     "because": "eau se dit o."
+    },
+    {
+     "q": "Quel mot contient ai ?",
+     "choices": [
+      "mouton",
+      "bateau",
+      "maison"
+     ],
+     "answer": 2,
+     "because": "m, ai, son : maison."
+    },
+    {
+     "q": "Que faut-il ? un cad__ 🎁",
+     "choices": [
+      "o",
+      "eau",
+      "au"
+     ],
+     "answer": 1,
+     "because": "On écrit cadeau avec eau."
+    },
+    {
+     "q": "Que faut-il ? la couleur j__ne 🟡",
+     "choices": [
+      "au",
+      "ou",
+      "ai"
+     ],
+     "answer": 0,
+     "because": "On écrit jaune avec au."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🥛",
+     "choices": [
+      "lit",
+      "loup",
+      "lait"
+     ],
+     "answer": 2,
+     "because": "l et ait : lait."
+    }
+   ]
+  },
+  {
+   "id": "br-tr",
+   "subject": "lecture",
+   "title": "br, cr, pr, dr, tr",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "Deux consonnes se suivent, on les dit vite.",
+    "br : bras. cr : crabe. pr : prune.",
+    "dr : drapeau. tr : train."
+   ],
+   "example": {
+    "question": "t, r et ain, ça fait…",
+    "steps": [
+     "Dis tr très vite, puis ain."
+    ],
+    "answer": "train"
+   },
+   "hint": "Dis les deux lettres très vite.",
+   "questions": [
+    {
+     "q": "Quel mot va avec l’image ? 🦀",
+     "choices": [
+      "arabe",
+      "crabe",
+      "carte"
+     ],
+     "answer": 1,
+     "because": "cr et abe : crabe."
+    },
+    {
+     "q": "Que faut-il ? le __apeau du Congo",
+     "choices": [
+      "dr",
+      "br",
+      "tr"
+     ],
+     "answer": 0,
+     "because": "dr : drapeau."
+    },
+    {
+     "q": "Que faut-il ? le __ain Congo-Océan 🚆",
+     "choices": [
+      "dr",
+      "cr",
+      "tr"
+     ],
+     "answer": 2,
+     "because": "tr : train."
+    },
+    {
+     "q": "Quel mot commence par br ?",
+     "choices": [
+      "bas",
+      "bras",
+      "pré"
+     ],
+     "answer": 1,
+     "because": "bras commence par br."
+    },
+    {
+     "q": "Quel mot commence par pr ?",
+     "choices": [
+      "prune",
+      "plume",
+      "brune"
+     ],
+     "answer": 0,
+     "because": "prune commence par pr."
+    }
+   ]
+  },
+  {
+   "id": "bl-pl",
+   "subject": "lecture",
+   "title": "bl, cl, fl, gl, pl",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "bl : table. cl : clou.",
+    "fl : fleuve. gl : glace. pl : pluie."
+   ],
+   "example": {
+    "question": "f, l et eur, ça fait…",
+    "steps": [
+     "Dis fl très vite, puis eur."
+    ],
+    "answer": "fleur"
+   },
+   "hint": "La deuxième lettre est un l.",
+   "questions": [
+    {
+     "q": "Quel mot va avec l’image ? 🌸",
+     "choices": [
+      "peur",
+      "feu",
+      "fleur"
+     ],
+     "answer": 2,
+     "because": "fl et eur : fleur."
+    },
+    {
+     "q": "Que faut-il ? la __uie ☔",
+     "choices": [
+      "bl",
+      "pl",
+      "pr"
+     ],
+     "answer": 1,
+     "because": "pl : pluie."
+    },
+    {
+     "q": "Que faut-il ? une __é 🔑",
+     "choices": [
+      "cl",
+      "cr",
+      "gl"
+     ],
+     "answer": 0,
+     "because": "cl : clé."
+    },
+    {
+     "q": "Quel mot contient bl ?",
+     "choices": [
+      "balle",
+      "bras",
+      "table"
+     ],
+     "answer": 2,
+     "because": "ta, ble : table."
+    },
+    {
+     "q": "Le Congo est un grand…",
+     "choices": [
+      "feu",
+      "fleuve",
+      "frère"
+     ],
+     "answer": 1,
+     "because": "fl : fleuve."
+    }
+   ]
+  },
+  {
+   "id": "y-w",
+   "subject": "lecture",
+   "title": "y et w",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "y se dit souvent i : pyjama.",
+    "w est rare : wagon, kiwi."
+   ],
+   "example": {
+    "question": "Dans « pyjama », y se dit…",
+    "steps": [
+     "Dis le mot : pi, ja, ma."
+    ],
+    "answer": "i"
+   },
+   "hint": "Dis le mot à voix haute.",
+   "questions": [
+    {
+     "q": "Quel mot va avec l’image ? 🥝",
+     "choices": [
+      "kiwi",
+      "riz",
+      "kilo"
+     ],
+     "answer": 0,
+     "because": "ki, wi : kiwi."
+    },
+    {
+     "q": "Quelle lettre manque ? un p_jama",
+     "choices": [
+      "w",
+      "u",
+      "y"
+     ],
+     "answer": 2,
+     "because": "On écrit pyjama avec y."
+    },
+    {
+     "q": "Quelle lettre manque ? un _agon 🚃",
+     "choices": [
+      "y",
+      "w",
+      "m"
+     ],
+     "answer": 1,
+     "because": "On écrit wagon avec w."
+    },
+    {
+     "q": "Quel mot contient un y ?",
+     "choices": [
+      "stylo",
+      "wagon",
+      "livre"
+     ],
+     "answer": 0,
+     "because": "st, y, lo : stylo."
+    }
+   ]
+  },
+  {
+   "id": "ac-al",
+   "subject": "lecture",
+   "title": "ac, ec, ic, oc et al, el, il, ol, ul",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "Ici la voyelle vient en premier.",
+    "a puis c : ac, comme dans « sac ».",
+    "e puis l : el, comme dans « sel »."
+   ],
+   "example": {
+    "question": "s, a, c, ça fait…",
+    "steps": [
+     "sa, puis c à la fin."
+    ],
+    "answer": "sac"
+   },
+   "hint": "Lis dans l’ordre, de gauche à droite.",
+   "questions": [
+    {
+     "q": "Quel mot finit par ac ?",
+     "choices": [
+      "car",
+      "sac",
+      "sel"
+     ],
+     "answer": 1,
+     "because": "s, a, c : sac."
+    },
+    {
+     "q": "Quel mot finit par el ?",
+     "choices": [
+      "sel",
+      "sac",
+      "les"
+     ],
+     "answer": 0,
+     "because": "s, e, l : sel."
+    },
+    {
+     "q": "a et l, ça fait…",
+     "choices": [
+      "la",
+      "el",
+      "al"
+     ],
+     "answer": 2,
+     "because": "a d’abord, l ensuite : al."
+    },
+    {
+     "q": "i et l, ça fait…",
+     "choices": [
+      "li",
+      "il",
+      "al"
+     ],
+     "answer": 1,
+     "because": "i d’abord, l ensuite : il."
+    },
+    {
+     "q": "Quel mot va avec l’image ? 🐓",
+     "choices": [
+      "coq",
+      "sac",
+      "col"
+     ],
+     "answer": 0,
+     "because": "c, o, q : coq."
+    }
+   ]
+  },
+  {
+   "id": "ion-tion",
+   "subject": "lecture",
+   "title": "ion et tion",
+   "goal": "Lire ce son dans des mots.",
+   "steps": [
+    "ion comme dans « camion ».",
+    "tion se dit « sion » : addition."
+   ],
+   "example": {
+    "question": "Comment se dit tion dans « addition » ?",
+    "steps": [
+     "Dis : ad, di, sion."
+    ],
+    "answer": "sion"
+   },
+   "hint": "Dans tion, le t fait souvent le son s.",
+   "questions": [
+    {
+     "q": "Quel mot va avec l’image ? 🚚",
+     "choices": [
+      "lion",
+      "avion",
+      "camion"
+     ],
+     "answer": 2,
+     "because": "ca, mion : camion."
+    },
+    {
+     "q": "Quel mot va avec l’image ? ✈️",
+     "choices": [
+      "camion",
+      "avion",
+      "savon"
+     ],
+     "answer": 1,
+     "because": "a, vion : avion."
+    },
+    {
+     "q": "Quel mot finit par tion ?",
+     "choices": [
+      "addition",
+      "camion",
+      "maison"
+     ],
+     "answer": 0,
+     "because": "addi, tion : addition."
+    },
+    {
+     "q": "Dans « attention », tion se dit…",
+     "choices": [
+      "ton",
+      "ti",
+      "sion"
+     ],
+     "answer": 2,
+     "because": "On dit « atten, sion »."
+    }
+   ]
+  },
+  {
+   "id": "texte-pirogue",
+   "subject": "lecture",
+   "title": "Lire un petit texte : la pirogue",
+   "goal": "Lire et comprendre un petit texte.",
+   "steps": [
+    "Lis tout le texte une fois.",
+    "Cherche : qui ? où ? quand ?",
+    "Relis la phrase qui donne la réponse."
+   ],
+   "example": {
+    "question": "Quand le papa part-il ?",
+    "steps": [
+     "Je cherche un mot qui dit le moment.",
+     "Je lis : « Le matin »."
+    ],
+    "answer": "Le matin"
+   },
+   "hint": "Relis le texte et montre la phrase avec ton doigt.",
+   "passage": "Le matin, papa part sur le fleuve avec sa pirogue. Il jette son filet. Il prend trois poissons. À midi, maman prépare le repas. Nadège mange avec sa famille. Elle est contente.",
+   "questions": [
+    {
+     "q": "Qui part sur le fleuve ?",
+     "choices": [
+      "papa",
+      "maman",
+      "le maître"
+     ],
+     "answer": 0,
+     "because": "Le texte dit : papa part sur le fleuve."
+    },
+    {
+     "q": "Que prend-il dans son filet ?",
+     "choices": [
+      "des bananes",
+      "des cahiers",
+      "des poissons"
+     ],
+     "answer": 2,
+     "because": "Le texte dit : il prend trois poissons."
+    },
+    {
+     "q": "Combien de poissons prend-il ?",
+     "choices": [
+      "deux",
+      "trois",
+      "dix"
+     ],
+     "answer": 1,
+     "because": "Le texte dit : trois poissons."
+    },
+    {
+     "q": "Qui prépare le repas ?",
+     "choices": [
+      "maman",
+      "papa",
+      "Nadège"
+     ],
+     "answer": 0,
+     "because": "Le texte dit : maman prépare le repas."
+    },
+    {
+     "q": "Comment se sent Nadège à la fin ?",
+     "choices": [
+      "triste",
+      "malade",
+      "contente"
+     ],
+     "answer": 2,
+     "because": "Le texte dit : Nadège est contente."
+    }
+   ]
+  },
+  {
+   "id": "texte-marche",
+   "subject": "lecture",
+   "title": "Lire un petit texte : au marché",
+   "goal": "Lire et comprendre un petit texte.",
+   "steps": [
+    "Lis tout le texte une fois.",
+    "Cherche : qui ? où ? quoi ?",
+    "Relis la phrase qui donne la réponse."
+   ],
+   "example": {
+    "question": "Où vont-ils ?",
+    "steps": [
+     "Je cherche un lieu.",
+     "Je lis : « au marché »."
+    ],
+    "answer": "Au marché"
+   },
+   "hint": "Relis le texte et montre la phrase avec ton doigt.",
+   "passage": "Samedi, Prince va au marché avec sa grand-mère. Ils achètent du manioc et des mangues. Prince porte le panier. La pluie tombe, alors ils courent à la maison.",
+   "questions": [
+    {
+     "q": "Avec qui Prince va-t-il au marché ?",
+     "choices": [
+      "son papa",
+      "sa grand-mère",
+      "sa maîtresse"
+     ],
+     "answer": 1,
+     "because": "Le texte dit : avec sa grand-mère."
+    },
+    {
+     "q": "Qu’achètent-ils ?",
+     "choices": [
+      "du manioc et des mangues",
+      "du pain et du lait",
+      "un ballon"
+     ],
+     "answer": 0,
+     "because": "Le texte dit : du manioc et des mangues."
+    },
+    {
+     "q": "Pourquoi courent-ils à la maison ?",
+     "choices": [
+      "parce qu’ils ont faim",
+      "parce qu’il fait nuit",
+      "parce qu’il pleut"
+     ],
+     "answer": 2,
+     "because": "Le texte dit : la pluie tombe, alors ils courent."
+    },
+    {
+     "q": "Qui porte le panier ?",
+     "choices": [
+      "grand-mère",
+      "Prince",
+      "le vendeur"
+     ],
+     "answer": 1,
+     "because": "Le texte dit : Prince porte le panier."
+    }
+   ]
+  },
+  {
+   "id": "politesse",
+   "subject": "langage",
+   "title": "Bonjour, merci, au revoir",
+   "goal": "Dire les mots polis au bon moment.",
+   "steps": [
+    "Quand on arrive : bonjour, salut, bienvenue.",
+    "Quand on reçoit : merci, je vous remercie.",
+    "Quand on part : au revoir, à bientôt."
+   ],
+   "example": {
+    "question": "Tu arrives en classe le matin. Que dis-tu ?",
+    "steps": [
+     "J’arrive, donc je salue."
+    ],
+    "answer": "Bonjour"
+   },
+   "hint": "Est-ce que tu arrives, tu reçois ou tu pars ?",
+   "questions": [
+    {
+     "q": "Ta tante te donne une mangue. Que dis-tu ?",
+     "choices": [
+      "Au revoir.",
+      "Pardon.",
+      "Merci."
+     ],
+     "answer": 2,
+     "because": "On dit merci quand on reçoit."
+    },
+    {
+     "q": "Tu quittes ton ami. Que dis-tu ?",
+     "choices": [
+      "Bienvenue !",
+      "À bientôt !",
+      "Merci !"
+     ],
+     "answer": 1,
+     "because": "On dit à bientôt quand on part."
+    },
+    {
+     "q": "Des amis arrivent chez toi. Que dis-tu ?",
+     "choices": [
+      "Soyez les bienvenus !",
+      "Au revoir !",
+      "Au secours !"
+     ],
+     "answer": 0,
+     "because": "On accueille avec bienvenue."
+    },
+    {
+     "q": "Tu veux de l’aide. Que dis-tu ?",
+     "choices": [
+      "Va-t’en !",
+      "Bonne nuit.",
+      "Peux-tu m’aider, s’il te plaît ?"
+     ],
+     "answer": 2,
+     "because": "On demande poliment."
+    }
+   ]
+  },
+  {
+   "id": "ou-est",
+   "subject": "langage",
+   "title": "Sur, sous, devant, derrière",
+   "goal": "Dire où se trouve une chose.",
+   "steps": [
+    "Sur : en haut, posé dessus.",
+    "Sous : en bas, caché dessous.",
+    "Devant et derrière. Près et loin. À gauche et à droite."
+   ],
+   "example": {
+    "question": "Le chat dort. La table est au-dessus de lui. Où est le chat ?",
+    "steps": [
+     "La table est en haut.",
+     "Le chat est en bas."
+    ],
+    "answer": "Sous la table"
+   },
+   "hint": "Fais la scène avec un objet à toi.",
+   "questions": [
+    {
+     "q": "Le livre est posé en haut de la table. Il est…",
+     "choices": [
+      "sur la table",
+      "sous la table",
+      "derrière la table"
+     ],
+     "answer": 0,
+     "because": "Posé en haut : sur."
+    },
+    {
+     "q": "Quel est le contraire de « devant » ?",
+     "choices": [
+      "dessus",
+      "près",
+      "derrière"
+     ],
+     "answer": 2,
+     "because": "Devant et derrière sont contraires."
+    },
+    {
+     "q": "Quel est le contraire de « loin » ?",
+     "choices": [
+      "haut",
+      "près",
+      "droite"
+     ],
+     "answer": 1,
+     "because": "Loin et près sont contraires."
+    },
+    {
+     "q": "Tes chaussures sont en bas du lit. Elles sont…",
+     "choices": [
+      "sous le lit",
+      "sur le lit",
+      "dans le ciel"
+     ],
+     "answer": 0,
+     "because": "En bas : sous."
+    },
+    {
+     "q": "Quel mot sert à demander un lieu ?",
+     "choices": [
+      "qui",
+      "quand",
+      "où"
+     ],
+     "answer": 2,
+     "because": "Où sert pour le lieu."
+    }
+   ]
+  },
+  {
+   "id": "moments",
+   "subject": "langage",
+   "title": "Matin, midi, soir, nuit",
+   "goal": "Situer une action dans la journée.",
+   "steps": [
+    "Le matin, le soleil se lève.",
+    "À midi, le soleil est haut.",
+    "Le soir, le soleil se couche.",
+    "La nuit, on dort."
+   ],
+   "example": {
+    "question": "Quand prend-on le petit déjeuner ?",
+    "steps": [
+     "C’est au début de la journée."
+    ],
+    "answer": "Le matin"
+   },
+   "hint": "Où est le soleil à ce moment ?",
+   "questions": [
+    {
+     "q": "Quand vois-tu les étoiles ?",
+     "choices": [
+      "à midi",
+      "la nuit",
+      "le matin"
+     ],
+     "answer": 1,
+     "because": "La nuit, le ciel est noir et on voit les étoiles."
+    },
+    {
+     "q": "Qu’est-ce qui vient juste après le matin ?",
+     "choices": [
+      "midi",
+      "la nuit",
+      "le soir"
+     ],
+     "answer": 0,
+     "because": "Matin, puis midi."
+    },
+    {
+     "q": "Quel jour vient après lundi ?",
+     "choices": [
+      "dimanche",
+      "jeudi",
+      "mardi"
+     ],
+     "answer": 2,
+     "because": "Lundi, mardi, mercredi."
+    },
+    {
+     "q": "Combien y a-t-il de jours dans une semaine ?",
+     "choices": [
+      "5",
+      "7",
+      "10"
+     ],
+     "answer": 1,
+     "because": "De lundi à dimanche : 7 jours."
+    },
+    {
+     "q": "Hier était vendredi. Aujourd’hui, c’est…",
+     "choices": [
+      "samedi",
+      "jeudi",
+      "lundi"
+     ],
+     "answer": 0,
+     "because": "Après vendredi vient samedi."
+    }
+   ]
+  },
+  {
+   "id": "pourquoi",
+   "subject": "langage",
+   "title": "Parce que… Je préfère…",
+   "goal": "Donner une raison et dire ce qu’on préfère.",
+   "steps": [
+    "Pour donner une raison : parce que.",
+    "Pour choisir : je préfère.",
+    "Pour être sûr : je suis sûr. Sinon : peut-être."
+   ],
+   "example": {
+    "question": "Pourquoi prends-tu un parapluie ?",
+    "steps": [
+     "Je donne une raison avec « parce que »."
+    ],
+    "answer": "Parce qu’il pleut"
+   },
+   "hint": "Cherche la phrase qui a du sens.",
+   "questions": [
+    {
+     "q": "Je bois de l’eau…",
+     "choices": [
+      "parce que j’ai sommeil",
+      "parce qu’il fait nuit",
+      "parce que j’ai soif"
+     ],
+     "answer": 2,
+     "because": "On boit quand on a soif."
+    },
+    {
+     "q": "Tu aimes plus la mangue que la banane. Tu dis…",
+     "choices": [
+      "Je refuse la mangue.",
+      "Je préfère la mangue.",
+      "Je préfère la banane."
+     ],
+     "answer": 1,
+     "because": "Préférer, c’est aimer plus."
+    },
+    {
+     "q": "Tu n’es pas certain. Tu dis…",
+     "choices": [
+      "Peut-être.",
+      "C’est sûr.",
+      "Jamais."
+     ],
+     "answer": 0,
+     "because": "Peut-être veut dire qu’on n’est pas certain."
+    },
+    {
+     "q": "Tu as cassé un verre et tu regrettes. Tu dis…",
+     "choices": [
+      "Bravo !",
+      "Bienvenue !",
+      "Je suis désolé."
+     ],
+     "answer": 2,
+     "because": "On dit désolé quand on regrette."
+    },
+    {
+     "q": "Le stylo est à toi. Tu dis…",
+     "choices": [
+      "C’est ton stylo.",
+      "C’est mon stylo.",
+      "C’est son stylo."
+     ],
+     "answer": 1,
+     "because": "Mon veut dire à moi."
+    }
+   ]
+  },
+  {
+   "id": "cent",
+   "subject": "maths",
+   "title": "Les nombres jusqu’à 100",
+   "goal": "Lire et décomposer un nombre.",
+   "steps": [
+    "Une dizaine, c’est 10.",
+    "47, c’est 4 dizaines et 7 unités.",
+    "10 dizaines font 100."
+   ],
+   "example": {
+    "question": "Que vaut 3 dizaines et 5 unités ?",
+    "steps": [
+     "3 dizaines font 30.",
+     "30 et 5 font 35."
+    ],
+    "answer": "35"
+   },
+   "hint": "Compte d’abord les paquets de 10.",
+   "questions": [
+    {
+     "q": "6 dizaines et 2 unités, c’est…",
+     "choices": [
+      "62",
+      "26",
+      "8"
+     ],
+     "answer": 0,
+     "because": "60 et 2 font 62."
+    },
+    {
+     "q": "Combien de dizaines dans 80 ?",
+     "choices": [
+      "80",
+      "0",
+      "8"
+     ],
+     "answer": 2,
+     "because": "80, c’est 8 paquets de 10."
+    },
+    {
+     "q": "Quel nombre vient après 69 ?",
+     "choices": [
+      "68",
+      "70",
+      "79"
+     ],
+     "answer": 1,
+     "because": "69 et 1 font 70."
+    },
+    {
+     "q": "Quel est le plus grand ?",
+     "choices": [
+      "91",
+      "19",
+      "89"
+     ],
+     "answer": 0,
+     "because": "91 a 9 dizaines et une unité, 89 n’a que 8 dizaines."
+    },
+    {
+     "q": "Comment s’écrit soixante-quinze ?",
+     "choices": [
+      "65",
+      "715",
+      "75"
+     ],
+     "answer": 2,
+     "because": "60 et 15 font 75."
+    }
+   ]
+  },
+  {
+   "id": "centaine",
+   "subject": "maths",
+   "title": "La centaine",
+   "goal": "Lire des nombres plus grands que 100.",
+   "steps": [
+    "100, c’est 10 dizaines.",
+    "125, c’est 1 centaine, 2 dizaines et 5 unités.",
+    "On compare d’abord les centaines."
+   ],
+   "example": {
+    "question": "Que vaut 1 centaine et 4 unités ?",
+    "steps": [
+     "100 et 4.",
+     "Il n’y a pas de dizaine : on écrit 0."
+    ],
+    "answer": "104"
+   },
+   "hint": "Centaines, puis dizaines, puis unités.",
+   "questions": [
+    {
+     "q": "1 centaine, 3 dizaines et 6 unités, c’est…",
+     "choices": [
+      "163",
+      "136",
+      "10"
+     ],
+     "answer": 1,
+     "because": "100 et 30 et 6 font 136."
+    },
+    {
+     "q": "Quel nombre vient après 199 ?",
+     "choices": [
+      "200",
+      "190",
+      "210"
+     ],
+     "answer": 0,
+     "because": "199 et 1 font 200."
+    },
+    {
+     "q": "Quel est le plus petit ?",
+     "choices": [
+      "180",
+      "118",
+      "108"
+     ],
+     "answer": 2,
+     "because": "Les trois ont 1 centaine. 108 n’a pas de dizaine en plus."
+    },
+    {
+     "q": "Combien vaut le 5 dans 152 ?",
+     "choices": [
+      "5",
+      "50",
+      "500"
+     ],
+     "answer": 1,
+     "because": "Le 5 est à la place des dizaines."
+    },
+    {
+     "q": "Compte de 50 en 50 : 50, 100, 150, …",
+     "choices": [
+      "200",
+      "151",
+      "160"
+     ],
+     "answer": 0,
+     "because": "150 et 50 font 200."
+    }
+   ]
+  },
+  {
+   "id": "retenue",
+   "subject": "maths",
+   "title": "L’addition avec retenue",
+   "goal": "Ajouter deux nombres, même quand ça dépasse 10.",
+   "steps": [
+    "Commence par les unités.",
+    "Si tu dépasses 10, garde 1 dizaine : c’est la retenue.",
+    "Ajoute ensuite les dizaines et la retenue."
+   ],
+   "example": {
+    "question": "27 + 15 = ?",
+    "steps": [
+     "7 + 5 = 12 : j’écris 2 et je retiens 1.",
+     "2 + 1 + 1 = 4 dizaines."
+    ],
+    "answer": "42"
+   },
+   "hint": "Les unités d’abord.",
+   "questions": [
+    {
+     "q": "18 + 6 = ?",
+     "choices": [
+      "14",
+      "23",
+      "24"
+     ],
+     "answer": 2,
+     "because": "8 et 6 font 14, avec 10 ça fait 24."
+    },
+    {
+     "q": "36 + 27 = ?",
+     "choices": [
+      "53",
+      "63",
+      "513"
+     ],
+     "answer": 1,
+     "because": "6 + 7 = 13, je retiens 1. 3 + 2 + 1 = 6."
+    },
+    {
+     "q": "45 + 25 = ?",
+     "choices": [
+      "70",
+      "60",
+      "610"
+     ],
+     "answer": 0,
+     "because": "5 + 5 = 10, je retiens 1. 4 + 2 + 1 = 7."
+    },
+    {
+     "q": "59 + 8 = ?",
+     "choices": [
+      "57",
+      "68",
+      "67"
+     ],
+     "answer": 2,
+     "because": "9 + 8 = 17, avec 50 ça fait 67."
+    }
+   ]
+  },
+  {
+   "id": "enlever",
+   "subject": "maths",
+   "title": "La soustraction",
+   "goal": "Enlever et trouver combien il reste.",
+   "steps": [
+    "Soustraire, c’est enlever.",
+    "S’il manque des unités, casse une dizaine en 10 unités.",
+    "Vérifie avec une addition."
+   ],
+   "example": {
+    "question": "32 − 5 = ?",
+    "steps": [
+     "2 est trop petit pour enlever 5.",
+     "Je casse une dizaine : 12 − 5 = 7.",
+     "Il reste 2 dizaines."
+    ],
+    "answer": "27"
+   },
+   "hint": "Compte à l’envers, ou casse une dizaine.",
+   "questions": [
+    {
+     "q": "20 − 6 = ?",
+     "choices": [
+      "14",
+      "16",
+      "26"
+     ],
+     "answer": 0,
+     "because": "14 et 6 font 20."
+    },
+    {
+     "q": "43 − 8 = ?",
+     "choices": [
+      "45",
+      "31",
+      "35"
+     ],
+     "answer": 2,
+     "because": "35 et 8 font 43."
+    },
+    {
+     "q": "Maman a 15 beignets. On en mange 9. Il en reste…",
+     "choices": [
+      "24",
+      "6",
+      "7"
+     ],
+     "answer": 1,
+     "because": "15 − 9 = 6."
+    },
+    {
+     "q": "50 − 20 = ?",
+     "choices": [
+      "30",
+      "70",
+      "48"
+     ],
+     "answer": 0,
+     "because": "5 dizaines moins 2 dizaines, ça fait 3 dizaines."
+    }
+   ]
+  },
+  {
+   "id": "cfa",
+   "subject": "maths",
+   "title": "La monnaie : le franc CFA",
+   "goal": "Compter les pièces et rendre la monnaie.",
+   "steps": [
+    "Au Congo, on paie en francs CFA.",
+    "Il y a des pièces de 5, 10, 25, 50 et 100 francs.",
+    "Compte d’abord la plus grosse pièce."
+   ],
+   "example": {
+    "question": "Tu as une pièce de 100 et une pièce de 50. Combien as-tu ?",
+    "steps": [
+     "Je commence par 100.",
+     "100 et 50 font 150."
+    ],
+    "answer": "150 francs"
+   },
+   "hint": "Commence par la plus grosse pièce.",
+   "questions": [
+    {
+     "q": "50 francs et 25 francs, ça fait…",
+     "choices": [
+      "70 francs",
+      "75 francs",
+      "55 francs"
+     ],
+     "answer": 1,
+     "because": "50 + 25 = 75."
+    },
+    {
+     "q": "Deux pièces de 100 francs, ça fait…",
+     "choices": [
+      "200 francs",
+      "102 francs",
+      "100 francs"
+     ],
+     "answer": 0,
+     "because": "100 + 100 = 200."
+    },
+    {
+     "q": "Un beignet coûte 50 francs. Tu donnes 100 francs. On te rend…",
+     "choices": [
+      "150 francs",
+      "25 francs",
+      "50 francs"
+     ],
+     "answer": 2,
+     "because": "100 − 50 = 50."
+    },
+    {
+     "q": "Combien de pièces de 25 francs pour faire 50 francs ?",
+     "choices": [
+      "25",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "because": "25 + 25 = 50."
+    },
+    {
+     "q": "Un stylo coûte 100 francs et une gomme 50 francs. En tout…",
+     "choices": [
+      "150 francs",
+      "50 francs",
+      "105 francs"
+     ],
+     "answer": 0,
+     "because": "100 + 50 = 150."
+    }
+   ]
+  },
+  {
+   "id": "mesures",
+   "subject": "maths",
+   "title": "Mètre et kilogramme",
+   "goal": "Choisir la bonne mesure.",
+   "steps": [
+    "On mesure une longueur en mètres ou en centimètres.",
+    "1 mètre, c’est 100 centimètres.",
+    "On pèse en kilogrammes ou en grammes."
+   ],
+   "example": {
+    "question": "Avec quoi mesure-t-on un sac de foufou ?",
+    "steps": [
+     "On veut savoir s’il est lourd.",
+     "On pèse en kilogrammes."
+    ],
+    "answer": "En kilogrammes"
+   },
+   "hint": "Est-ce long, ou est-ce lourd ?",
+   "questions": [
+    {
+     "q": "La longueur de la classe se mesure en…",
+     "choices": [
+      "kilogrammes",
+      "francs",
+      "mètres"
+     ],
+     "answer": 2,
+     "because": "Une longueur se mesure en mètres."
+    },
+    {
+     "q": "Combien de centimètres dans 1 mètre ?",
+     "choices": [
+      "10",
+      "100",
+      "1 000"
+     ],
+     "answer": 1,
+     "because": "1 mètre fait 100 centimètres."
+    },
+    {
+     "q": "Qu’est-ce qui est le plus lourd ?",
+     "choices": [
+      "un éléphant",
+      "une poule",
+      "un cahier"
+     ],
+     "answer": 0,
+     "because": "L’éléphant pèse des milliers de kilos."
+    },
+    {
+     "q": "Un crayon mesure environ…",
+     "choices": [
+      "15 mètres",
+      "15 kilogrammes",
+      "15 centimètres"
+     ],
+     "answer": 2,
+     "because": "Un crayon est petit : on compte en centimètres."
+    }
+   ]
+  },
+  {
+   "id": "formes",
+   "subject": "maths",
+   "title": "Les formes",
+   "goal": "Reconnaître les figures.",
+   "steps": [
+    "Le carré a 4 côtés égaux.",
+    "Le rectangle a 4 côtés : 2 longs et 2 courts.",
+    "Le triangle a 3 côtés.",
+    "Le cercle est tout rond."
+   ],
+   "example": {
+    "question": "Quelle figure a 3 côtés ?",
+    "steps": [
+     "tri veut dire trois."
+    ],
+    "answer": "Le triangle"
+   },
+   "hint": "Compte les côtés avec ton doigt.",
+   "questions": [
+    {
+     "q": "Combien de sommets a un triangle ?",
+     "choices": [
+      "3",
+      "4",
+      "0"
+     ],
+     "answer": 0,
+     "because": "3 côtés et 3 sommets."
+    },
+    {
+     "q": "Quelle figure n’a pas de côté droit ?",
+     "choices": [
+      "le carré",
+      "le triangle",
+      "le cercle"
+     ],
+     "answer": 2,
+     "because": "Le cercle est rond."
+    },
+    {
+     "q": "4 côtés égaux et 4 coins droits, c’est…",
+     "choices": [
+      "un triangle",
+      "un carré",
+      "un cercle"
+     ],
+     "answer": 1,
+     "because": "C’est le carré."
+    },
+    {
+     "q": "La porte de la classe ressemble à…",
+     "choices": [
+      "un rectangle",
+      "un cercle",
+      "un triangle"
+     ],
+     "answer": 0,
+     "because": "Elle a 2 grands côtés et 2 petits."
+    }
+   ]
+  },
+  {
+   "id": "fois",
+   "subject": "maths",
+   "title": "Vers la multiplication",
+   "goal": "Ajouter plusieurs fois le même nombre.",
+   "steps": [
+    "3 fois 2, c’est 2 + 2 + 2.",
+    "On écrit 3 × 2.",
+    "On peut dessiner des paquets."
+   ],
+   "example": {
+    "question": "2 × 5 = ?",
+    "steps": [
+     "C’est 5 + 5."
+    ],
+    "answer": "10"
+   },
+   "hint": "Dessine les paquets.",
+   "questions": [
+    {
+     "q": "2 + 2 + 2 + 2, c’est…",
+     "choices": [
+      "2 + 4",
+      "4 × 2",
+      "2 × 2"
+     ],
+     "answer": 1,
+     "because": "Il y a 4 fois le nombre 2."
+    },
+    {
+     "q": "3 × 5 = ?",
+     "choices": [
+      "15",
+      "8",
+      "35"
+     ],
+     "answer": 0,
+     "because": "5 + 5 + 5 = 15."
+    },
+    {
+     "q": "5 mains ont combien de doigts si chaque main a 5 doigts ?",
+     "choices": [
+      "10",
+      "55",
+      "25"
+     ],
+     "answer": 2,
+     "because": "5 + 5 + 5 + 5 + 5 = 25."
+    },
+    {
+     "q": "2 × 10 = ?",
+     "choices": [
+      "12",
+      "20",
+      "210"
+     ],
+     "answer": 1,
+     "because": "10 + 10 = 20."
+    }
+   ]
+  },
+  {
+   "id": "sens",
+   "subject": "sciences",
+   "title": "Mon corps et les cinq sens",
+   "goal": "Nommer les cinq sens.",
+   "steps": [
+    "Je vois avec les yeux.",
+    "J’entends avec les oreilles.",
+    "Je sens avec le nez et je goûte avec la langue.",
+    "Je touche avec la peau."
+   ],
+   "example": {
+    "question": "Avec quoi entends-tu le tam-tam ?",
+    "steps": [
+     "Un bruit entre par les oreilles."
+    ],
+    "answer": "Les oreilles"
+   },
+   "hint": "Montre la partie du corps.",
+   "questions": [
+    {
+     "q": "Avec quoi goûtes-tu la mangue ?",
+     "choices": [
+      "les yeux",
+      "les oreilles",
+      "la langue"
+     ],
+     "answer": 2,
+     "because": "La langue sent le goût."
+    },
+    {
+     "q": "Le nez sert à…",
+     "choices": [
+      "voir",
+      "sentir les odeurs",
+      "écouter"
+     ],
+     "answer": 1,
+     "because": "Le nez sert à sentir et à respirer."
+    },
+    {
+     "q": "Combien avons-nous de sens ?",
+     "choices": [
+      "5",
+      "2",
+      "10"
+     ],
+     "answer": 0,
+     "because": "Vue, ouïe, odorat, goût, toucher."
+    },
+    {
+     "q": "Comment sais-tu que l’eau est chaude sans la regarder ?",
+     "choices": [
+      "avec les cheveux",
+      "avec les dents",
+      "avec la peau"
+     ],
+     "answer": 2,
+     "because": "La peau sent le chaud et le froid. Demande à un adulte avant de toucher."
+    }
+   ]
+  },
+  {
+   "id": "hygiene",
+   "subject": "sciences",
+   "title": "Être propre pour rester en bonne santé",
+   "goal": "Connaître les bons gestes.",
+   "steps": [
+    "Je me lave les mains avec du savon.",
+    "Je me brosse les dents.",
+    "Je bois de l’eau propre.",
+    "Je dors sous une moustiquaire."
+   ],
+   "example": {
+    "question": "Quand faut-il se laver les mains ?",
+    "steps": [
+     "Avant de manger.",
+     "Après les toilettes."
+    ],
+    "answer": "Avant de manger et après les toilettes"
+   },
+   "hint": "Pense aux microbes, trop petits pour être vus.",
+   "questions": [
+    {
+     "q": "Avec quoi se lave-t-on les mains ?",
+     "choices": [
+      "de l’eau et du savon",
+      "du sable",
+      "rien"
+     ],
+     "answer": 0,
+     "because": "Le savon enlève les microbes."
+    },
+    {
+     "q": "La moustiquaire protège contre…",
+     "choices": [
+      "la pluie",
+      "le bruit",
+      "les moustiques"
+     ],
+     "answer": 2,
+     "because": "Certains moustiques donnent le paludisme."
+    },
+    {
+     "q": "Quelle eau faut-il boire ?",
+     "choices": [
+      "l’eau d’une flaque",
+      "de l’eau propre",
+      "l’eau du caniveau"
+     ],
+     "answer": 1,
+     "because": "L’eau sale peut rendre malade."
+    },
+    {
+     "q": "Combien de fois par jour se brosse-t-on les dents ?",
+     "choices": [
+      "deux fois",
+      "jamais",
+      "une fois par an"
+     ],
+     "answer": 0,
+     "because": "Le matin et le soir."
+    }
+   ]
+  },
+  {
+   "id": "animaux-plantes",
+   "subject": "sciences",
+   "title": "Les animaux et les plantes",
+   "goal": "Reconnaître les animaux et les parties d’une plante.",
+   "steps": [
+    "Un animal domestique vit avec nous : la poule, la chèvre.",
+    "Un animal sauvage vit dans la nature : le gorille, l’éléphant.",
+    "Une plante a des racines, une tige et des feuilles."
+   ],
+   "example": {
+    "question": "Le gorille est-il domestique ou sauvage ?",
+    "steps": [
+     "Il vit dans la forêt, pas avec nous."
+    ],
+    "answer": "Sauvage"
+   },
+   "hint": "Où vit cet animal ?",
+   "questions": [
+    {
+     "q": "Quel animal est domestique ?",
+     "choices": [
+      "le gorille",
+      "la chèvre",
+      "le crocodile"
+     ],
+     "answer": 1,
+     "because": "La chèvre vit avec les hommes."
+    },
+    {
+     "q": "Où sont les racines d’une plante ?",
+     "choices": [
+      "dans la terre",
+      "tout en haut",
+      "sur les fleurs"
+     ],
+     "answer": 0,
+     "because": "Les racines boivent l’eau de la terre."
+    },
+    {
+     "q": "De quoi une plante a-t-elle besoin ?",
+     "choices": [
+      "de viande",
+      "de chaussures",
+      "d’eau et de lumière"
+     ],
+     "answer": 2,
+     "because": "Une plante a besoin d’eau, d’air et de lumière."
+    },
+    {
+     "q": "Quelle partie du manioc mange-t-on le plus souvent en foufou ?",
+     "choices": [
+      "la fleur",
+      "la racine",
+      "l’écorce de la tige"
+     ],
+     "answer": 1,
+     "because": "Le foufou vient de la racine."
+    },
+    {
+     "q": "Quel animal vit dans la forêt du Congo ?",
+     "choices": [
+      "le gorille",
+      "l’ours blanc",
+      "le pingouin"
+     ],
+     "answer": 0,
+     "because": "Le gorille vit dans la forêt."
+    }
+   ]
+  },
+  {
+   "id": "saisons",
+   "subject": "sciences",
+   "title": "La saison sèche et la saison des pluies",
+   "goal": "Reconnaître les saisons au Congo.",
+   "steps": [
+    "Pendant la saison des pluies, il pleut souvent.",
+    "Pendant la saison sèche, il pleut très peu.",
+    "L’eau est précieuse : on ne la gaspille pas."
+   ],
+   "example": {
+    "question": "Il pleut souvent et tout est vert. Quelle saison est-ce ?",
+    "steps": [
+     "Beaucoup de pluie : saison des pluies."
+    ],
+    "answer": "La saison des pluies"
+   },
+   "hint": "Est-ce qu’il pleut beaucoup ou très peu ?",
+   "questions": [
+    {
+     "q": "Il ne pleut presque pas. C’est…",
+     "choices": [
+      "la saison des pluies",
+      "la nuit",
+      "la saison sèche"
+     ],
+     "answer": 2,
+     "because": "Sèche veut dire sans eau."
+    },
+    {
+     "q": "Que fait-on pour ne pas gaspiller l’eau ?",
+     "choices": [
+      "on laisse couler",
+      "on ferme le robinet",
+      "on la jette"
+     ],
+     "answer": 1,
+     "because": "On ferme le robinet après usage."
+    },
+    {
+     "q": "D’où tombe la pluie ?",
+     "choices": [
+      "des nuages",
+      "du soleil",
+      "des arbres"
+     ],
+     "answer": 0,
+     "because": "Les nuages sont faits de petites gouttes d’eau."
+    },
+    {
+     "q": "Où jette-t-on les déchets ?",
+     "choices": [
+      "dans le fleuve",
+      "dans la rue",
+      "à la poubelle"
+     ],
+     "answer": 2,
+     "because": "La poubelle garde la nature propre."
+    }
+   ]
+  }
+ ]
+}

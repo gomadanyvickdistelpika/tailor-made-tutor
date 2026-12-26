@@ -26,7 +26,7 @@ test('questions are well formed: one right answer, no duplicates, three hints', 
     assert.equal(new Set(faces).size, faces.length, where + ' ' + faces);
     assert.ok(q.answer >= 0 && q.answer < q.options.length, where);
     assert.ok(!q.options[q.answer].why, where + ' the right answer must not carry a mix-up note');
-    assert.ok(!/undefined|NaN|null|\[object/.test(JSON.stringify([q.title, q.hints, q.solution, q.options])), where + JSON.stringify(q));
+    assert.ok(!/undefined|NaN|\bnull\b|\[object/.test(JSON.stringify([q.title, q.hints, q.solution, q.options])), where + JSON.stringify(q));
   });
 });
 
@@ -53,7 +53,7 @@ test('sums are correct when worked out a second way', () => {
 test('the shown answer matches the number behind it', () => {
   every((q, at) => {
     if (q.number == null || at.id === 'money') return;
-    const n = Number(q.options[q.answer].text.replace(/ cm²?$/, '').replace(/[\u202f]/g, '').replace(at.lang === 'fr' ? ',' : /,/g, at.lang === 'fr' ? '.' : '').replace('−', '-'));
+    const n = Number(q.options[q.answer].text.replace(/ (cm[²³]?|cm\/s|rad\/s|[VΩAWJδ]|kWh|F CFA|jours)$/, '').replace(/[\u202f]/g, '').replace(at.lang === 'fr' ? ',' : /,/g, at.lang === 'fr' ? '.' : '').replace('−', '-'));
     assert.equal(n, q.number, at.id + ' ' + q.title + ' ' + q.options[q.answer].text);
   });
 });
@@ -76,4 +76,30 @@ test('no wrong answer is secretly right: fractions like 2/4 and 1/2', () => {
     const value = (t) => { const [a, b] = t.split('/').map(Number); return a / b; };
     q.options.forEach((o, i) => { if (i !== q.answer) assert.notEqual(value(o.text), value(q.options[q.answer].text), o.text); });
   });
+});
+
+test('exam sums are correct when worked out a second way, from the words of the question', () => {
+  // Reads the numbers back out of the French sentence and does the sum again, without using the question maker.
+  const num = (t) => Number(t.replace(/\u202f/g, '').replace(',', '.').replace('−', '-')); const N = '([−\\d,\u202f]+)'; const at = (s) => new RegExp(s.replace(/#/g, N).replace(/~/g, '[\\s\\S]*?'));
+  const rules = {
+    pythagoras: [[at('AB = # cm et AC = #'), (a, b) => Math.hypot(a, b)], [at('BC = # cm et AB = #'), (a, b) => Math.sqrt(a * a - b * b)]],
+    thales: [[at('AM = # cm, AB = # cm, (?:AN|MN) = # cm'), (a, b, c) => (c * b) / a]],
+    vectors: [[at('u\\(# ; #\\) et v\\(# ; #\\)'), (a, b, c, d) => a * c + b * d], [at('A\\(# ; #\\) et B\\(# ; #\\)~distance'), (a, b, c, d) => Math.hypot(c - a, d - b)]],
+    solids: [[at('pyramide~carrée de # cm~hauteur de #'), (r, h) => (r * r * h) / 3], [at('cône~rayon de # cm~hauteur de #'), (r, h) => (r * r * h) / 3]],
+    electricity: [[at('courant de # A~résistance de # Ω'), (i, r) => i * r], [at('Sous # V~laisse passer # A'), (u, i) => u / i], [at('branche une résistance de # Ω sur # V'), (r, u) => u / r], [at('sous # V avec # A'), (u, i) => u * i], [at('résistances de # Ω et # Ω'), (a, b) => a + b], [at('de # W marche # heures. Quelle'), (w, t) => (w * t) / 1000], [at('de # W marche # heures. Le kWh coûte # F'), (w, t, p) => (w * t * p) / 1000]],
+    lenses: [[at('focale de # cm'), (f) => 100 / f], [at('vergence de # δ'), (d) => 100 / d], [at('objet de # cm~image de # cm'), (a, b) => b / a]],
+    energy: [[at('sac de # kg est à # m'), (m, h) => m * 10 * h], [at('objet de # kg avance à # m/s'), (m, v) => (m * v * v) / 2], [at('objet de # kg passe à # m~vitesse de # m/s'), (m, h, v) => m * 10 * h + (m * v * v) / 2]],
+    integrals: [[at('de 0 à # de f\\(x\\) = #x²(?: \\+ #)?\\.'), (b, k, p = 0) => (k * b ** 3) / 3 + p * b], [at('de 0 à # de f\\(x\\) = #x\\.'), (b, k) => (k * b * b) / 2]],
+    binomial: [[at('n = # et p = #\\. ~variance'), (n, p) => n * p * (1 - p)], [at('n = # et p = #\\. ~espérance'), (n, p) => n * p], [at('probabilité #\\. Il tire # fois'), (p, m) => 1 - (1 - p) ** m]],
+    'half-life': [[at('est # jours. On a # noyaux~après # jours'), (T, n, t) => n * 0.5 ** (t / T)], [at('période de # jours~reste-t-il 1/#'), (T, d) => T * Math.log2(d)]],
+    impedance: [[at('résistance de # Ω et une réactance de #'), (r, x) => Math.hypot(r, x)], [at('R = # Ω, Lω = # Ω et 1/\\(Cω\\) = #'), (r, a, b) => Math.hypot(r, a - b)], [at('R = # Ω\\) reçoit une tension efficace de #'), (r, u) => u / r]],
+    spring: [[at('masse de # kg~raideur # N/m'), (m, k) => Math.sqrt(k / m)], [at('amplitude de # cm et une pulsation de #'), (x, w) => x * w], [at('raideur # N/m~amplitude de # m'), (k, x) => (k * x * x) / 2]],
+    sequences: [[at('uₙ₊₁ = uₙ/# \\+ #\\.'), (a, b) => b / (1 - 1 / a)]],
+  };
+  const seen = new Set();
+  for (const id of Object.keys(rules)) for (const level of [1, 2, 3]) for (let seed = 1; seed <= 60; seed++) for (const q of makeRound(id, 5, seed, { lang: 'fr', level, choices: 4 })) {
+    if (q.number == null) continue; const hit = rules[id].findIndex(([re]) => re.test(q.title)); if (hit < 0) { assert.ok(['sequences'].includes(id), q.title); continue; }
+    const [re, sum] = rules[id][hit]; seen.add(id + hit); const got = sum(...q.title.match(re).slice(1).filter((x) => x !== undefined).map(num)); assert.ok(Math.abs(got - q.number) < 1e-3, `${q.title} ${got} ${q.number}`);
+  }
+  for (const id of Object.keys(rules)) rules[id].forEach((_, i) => assert.ok(seen.has(id + i), `never met: ${id} ${i}`));
 });

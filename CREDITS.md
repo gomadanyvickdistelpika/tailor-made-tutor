@@ -18,4 +18,18 @@ Licences were checked in December 2026. If we described your project wrongly, or
 
 The lessons in `data/packs/ireland-junior-cycle.json` were first written for Daniel's own app.
 
+## Congo (Brazzaville)
+
+The lessons and questions in the three `data/packs/congo-*.json` files and in `js/exam.js` were written for this project. We used these sources only to know **which topics to teach and in what order**. Nothing was copied from them, and none of them has approved this app.
+
+| Class | Source | Used for |
+|---|---|---|
+| CP2 | [Ministry of primary education, French guide CP1-CP2, 2022](https://www.scribd.com/document/600811736/Congo-Guide-FRANCAIS-PRIMAIRE-p001-136-compressed) | Order of the reading sounds, speaking topics |
+| CP2 | [Edutech Congo library](https://www.edutech-congo-bibliotheque.com/) (private site) | Maths and science topics. We did not find the official guide. |
+| 3e | [INRAP, maths programme and guide for collège, 2018](https://www.scribd.com/document/605249660/INRAP-Programme-et-guide-de-math-college-2018-074353) | Maths topics |
+| 3e | [Past BEPC papers](https://www.scribd.com/document/733245273/Sujets-d-examens-BEPC-Maths-physique-SVT-franc-ais-Littearts) | Physics-chemistry and SVT topics. We did not find the official lists. |
+| 3e | [Edutech Congo library](https://www.edutech-congo-bibliotheque.com/) | French and geography topics |
+| Terminale D | [Ministry of secondary education, physics and chemistry year plan, 2023](https://www.scribd.com/document/776029354/Programme-Physique-Chimie-Au-Lycee-Congo-brazza) | Physics and chemistry topics (we could read the first two terms) |
+| Terminale D | [Edutech Congo library, Terminale D](https://www.edutech-congo-bibliotheque.com/niveaux/terminale/d/index.html) | Maths and SVT chapters, rest of physics |
+
 And thank you to Daniel and Zion, who had the idea first by being themselves.

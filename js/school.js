@@ -23,9 +23,12 @@ export function packsOf(l) { return [...(classOf(l).packs || []).map((id) => cac
 
 export function bandFor(age, bands = cache.bands) { const ages = Object.keys(bands).map(Number); return bands[Math.min(Math.max(...ages), Math.max(Math.min(...ages), age))] || {}; }
 
+/** Starting levels for a class: its own "skills" list if the country file has one, or the usual ones for its age. */
+export const levelsOf = (cls, bands = cache.bands) => cls.skills || bandFor(cls.age, bands);
+
 /** The topics for this learner: [{id, subject, level, name}], newest school topics first, subjects taking turns. */
-export function topicsFor(l, { bands = cache.bands, age = classOf(l).age, packs = packsOf(l) } = {}) {
-  const levels = l.school.skills ? Object.fromEntries(Object.entries(l.school.skills).filter(([, v]) => v > 0)) : bandFor(age, bands);
+export function topicsFor(l, { bands = cache.bands, cls = classOf(l), packs = packsOf(l) } = {}) {
+  const levels = l.school.skills ? Object.fromEntries(Object.entries(l.school.skills).filter(([, v]) => v > 0)) : levelsOf(cls, bands);
   const groups = new Map(); const push = (key, item) => { if (!groups.has(key)) groups.set(key, []); groups.get(key).push(item); };
   Object.entries(levels).filter(([id]) => SKILLS[id] && SKILLS[id].langs.includes(l.language)).sort((a, b) => a[1] - b[1])
     .forEach(([id, level]) => push(SKILLS[id].subject, { id, subject: SKILLS[id].subject, level, name: SKILLS[id].name }));

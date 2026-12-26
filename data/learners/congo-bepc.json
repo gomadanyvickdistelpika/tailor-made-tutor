@@ -1,0 +1,56 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "congo-bepc",
+  "name": "Dorcas",
+  "about": {
+    "en": "Congo, 3ème: exam year for the BEPC (like the Junior Cert). Maths, physics-chemistry, biology, French and geography. In French.",
+    "fr": "Congo, 3e : l’année du BEPC. Maths, physique-chimie, SVT, français et géographie, selon le programme INRAP."
+  },
+  "language": "fr",
+  "look": {
+    "world": "city",
+    "primary": null,
+    "accent": null,
+    "corners": "round",
+    "font": "clear"
+  },
+  "buddy": {
+    "name": "Moninga",
+    "kind": "robot",
+    "main": "#2f6fb0",
+    "accent": "#f2b705",
+    "extra": "headphones",
+    "skin": "#5a3521",
+    "hair": "braids",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "congo",
+    "classId": "3e",
+    "focus": [
+      "p:congo-bepc:maths",
+      "p:congo-bepc:physique"
+    ],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "music",
+      "books",
+      "football"
+    ],
+    "questions": 5,
+    "choices": 4,
+    "answer": "tap",
+    "readAloud": false,
+    "bigText": false,
+    "calm": false,
+    "showFirst": true,
+    "oneAtATime": false,
+    "breakEvery": 2
+  },
+  "tutor": {
+    "style": "coach",
+    "length": "normal"
+  }
+}

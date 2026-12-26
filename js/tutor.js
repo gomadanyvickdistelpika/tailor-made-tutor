@@ -71,7 +71,8 @@ export function checkReply(reply, { answer, title = '', finished = false } = {})
   if (!finished && answer != null && String(answer).trim()) {
     const plain = String(answer).trim(); const n = Number(plain.replace(/[\s,\u202f\u00a0]/g, ''));
     // Models also write answers as words ("fifty-six"), so look for those too.
-    const forms = [plain, ...(Number.isInteger(n) && n > 1 && n < 1000 ? [...numberWords(n), String(n)] : [])];
+    const bare = (plain.match(/^[−-]?\d[\d\u202f]*(?:[.,]\d+)?(?=\s*[^\d\s]*$)/) || [])[0];
+    const forms = [plain, ...(bare && bare !== plain && !/^[01]$/.test(bare) ? [bare] : []), ...(Number.isInteger(n) && n > 1 && n < 1000 ? [...numberWords(n), String(n)] : [])];
     const esc = forms.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[- ]/g, '[-\\s\\u2010-\\u2015]+')).join('|');
     const re = new RegExp(`(^|[^\\p{L}\\p{N}])(${esc})(?![\\p{L}\\p{N}]|[.,]\\d)`, 'iu');
     if (re.test(s) && !re.test(title)) return null;

@@ -5,7 +5,7 @@ import { WORLDS, sceneSVG } from '../worlds.js';
 import { KINDS, EXTRAS, HAIR, SKINS, HAIR_COLOURS, buddySVG } from '../buddy.js';
 import { INTERESTS, SKILLS, SUBJECTS } from '../skills.js';
 import { STYLES, line } from '../tutor.js';
-import { school, programmeOf, classOf, bandFor, topicsFor, subjectsFor, loadPacks } from '../school.js';
+import { school, programmeOf, classOf, levelsOf, topicsFor, subjectsFor, loadPacks } from '../school.js';
 import { cleanLearner, store } from '../store.js';
 import { speak } from '../speech.js';
 import { applyLook, buddy, bubble, scene, picker, swatches, toggle, voiceFor, subjectName } from '../ui.js';
@@ -73,7 +73,7 @@ export function studio({ learner, isNew, go, render }) {
     ],
     school: () => {
       const p = programmeOf(d), c = classOf(d); d.school.programme = p.id; d.school.classId = c.id;
-      const topics = topicsFor(d); const subs = subjectsFor(topics); const band = bandFor(c.age); const levels = d.school.skills || band;
+      const topics = topicsFor(d); const subs = subjectsFor(topics); const band = levelsOf(c); const levels = d.school.skills || band;
       return [
         h('div', { class: 'field' }, h('label', { class: 'label' }, t('c_country'), h('select', { value: p.id, onchange: async (e) => { const q = school.programmes.find((x) => x.id === e.target.value); const same = q.classes.find((x) => x.age === c.age) || q.classes[0]; d.school = { ...d.school, programme: q.id, classId: same.id, skills: null, focus: [] }; await loadPacks(d); draw(); } }, school.programmes.map((x) => h('option', { value: x.id }, tr(x.name)))))),
         picker({ label: t('c_class'), value: c.id, items: p.classes.map((x) => ({ value: x.id, label: tr(x.name) })), onpick: async (v) => { d.school = { ...d.school, classId: v, skills: null, focus: [] }; await loadPacks(d); draw(); } }),
