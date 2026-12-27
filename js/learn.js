@@ -49,6 +49,13 @@ export function stage(skill) {
   return skill.level === 3 && skill.p >= LEVEL_UP ? 'strong' : 'steady';
 }
 
+/** The story of the day: one the child has not read yet, or the one read longest ago. ids are in reading order. */
+export function nextStory(ids, state, today) {
+  const last = (id) => (state[id] && state[id].last) || '';
+  const id = ids.find((x) => last(x) === today) || ids.slice().sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0))[0];
+  return id ? { id, why: last(id) ? 'practice' : 'new' } : null;
+}
+
 /**
  * Today's plan.
  * skills: [{id, subject, level}] in teaching order. state: {skillId: skill}. focus: subject ids a grown-up picked.

@@ -9,6 +9,7 @@ import { store } from '../store.js';
 import { WORLDS } from '../worlds.js';
 import { line, askAI, checkChildText } from '../tutor.js';
 import { speak, hush } from '../speech.js';
+import { pauseButton, storyPages, restPage } from './day.js';
 import { buddy, bubble, scene, sayButton, visual, optionFace, voiceFor, topicName } from '../ui.js';
 
 export function practice({ learner: l, topicId, go, session }) {
@@ -26,7 +27,9 @@ export function practice({ learner: l, topicId, go, session }) {
   const className = l.school.className || tr(classOf(l).name);
 
   /* ---------- lesson or worked example ---------- */
+  const story = topic.lesson && topic.lesson.story.length ? topic.lesson.story : null;
   function lesson() {
+    if (story) return root.replaceChildren(storyPages({ l, title: topic.lesson.title, pages: story, lang: languageOf(topic.pack, topic.lesson), onStop: () => go('home'), onDone: ask }));
     const x = topic.lesson; const qLang = topic.pack ? topic.pack.language : l.language; const exLang = topic.pack ? languageOf(topic.pack, x) : qLang; const help = voiceFor(l, qLang), other = voiceFor(l, exLang);
     const steps = topic.pack ? x.steps : [...sample.hints]; const ex = topic.pack ? x.example : { question: sample.title, steps: [], answer: sample.solution, visual: sample.visual };
     const blocks = [];
@@ -50,7 +53,7 @@ export function practice({ learner: l, topicId, go, session }) {
   }
 
   const bar = () => h('div', { class: 'bar-top' }, h('button', { type: 'button', class: 'btn small quiet', onclick: () => { hush(); if (results.length) close(); else go('home'); } }, t('q_stop')),
-    h('div', { class: 'dots', role: 'img', 'aria-label': t('q_of', { n: Math.min(i + 1, qs.length), total: qs.length }) }, qs.map((_, k) => h('span', { class: k < i ? 'past' : k === i ? 'now' : '' }))), h('span', { class: 'topicname' }, topicName(topic)));
+    h('div', { class: 'dots', role: 'img', 'aria-label': t('q_of', { n: Math.min(i + 1, qs.length), total: qs.length }) }, qs.map((_, k) => h('span', { class: k < i ? 'past' : k === i ? 'now' : '' }))), h('span', { class: 'topicname' }, topicName(topic)), L.fullDay && pauseButton(l, () => { hush(); if (results.length) close(); else go('home'); }));
   const side = (text, mood) => h('aside', { class: 'side' }, buddy(l.buddy, mood), bubble(text, { 'aria-live': 'polite' }));
 
   /* ---------- a question ---------- */
@@ -135,7 +138,7 @@ export function practice({ learner: l, topicId, go, session }) {
     root.replaceChildren(bar(), h('div', { class: 'desk' }, h('aside', { class: 'side' }, who, say),
       h('section', { class: 'card', lang: helpLang },
         h('div', { class: 'card-top' }, h('h1', { class: 'qtitle', tabindex: '-1', lang: q.lang }, q.title), sayButton(l, readAll(), q.lang)),
-        q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, t('q_read_first')), passageView(q.passage, q.lang), sayButton(l, q.passage, q.lang)),
+        q.passage && h('details', { class: 'passage', open: !story }, h('summary', {}, t(story ? 'rd_again' : 'q_read_first')), passageView(q.passage, q.lang), sayButton(l, q.passage, q.lang)),
         visual(q.visual), typed ? form : h('div', { lang: q.lang, class: 'opts n' + q.options.length + (q.options.some((o) => (o.text || '').length > 22) ? ' long' : q.options.some((o) => /[^\s-]{8}/.test(o.text || '')) ? ' wide' : '') }, choose),
         help, h('div', { class: 'row' }, hintBtn), after, chatBox)));
     root.querySelector('h1').focus({ preventScroll: true }); scrollTo({ top: 0 });
@@ -148,7 +151,7 @@ export function practice({ learner: l, topicId, go, session }) {
     l.progress.skills[topicId] = scheduleSkill(state(), (count('first') + count('helped') * 0.6) / n, today);
     const world = WORLDS[l.look.world]; const found = l.progress.rounds % 12; l.progress.treasures.push(found); l.progress.rounds++; session.rounds++;
     const saved = store.put(l);
-    const rest = L.breakEvery && session.rounds % L.breakEvery === 0;
+    const rest = !L.fullDay && L.breakEvery && session.rounds % L.breakEvery === 0;
     root.replaceChildren(h('div', { class: 'finish' }, scene(l.look.world), h('div', { class: 'finish-front' }, buddy(l.buddy, 'cheer', 'big'), h('section', { class: 'card' }, h('h1', { tabindex: '-1' }, line(speaker, 'done')),
       h('div', { class: 'treasure-big', role: 'img', 'aria-label': t('d_found') }, world.treasures[found]), h('p', {}, t('d_found') + '. ' + t('d_tried', { n })),
       h('ul', { class: 'tally' }, count('first') > 0 && h('li', {}, t('d_first', { n: count('first') })), count('helped') > 0 && h('li', {}, t('d_help', { n: count('helped') })), count('shown') > 0 && h('li', {}, t('d_shown', { n: count('shown') }))),
@@ -158,7 +161,7 @@ export function practice({ learner: l, topicId, go, session }) {
     if (L.readAloud) speak(root.querySelector('h1').textContent, voiceFor(l));
   }
 
-  if (topic.pack ? topic.lesson.steps.length || topic.lesson.example : L.showFirst && sample) lesson(); else ask();
+  if (story || topic.pack ? story || topic.lesson.steps.length || topic.lesson.example : L.showFirst && sample) lesson(); else ask();
   return root;
 }
 
@@ -168,6 +171,7 @@ export function worryCard(l) {
 }
 
 export function breakScreen({ learner: l, go }) {
+  if (l.learning.fullDay) return restPage({ l, go });
   const ideas = t('br_ideas'); const calm = l.learning.calm;
   const word = h('p', { class: 'breath-word' }, calm ? `${t('br_in')} … ${t('br_out')} …` : t('br_in'));
   const el = h('div', { class: 'break' }, scene(l.look.world), h('div', { class: 'break-front' }, h('h1', { tabindex: '-1' }, t('br_t')), h('div', { class: 'breath' }, buddy(l.buddy, 'happy')), word, h('p', { class: 'idea' }, ideas[Math.floor(Math.random() * ideas.length)]), h('button', { type: 'button', class: 'btn go', onclick: () => go('home') }, t('br_go'))));
@@ -176,7 +180,7 @@ export function breakScreen({ learner: l, go }) {
 }
 
 /** A text to read. Lines with " | " between their parts become a table; the first of them is its heading row. */
-function passageView(text, lang) {
+export function passageView(text, lang) {
   const lines = text.split('\n'); const rows = lines.filter((x) => x.includes(' | ')).map((x) => x.split(' | ')); const from = lines.findIndex((x) => x.includes(' | '));
   if (rows.length < 2) return h('p', { lang }, text);
   const rest = (xs) => { const s = xs.join('\n').trim(); return s && h('p', { lang }, s); };

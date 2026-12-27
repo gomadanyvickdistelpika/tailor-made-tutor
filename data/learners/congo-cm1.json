@@ -1,0 +1,57 @@
+{
+  "format": "tailor-made-tutor/learner@1",
+  "id": "congo-cm1",
+  "name": "Gloire",
+  "about": {
+    "en": "Congo, CM1: the same calm day every time, with a story, a lesson, a rest and a game. Eleven subjects, three original heroes, read aloud. In French.",
+    "fr": "Congo, CM1 : la même journée calme à chaque fois, avec une histoire, une leçon, un repos et un jeu. Onze matières, trois héros originaux, tout lu à voix haute."
+  },
+  "language": "fr",
+  "look": {
+    "world": "sky",
+    "primary": null,
+    "accent": null,
+    "corners": "round",
+    "font": "clear"
+  },
+  "buddy": {
+    "name": "Ngolo",
+    "kind": "fighter",
+    "main": "#6b4fc9",
+    "accent": "#18b8a6",
+    "extra": "none",
+    "skin": "#7b4a2d",
+    "hair": "spiky",
+    "hairColour": "#17120f"
+  },
+  "school": {
+    "programme": "congo",
+    "classId": "cm1",
+    "focus": [
+      "p:congo-cm1:francais",
+      "p:congo-cm1:maths"
+    ],
+    "skills": null
+  },
+  "learning": {
+    "interests": [
+      "football",
+      "space",
+      "animals"
+    ],
+    "questions": 5,
+    "choices": 3,
+    "answer": "tap",
+    "readAloud": true,
+    "bigText": false,
+    "calm": false,
+    "showFirst": true,
+    "oneAtATime": true,
+    "fullDay": true,
+    "breakEvery": 1
+  },
+  "tutor": {
+    "style": "coach",
+    "length": "short"
+  }
+}

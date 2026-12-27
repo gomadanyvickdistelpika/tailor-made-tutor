@@ -40,11 +40,20 @@ export function checkPack(raw) {
     const subject = str(l.subject, 60) ? l.subject : 'general';
     if (!subjects.has(subject)) subjects.set(subject, { id: subject, name: subject === 'general' ? p.name : subject, icon: '📘' });
     const ex = l.example && str(l.example.question, 600) ? { question: l.example.question, steps: list(l.example.steps, 10, 400) ? l.example.steps : [], answer: str(l.example.answer, 400) ? l.example.answer : '' } : null;
-    lessons.push({ id, subject, title: l.title, goal: str(l.goal, 300) ? l.goal : '', steps: list(l.steps, 12, 500) ? l.steps : [], passage: str(l.passage, 5000) ? l.passage : '', safety: str(l.safety, 500) ? l.safety : '',
+    lessons.push({ id, subject, title: l.title, goal: str(l.goal, 300) ? l.goal : '', steps: list(l.steps, 12, 500) ? l.steps : [], passage: str(l.passage, 5000) ? l.passage : '', story: list(l.story, 12, 700) ? l.story : [], safety: str(l.safety, 500) ? l.safety : '',
       example: ex, hint: str(l.hint, 500) ? l.hint : '', anotherWay: str(l.anotherWay, 800) ? l.anotherWay : '', visual: chart(l.visual), questions });
   });
   if (!lessons.length) return { pack: null, errors };
-  return { pack: { format: 'tailor-made-tutor/pack@1', id: slug(p.id || p.name), name: p.name, language: p.language === 'fr' ? 'fr' : 'en', about: str(p.about, 600) ? p.about : '', author: str(p.author, 120) ? p.author : '', subjects: [...subjects.values()].filter((s) => lessons.some((l) => l.subject === s.id)), lessons }, errors };
+  const games = gameLists(p.games);
+  return { pack: { format: 'tailor-made-tutor/pack@1', id: slug(p.id || p.name), name: p.name, language: p.language === 'fr' ? 'fr' : 'en', about: str(p.about, 600) ? p.about : '', author: str(p.author, 120) ? p.author : '', subjects: [...subjects.values()].filter((s) => lessons.some((l) => l.subject === s.id)), lessons, ...(games ? { games } : {}) }, errors };
+}
+/** Optional lists for the games. pairs: two things that go together. orders: things already in the right order. */
+function gameLists(g) {
+  const rows = (v) => (Array.isArray(v) ? v : []).filter((x) => x && str(x.title, 80) && Array.isArray(x.items) && x.items.length >= 3 && x.items.length <= 8).slice(0, 80);
+  const different = (xs) => new Set(xs).size === xs.length;
+  const pairs = rows(g && g.pairs).filter((x) => x.items.every((y) => list(y, 2, 60) && y.length === 2) && different(x.items.map((y) => y[0])) && different(x.items.map((y) => y[1]))).map((x) => ({ title: x.title, items: x.items }));
+  const orders = rows(g && g.orders).filter((x) => list(x.items, 8, 60) && different(x.items)).map((x) => ({ title: x.title, items: x.items }));
+  return pairs.length || orders.length ? { pairs, orders } : null;
 }
 function chart(v) {
   const num = Number.isFinite;
@@ -63,7 +72,7 @@ export function lessonRound(pack, lesson, size, seed, { choices = 4 } = {}) {
     const right = q.choices[q.answer]; const others = shuffle(rng, q.choices.filter((_, i) => i !== q.answer)).slice(0, Math.max(1, choices - 1));
     const opts = shuffle(rng, [right, ...others]);
     const cross = fr ? 'Barre les réponses que tu sais fausses. Que reste-t-il ?' : 'Cross out the answers you know are wrong. What is left?';
-    return { key: q.q, skill: lessonKey(pack, lesson), lang, helpLang: pack.language, title: q.q, passage: lesson.passage, visual: lesson.visual, options: opts.map((t) => ({ id: 't:' + t, text: t })), answer: opts.indexOf(right),
+    return { key: q.q, skill: lessonKey(pack, lesson), lang, helpLang: pack.language, title: q.q, passage: lesson.story.length ? lesson.story.join('\n\n') : lesson.passage, visual: lesson.visual, options: opts.map((t) => ({ id: 't:' + t, text: t })), answer: opts.indexOf(right),
       hints: [q.hint || lesson.hint || cross, lesson.anotherWay || lesson.steps[0] || cross, q.because || cross], solution: q.because || right };
   });
 }

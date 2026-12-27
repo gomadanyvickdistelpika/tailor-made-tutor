@@ -1,7 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { newSkill, recordAnswer, scheduleSkill, buildPlan, stage } from '../js/learn.js';
+import { newSkill, recordAnswer, scheduleSkill, buildPlan, nextStory, stage } from '../js/learn.js';
+import { makeSum } from '../js/screens/games.js';
+import { EDITIONS } from '../js/edition.js';
+import { makeRng } from '../js/util.js';
 import { WORLDS, palette } from '../js/worlds.js';
 import { contrast } from '../js/util.js';
 import { KINDS, buddySVG } from '../js/buddy.js';
@@ -110,6 +113,31 @@ test('the CP2 pack covers the eight subjects of the 2018 national programme', ()
   // French is split into three: reading, speaking, writing and poetry.
   assert.equal(pack.subjects.map((s) => s.id).sort().join(), 'arts,civisme,ecriture,eps,langage,lecture,maths,musique,sante,sciences');
   for (const s of pack.subjects) assert.ok(pack.lessons.filter((l) => l.subject === s.id).length >= 5, s.id);
+});
+test('the CM1 pack has stories, eleven subjects and lists for the games', () => {
+  const { pack, errors } = checkPack(json('data/packs/congo-cm1.json')); assert.deepEqual(errors, []); const stories = pack.lessons.filter((l) => l.story.length);
+  assert.equal(pack.subjects.length, 11); assert.ok(stories.length >= 8 && stories.every((l) => l.subject === 'histoires' && l.story.length >= 4 && l.story.every((x) => x.length <= 220)));
+  assert.equal(pack.games.pairs.length, json('data/packs/congo-cm1.json').games.pairs.length); assert.equal(pack.games.orders.length, json('data/packs/congo-cm1.json').games.orders.length);
+  assert.equal(checkPack({ ...pack, games: { pairs: [{ title: 'x', items: [['a', 'b'], ['a', 'c'], ['d', 'e']] }], orders: [{ title: 'y', items: ['1', '1', '2'] }] } }).pack.games, undefined, 'lists with two right answers are left out');
+});
+test('the story of the day: a new one first, then the one read longest ago, and the same one all day', () => {
+  assert.deepEqual(nextStory(['a', 'b'], {}, TODAY), { id: 'a', why: 'new' });
+  assert.equal(nextStory(['a', 'b'], { a: { last: '2026-03-09' } }, TODAY).id, 'b'); assert.equal(nextStory(['a', 'b'], { a: { last: TODAY } }, TODAY).id, 'a');
+  assert.deepEqual(nextStory(['a', 'b'], { a: { last: '2026-03-09' }, b: { last: '2026-03-01' } }, TODAY), { id: 'b', why: 'practice' }); assert.equal(nextStory([], {}, TODAY), null);
+});
+test('the full day is remembered: story, rest and game', () => {
+  const plan = { day: TODAY, main: { id: 'times', why: 'new' }, read: { id: 'pack:x/y', why: 'new' }, rest: true, game: 'yes' }; const p = cleanLearner({ progress: { plan } }).progress.plan;
+  assert.deepEqual([p.read.id, p.rest, p.game], ['pack:x/y', true, false]);
+});
+test('game sums are right, with one right answer and no doubles', () => {
+  for (const age of [6, 8, 10, 14]) for (let i = 0; i < 400; i++) {
+    const s = makeSum(makeRng(i + 1), age, 3); const v = Function('return ' + s.q.replace(/−/g, '-').replace(/×/g, '*').replace(/÷/g, '/'))(); // eslint-disable-line no-new-func
+    assert.equal(v, s.v, s.q); assert.equal(s.options[s.answer], String(v)); assert.equal(new Set(s.options).size, 3, s.q); assert.ok(Number.isInteger(v) && v >= 0, s.q);
+  }
+});
+test('every Android edition has its class, learner, lessons and icon', () => {
+  const congo = json('data/programmes/congo.json');
+  for (const [id, e] of Object.entries(EDITIONS)) { const l = json(`data/learners/${id}.json`); assert.deepEqual([l.language, l.school.programme, l.school.classId], ['fr', e.programme, e.classId], id); assert.ok(congo.classes.find((c) => c.id === e.classId).packs.includes(id)); assert.equal(checkPack(json(`data/packs/${id}.json`)).pack.language, 'fr'); for (const f of ['', '-front']) assert.ok(readFileSync(new URL(`../android/icons/${id}${f}.png`, import.meta.url)).length > 1000); }
 });
 test('the exam packs cover every written paper on the 2026 timetables', () => {
   const ids = (f) => json(`data/packs/${f}.json`).subjects.map((s) => s.id).sort().join();

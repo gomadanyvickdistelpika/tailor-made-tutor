@@ -7,10 +7,11 @@ import { checkPack, packPrompt } from '../packs.js';
 import { INTERESTS } from '../skills.js';
 import { store, cleanLearner, shareable, LEARNER_FORMAT } from '../store.js';
 import { listModels, aiBase, allowedUrl } from '../tutor.js';
+import { edition } from '../edition.js';
 import { picker, toggle, download, dialog, topicName } from '../ui.js';
 
 const GUIDE = 'https://github.com/gomadanyvickdistelpika/tailor-made-tutor/blob/main/docs/AI-HELPER.md';
-const TABS = ['progress', 'lessons', 'ai', 'time', 'share', 'safe'];
+const TABS = edition ? ['progress', 'time', 'share', 'safe'] : ['progress', 'lessons', 'ai', 'time', 'share', 'safe'];
 
 export function grown({ learner: l, go, session }) {
   const root = h('div', { class: 'grown' }); let tab = 'progress';
@@ -27,7 +28,7 @@ export function grown({ learner: l, go, session }) {
       return [h('dl', { class: 'facts' }, [[t('p_days'), l.progress.days.length], [t('p_rounds'), l.progress.rounds]].map(([a, b]) => h('div', {}, h('dt', {}, a), h('dd', {}, b)))),
         h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': t('g_progress') }, h('table', {}, h('thead', {}, h('tr', {}, ['p_topic', 'p_stage', 'p_level', 'p_tried', 'p_own', 'p_help', 'p_back'].map((k) => h('th', { scope: 'col' }, t(k))))),
           h('tbody', {}, rows.sort((a, b) => (a[1].last < b[1].last ? 1 : -1)).map(([id, s]) => { const x = topics.get(id); return h('tr', {}, h('th', { scope: 'row' }, topicName(x)), h('td', {}, t('st_' + stage(s))), h('td', {}, x.pack ? '–' : t('lv' + s.level)), h('td', {}, s.n), h('td', {}, s.first), h('td', {}, s.helped + s.shown), h('td', {}, s.due ? new Date(s.due + 'T12:00').toLocaleDateString(lang()) : '–')); })))),
-        h('p', { class: 'help' }, t('p_note')), h('button', { type: 'button', class: 'btn small quiet', onclick: () => print() }, t('p_print'))];
+        h('p', { class: 'help' }, t('p_note')), !edition && h('button', { type: 'button', class: 'btn small quiet', onclick: () => print() }, t('p_print'))];
     },
     lessons: () => {
       const note = h('div', { 'aria-live': 'polite' }); const area = h('textarea', { rows: 5, 'aria-label': t('k_paste'), placeholder: t('k_paste') }); const topic = h('input', { type: 'text', maxlength: 160 }); const built = classOf(l).packs || [];
@@ -58,9 +59,9 @@ export function grown({ learner: l, go, session }) {
     },
     share: () => {
       const note = h('p', { class: 'help', 'aria-live': 'polite' }); const file = (kind) => `${kind}-${(l.buddy.name || 'buddy').normalize('NFD').replace(/[^\w]+/g, '').toLowerCase()}.json`;
-      return [h('h2', {}, t('x_share')), h('p', { class: 'help' }, t('x_share_h')), toggle(t('x_name'), !!session.withName, (v) => { session.withName = v; }), h('button', { type: 'button', class: 'btn small', onclick: () => download(file('design'), shareable(l, { withName: session.withName })) }, t('x_dl')),
+      return [!edition && [h('h2', {}, t('x_share')), h('p', { class: 'help' }, t('x_share_h')), toggle(t('x_name'), !!session.withName, (v) => { session.withName = v; }), h('button', { type: 'button', class: 'btn small', onclick: () => download(file('design'), shareable(l, { withName: session.withName })) }, t('x_dl')),
         h('h2', {}, t('x_backup')), h('p', { class: 'help' }, t('x_backup_h')), h('button', { type: 'button', class: 'btn small', onclick: () => download(file('backup'), { format: LEARNER_FORMAT, ...l }) }, t('x_bdl')),
-        h('h2', {}, t('x_open')), h('p', { class: 'help' }, t('x_open_h')), h('label', { class: 'btn small quiet file' }, t('k_file'), h('input', { type: 'file', accept: '.json,application/json', onchange: async (e) => { try { const raw = JSON.parse(await e.target.files[0].text()); if (raw.format !== LEARNER_FORMAT) throw 0; const n = cleanLearner({ ...raw, id: '' }); store.put(n); note.textContent = t('x_ok', { name: n.name || n.buddy.name }); } catch { note.textContent = t('x_bad'); } } })), note,
+        h('h2', {}, t('x_open')), h('p', { class: 'help' }, t('x_open_h')), h('label', { class: 'btn small quiet file' }, t('k_file'), h('input', { type: 'file', accept: '.json,application/json', onchange: async (e) => { try { const raw = JSON.parse(await e.target.files[0].text()); if (raw.format !== LEARNER_FORMAT) throw 0; const n = cleanLearner({ ...raw, id: '' }); store.put(n); note.textContent = t('x_ok', { name: n.name || n.buddy.name }); } catch { note.textContent = t('x_bad'); } } })), note],
         h('h2', {}, t('x_del')), h('button', { type: 'button', class: 'btn small danger', onclick: () => dialog(t('x_del'), h('p', {}, t('x_del_q', { name: l.name || l.buddy.name })), (close) => [h('button', { type: 'button', class: 'btn quiet', onclick: close }, t('cancel')), h('button', { type: 'button', class: 'btn danger', onclick: () => { close(); store.remove(l.id); go(''); } }, t('x_del_yes'))]) }, t('x_del'))];
     },
     safe: () => { const x = programmeOf(l).helpline; return [h('h2', {}, t('f_help')), h('p', {}, x ? h('b', {}, `${x.name}: ${x.number}`) : t('f_none')), h('h2', {}, t('f_data')), h('p', {}, t('f_data_h')), h('h2', {}, t('f_limits')), h('p', {}, t('f_limits_h'))]; },

@@ -5,6 +5,7 @@ import { buddySVG } from './buddy.js';
 import { palette, sceneSVG } from './worlds.js';
 import { speak, canSpeak } from './speech.js';
 import { programmeOf } from './school.js';
+import { phone } from './edition.js';
 
 /** Dress the whole page in the learner's look. */
 export function applyLook(l) {
@@ -13,6 +14,7 @@ export function applyLook(l) {
   root.dataset.corners = l.look.corners; root.dataset.font = l.look.font; root.dataset.world = l.look.world;
   root.dataset.big = l.learning.bigText ? 'yes' : 'no'; root.dataset.calm = l.learning.calm ? 'yes' : 'no';
   document.querySelector('meta[name=theme-color]')?.setAttribute('content', palette(l.look).bg);
+  if (phone) phone.look(palette(l.look).bg);
 }
 export function buddy(b, mood = 'happy', cls = '') {
   if (b.picture) return h('span', { class: `buddy-pic buddy-${mood} ${cls}` }, h('img', { src: b.picture, alt: '' }));

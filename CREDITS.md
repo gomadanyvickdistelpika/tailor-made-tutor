@@ -20,13 +20,15 @@ The lessons in `data/packs/ireland-junior-cycle.json` were first written for Dan
 
 ## Congo (Brazzaville)
 
-The lessons and questions in the three `data/packs/congo-*.json` files and in `js/exam.js` were written for this project. We used these sources only to know **which topics to teach and in what order**. Nothing was copied from them, and none of them has approved this app.
+The lessons and questions in the four `data/packs/congo-*.json` files and in `js/exam.js` were written for this project. We used these sources only to know **which topics to teach and in what order**. Nothing was copied from them, and none of them has approved this app.
 
 | Class | Source | Used for |
 |---|---|---|
 | CP2 | [Ministry of primary education, French guide CP1-CP2, 2022](https://www.scribd.com/document/600811736/Congo-Guide-FRANCAIS-PRIMAIRE-p001-136-compressed) | Order of the reading sounds, speaking topics |
 | CP2 | [INRAP, primary school programmes, 2018](https://pdfcoffee.com/programme-et-guide-du-primaire-2018-pdf-free.html) (copy on a private site) | The list of subjects, and the topics for maths, discovery, health, civics and peace, music and sport |
 | CP2 | [Edutech Congo library](https://www.edutech-congo-bibliotheque.com/niveaux/primaire/cp/index.html) (private site) | Art topics (that chapter is cut off in the copy of the official programme), some maths and science topics |
+| CM1 | [National primary programme and guide, INRAP, 2018](https://pdfcoffee.com/programme-et-guide-du-primaire-2018-pdf-free.html) | List of subjects only: the CM1 pages could not be read in this copy |
+| CM1 | [Edutech Congo library, CM1](https://www.edutech-congo-bibliotheque.com/niveaux/primaire/cm1/index.html) (private site) | Topics in each subject. We added health lessons |
 | 3e | [INRAP, maths programme and guide for collège, 2018](https://www.scribd.com/document/605249660/INRAP-Programme-et-guide-de-math-college-2018-074353) | Maths topics |
 | 3e | [Past BEPC papers](https://www.scribd.com/document/733245273/Sujets-d-examens-BEPC-Maths-physique-SVT-franc-ais-Littearts) | Physics-chemistry and SVT topics. We did not find the official lists. |
 | 3e | [INRAP, history programme and guide for collège, 2009](https://unesdoc.unesco.org/ark:/48223/pf0000231970) (UNESCO library) | History topics |

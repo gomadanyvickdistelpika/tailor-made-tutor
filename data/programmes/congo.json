@@ -44,7 +44,10 @@
     {
       "id": "cm1",
       "name": "CM1",
-      "age": 10
+      "age": 10,
+      "packs": [
+        "congo-cm1"
+      ]
     },
     {
       "id": "cm2",

@@ -1,0 +1,7090 @@
+{
+ "format": "tailor-made-tutor/pack@1",
+ "id": "congo-cm1",
+ "name": "CM1, Congo-Brazzaville",
+ "language": "fr",
+ "ages": [
+  9,
+  11
+ ],
+ "author": "Tailor-Made Tutor",
+ "licence": "MIT",
+ "about": "Leçons et histoires originales. Les matières suivent la liste des programmes du primaire (INRAP, 2018) et les thèmes de la bibliothèque Edutech Congo pour le CM1. Le détail officiel du CM1 n’a pas pu être lu. Aucun professeur ne les a encore relues : comparez avec le livre de classe.",
+ "subjects": [
+  {
+   "id": "histoires",
+   "name": "Histoires à lire",
+   "icon": "📚"
+  },
+  {
+   "id": "francais",
+   "name": "Français",
+   "icon": "✏️"
+  },
+  {
+   "id": "maths",
+   "name": "Mathématiques",
+   "icon": "🔢"
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences",
+   "icon": "🔬"
+  },
+  {
+   "id": "sante",
+   "name": "Santé",
+   "icon": "🏥"
+  },
+  {
+   "id": "histoire",
+   "name": "Histoire du Congo",
+   "icon": "🏛️"
+  },
+  {
+   "id": "geographie",
+   "name": "Géographie",
+   "icon": "🌍"
+  },
+  {
+   "id": "civisme",
+   "name": "Civisme et paix",
+   "icon": "🤝"
+  },
+  {
+   "id": "arts",
+   "name": "Musique et arts",
+   "icon": "🎨"
+  },
+  {
+   "id": "eps",
+   "name": "Sport",
+   "icon": "⚽"
+  },
+  {
+   "id": "informatique",
+   "name": "Informatique",
+   "icon": "💻"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "noki-pluie",
+   "subject": "histoires",
+   "title": "Noki et la grande pluie",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Noki est le guépard le plus rapide de la plaine. Quand il court, on voit seulement un trait jaune.",
+    "Un matin, le ciel devient noir. La pluie arrive. Au village, les enfants jouent près de la rivière.",
+    "Noki pense : « L’eau va monter. Je dois les prévenir. » Il court, il saute par-dessus les flaques.",
+    "« Montez sur la colline ! » crie-t-il. Les enfants prennent leurs sacs et montent en marchant.",
+    "La rivière déborde, mais tout le monde est au sec. Noki s’assoit enfin. Même les plus rapides ont besoin de repos."
+   ],
+   "questions": [
+    {
+     "q": "Quel animal est Noki ?",
+     "choices": [
+      "un guépard",
+      "un lion",
+      "un singe"
+     ],
+     "answer": 0,
+     "because": "La première page dit : le guépard le plus rapide de la plaine."
+    },
+    {
+     "q": "Où jouent les enfants ?",
+     "choices": [
+      "en haut de la colline",
+      "dans la classe",
+      "près de la rivière"
+     ],
+     "answer": 2,
+     "because": "Ils jouent près de la rivière."
+    },
+    {
+     "q": "Pourquoi Noki court-il vers le village ?",
+     "choices": [
+      "pour gagner une course",
+      "pour prévenir les enfants",
+      "pour boire de l’eau"
+     ],
+     "answer": 1,
+     "because": "L’eau va monter : il veut les prévenir."
+    },
+    {
+     "q": "Où sont les enfants à la fin ?",
+     "choices": [
+      "sur la colline",
+      "dans la rivière",
+      "sous un arbre"
+     ],
+     "answer": 0,
+     "because": "Ils sont montés sur la colline, au sec."
+    },
+    {
+     "q": "Que fait Noki à la fin ?",
+     "choices": [
+      "il repart courir",
+      "il nage",
+      "il se repose"
+     ],
+     "answer": 2,
+     "because": "Même les plus rapides ont besoin de repos."
+    }
+   ]
+  },
+  {
+   "id": "ngolo-rocher",
+   "subject": "histoires",
+   "title": "Ngolo et le rocher",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Ngolo s’entraîne chaque jour. Il respire, il pousse, et une lumière bleue brille dans ses mains.",
+    "Un gros rocher bloque la route du marché. Les camions attendent. Les mangues vont s’abîmer.",
+    "Ngolo pousse de toutes ses forces. Le rocher ne bouge pas. Il sent la colère monter.",
+    "Il s’arrête. Il compte jusqu’à cinq et il respire lentement. Puis il a une idée : un long tronc peut servir de levier.",
+    "Ngolo, les chauffeurs et les marchandes poussent ensemble sur le tronc. Le rocher roule. La vraie force, c’est aussi de réfléchir."
+   ],
+   "questions": [
+    {
+     "q": "Qu’est-ce qui bloque la route ?",
+     "choices": [
+      "un arbre tombé",
+      "un gros rocher",
+      "un camion"
+     ],
+     "answer": 1,
+     "because": "Un gros rocher bloque la route du marché."
+    },
+    {
+     "q": "Pourquoi est-ce un problème ?",
+     "choices": [
+      "les mangues vont s’abîmer",
+      "il fait déjà nuit",
+      "Ngolo a faim"
+     ],
+     "answer": 0,
+     "because": "Les camions attendent et les mangues vont s’abîmer."
+    },
+    {
+     "q": "Que fait Ngolo quand la colère monte ?",
+     "choices": [
+      "il crie sur les chauffeurs",
+      "il rentre chez lui",
+      "il respire et il compte"
+     ],
+     "answer": 2,
+     "because": "Il compte jusqu’à cinq et respire lentement."
+    },
+    {
+     "q": "À quoi sert le tronc ?",
+     "choices": [
+      "à faire un feu",
+      "à faire bouger le rocher",
+      "à s’asseoir"
+     ],
+     "answer": 1,
+     "because": "Le tronc sert de levier."
+    },
+    {
+     "q": "Qui pousse le tronc ?",
+     "choices": [
+      "Ngolo avec d’autres personnes",
+      "Ngolo tout seul",
+      "les enfants de l’école"
+     ],
+     "answer": 0,
+     "because": "Ngolo, les chauffeurs et les marchandes poussent ensemble."
+    }
+   ]
+  },
+  {
+   "id": "nansi-pont",
+   "subject": "histoires",
+   "title": "Nansi et le pont cassé",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Nansi habite en haut d’un grand fromager. Elle sait tisser des fils plus solides que la corde.",
+    "Un soir, le vieux pont de lianes se casse. De l’autre côté, une mère porte son bébé qui a de la fièvre.",
+    "Nansi regarde bien. Elle compte : il faut douze fils pour porter une personne.",
+    "Elle saute de branche en branche et tisse. Un fil, deux fils, trois fils… Elle ne va pas vite, mais elle ne se trompe pas.",
+    "Au douzième fil, le pont est prêt. La mère traverse et arrive au centre de santé. « Merci, petite tisseuse », dit-elle."
+   ],
+   "questions": [
+    {
+     "q": "Où habite Nansi ?",
+     "choices": [
+      "sous le pont",
+      "au centre de santé",
+      "dans un grand arbre"
+     ],
+     "answer": 2,
+     "because": "Un fromager est un très grand arbre."
+    },
+    {
+     "q": "Qu’est-ce qui s’est cassé ?",
+     "choices": [
+      "la branche",
+      "le pont de lianes",
+      "la pirogue"
+     ],
+     "answer": 1,
+     "because": "Le vieux pont de lianes se casse."
+    },
+    {
+     "q": "Combien de fils faut-il ?",
+     "choices": [
+      "douze",
+      "deux",
+      "vingt"
+     ],
+     "answer": 0,
+     "because": "Il faut douze fils pour porter une personne."
+    },
+    {
+     "q": "Pourquoi la mère doit-elle traverser ?",
+     "choices": [
+      "elle va au marché",
+      "elle cherche Nansi",
+      "son bébé est malade"
+     ],
+     "answer": 2,
+     "because": "Son bébé a de la fièvre."
+    },
+    {
+     "q": "Comment Nansi travaille-t-elle ?",
+     "choices": [
+      "trop vite",
+      "avec soin",
+      "en colère"
+     ],
+     "answer": 1,
+     "because": "Elle ne va pas vite, mais elle ne se trompe pas."
+    }
+   ]
+  },
+  {
+   "id": "gorille-perdu",
+   "subject": "histoires",
+   "title": "Le petit gorille perdu",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Dans la forêt du nord, un petit gorille pleure. Il a suivi un papillon et il a perdu sa famille.",
+    "Nansi l’entend. Elle s’assoit loin de lui, sans bruit, pour ne pas lui faire peur.",
+    "Elle observe le sol. Des herbes sont couchées. Des traces de mains vont vers la rivière.",
+    "Elle avance doucement. Le petit la suit. Bientôt, on entend un bruit : sa mère se frappe la poitrine.",
+    "La mère prend son petit dans ses bras. Nansi repart sans un mot. On peut aider sans faire de bruit."
+   ],
+   "questions": [
+    {
+     "q": "Pourquoi le petit gorille est-il perdu ?",
+     "choices": [
+      "il a suivi un papillon",
+      "il a couru après sa mère",
+      "il fuyait la pluie"
+     ],
+     "answer": 0,
+     "because": "Il a suivi un papillon."
+    },
+    {
+     "q": "Pourquoi Nansi s’assoit-elle loin ?",
+     "choices": [
+      "parce qu’elle est fatiguée",
+      "pour manger",
+      "pour ne pas lui faire peur"
+     ],
+     "answer": 2,
+     "because": "Elle ne veut pas l’effrayer."
+    },
+    {
+     "q": "Quels indices Nansi trouve-t-elle ?",
+     "choices": [
+      "des bananes et des plumes",
+      "des herbes couchées et des traces",
+      "un fil et un sac"
+     ],
+     "answer": 1,
+     "because": "Les herbes sont couchées et il y a des traces de mains."
+    },
+    {
+     "q": "Vers où vont les traces ?",
+     "choices": [
+      "vers la rivière",
+      "vers la route",
+      "vers le village"
+     ],
+     "answer": 0,
+     "because": "Les traces vont vers la rivière."
+    },
+    {
+     "q": "Où se passe l’histoire ?",
+     "choices": [
+      "à la plage",
+      "en ville",
+      "dans la forêt"
+     ],
+     "answer": 2,
+     "because": "Elle se passe dans la forêt du nord."
+    }
+   ]
+  },
+  {
+   "id": "train-cfco",
+   "subject": "histoires",
+   "title": "Le train de l’océan",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Ce matin, Junior prend le train avec son oncle. Ils vont de Brazzaville à Pointe-Noire.",
+    "Le train passe des plateaux couverts d’herbe. Puis il entre dans la forêt du Mayombe. Il fait plus frais.",
+    "Soudain, tout est noir : c’est un tunnel. Junior n’aime pas le noir. Son oncle lui dit : « Compte avec moi. »",
+    "Un, deux, trois… À quarante, la lumière revient. Junior sourit.",
+    "Le soir, il sent une odeur de sel. Devant lui, il y a l’océan Atlantique, immense et bleu."
+   ],
+   "questions": [
+    {
+     "q": "De quelle ville part le train ?",
+     "choices": [
+      "Pointe-Noire",
+      "Brazzaville",
+      "Dolisie"
+     ],
+     "answer": 1,
+     "because": "Ils vont de Brazzaville à Pointe-Noire."
+    },
+    {
+     "q": "Pourquoi fait-il tout noir ?",
+     "choices": [
+      "le train est dans un tunnel",
+      "la nuit est tombée",
+      "la lampe est cassée"
+     ],
+     "answer": 0,
+     "because": "Le train traverse un tunnel."
+    },
+    {
+     "q": "Comment l’oncle aide-t-il Junior ?",
+     "choices": [
+      "il arrête le train",
+      "il lui donne un gâteau",
+      "il compte avec lui"
+     ],
+     "answer": 2,
+     "because": "Il lui dit : « Compte avec moi. »"
+    },
+    {
+     "q": "À combien la lumière revient-elle ?",
+     "choices": [
+      "à trois",
+      "à quarante",
+      "à cent"
+     ],
+     "answer": 1,
+     "because": "À quarante, la lumière revient."
+    },
+    {
+     "q": "Que voit Junior à la fin ?",
+     "choices": [
+      "l’océan",
+      "le fleuve Congo",
+      "une montagne"
+     ],
+     "answer": 0,
+     "because": "C’est l’océan Atlantique."
+    }
+   ]
+  },
+  {
+   "id": "match-nzango",
+   "subject": "histoires",
+   "title": "Le match de Noki",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "L’école organise un match de football. Noki est dans l’équipe verte. Il court très vite, alors il garde toujours le ballon.",
+    "À la pause, l’équipe verte perd deux à zéro. Personne n’est content.",
+    "La capitaine, Prunelle, dit : « Noki, tu es rapide. Mais nous sommes onze. Regarde-nous. »",
+    "En deuxième partie, Noki court, lève la tête et passe le ballon. Prunelle marque. Puis Grâce marque aussi.",
+    "Le match finit deux à deux. Noki n’a pas marqué, mais c’est son plus beau match."
+   ],
+   "questions": [
+    {
+     "q": "De quelle couleur est l’équipe de Noki ?",
+     "choices": [
+      "rouge",
+      "jaune",
+      "verte"
+     ],
+     "answer": 2,
+     "because": "Noki est dans l’équipe verte."
+    },
+    {
+     "q": "Quel est le problème au début ?",
+     "choices": [
+      "Noki court trop lentement",
+      "Noki garde le ballon",
+      "il pleut"
+     ],
+     "answer": 1,
+     "because": "Il garde toujours le ballon."
+    },
+    {
+     "q": "Qui est la capitaine ?",
+     "choices": [
+      "Prunelle",
+      "Grâce",
+      "Noki"
+     ],
+     "answer": 0,
+     "because": "La capitaine, c’est Prunelle."
+    },
+    {
+     "q": "Quel est le score final ?",
+     "choices": [
+      "deux à zéro",
+      "trois à deux",
+      "deux à deux"
+     ],
+     "answer": 2,
+     "because": "Le match finit deux à deux."
+    },
+    {
+     "q": "Qu’est-ce que Noki a appris ?",
+     "choices": [
+      "à courir plus vite",
+      "à passer le ballon",
+      "à garder le but"
+     ],
+     "answer": 1,
+     "because": "En deuxième partie, il lève la tête et passe le ballon."
+    }
+   ]
+  },
+  {
+   "id": "nuit-etoiles",
+   "subject": "histoires",
+   "title": "La nuit sans lumière",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Ce soir, il n’y a plus de courant dans le quartier. La maison est silencieuse.",
+    "Ngolo allume une petite lumière bleue dans sa main. « Venez dehors », dit-il aux enfants.",
+    "Dans le ciel, il y a des centaines d’étoiles. D’habitude, les lampes de la ville les cachent.",
+    "Grand-mère montre une étoile et raconte une histoire de pêcheurs qui retrouvaient leur chemin la nuit.",
+    "Quand le courant revient, personne ne rentre tout de suite. La nuit aussi peut être belle."
+   ],
+   "questions": [
+    {
+     "q": "Qu’est-ce qui manque dans le quartier ?",
+     "choices": [
+      "le courant",
+      "l’eau",
+      "le pain"
+     ],
+     "answer": 0,
+     "because": "Il n’y a plus de courant."
+    },
+    {
+     "q": "Pourquoi voit-on mieux les étoiles ?",
+     "choices": [
+      "il pleut",
+      "c’est le matin",
+      "les lampes sont éteintes"
+     ],
+     "answer": 2,
+     "because": "D’habitude, les lampes de la ville les cachent."
+    },
+    {
+     "q": "Qui raconte une histoire ?",
+     "choices": [
+      "Ngolo",
+      "grand-mère",
+      "un pêcheur"
+     ],
+     "answer": 1,
+     "because": "Grand-mère raconte une histoire de pêcheurs."
+    },
+    {
+     "q": "À quoi servaient les étoiles aux pêcheurs ?",
+     "choices": [
+      "à trouver leur chemin",
+      "à attraper du poisson",
+      "à faire du feu"
+     ],
+     "answer": 0,
+     "because": "Ils retrouvaient leur chemin la nuit."
+    },
+    {
+     "q": "Que font les gens quand le courant revient ?",
+     "choices": [
+      "ils rentrent en courant",
+      "ils dorment",
+      "ils restent dehors"
+     ],
+     "answer": 2,
+     "because": "Personne ne rentre tout de suite."
+    }
+   ]
+  },
+  {
+   "id": "jardin-ecole",
+   "subject": "histoires",
+   "title": "Le jardin de l’école",
+   "goal": "Lire une histoire et la comprendre.",
+   "steps": [],
+   "example": {
+    "question": "",
+    "steps": [],
+    "answer": ""
+   },
+   "hint": "Retourne lire l’histoire : la réponse est dedans.",
+   "story": [
+    "Derrière l’école, il y a un terrain plein de sachets en plastique. Rien ne pousse.",
+    "Les élèves décident d’agir. Lundi, ils ramassent les déchets. Mardi, ils retournent la terre.",
+    "Mercredi, ils plantent du manioc, des tomates et un petit safoutier. Chaque élève a un jour pour arroser.",
+    "Pendant deux semaines, on ne voit rien. Merveille veut abandonner. Puis une feuille verte sort de terre.",
+    "Trois mois plus tard, la cantine cuisine les premières tomates. Elles ont un goût spécial : le goût du travail."
+   ],
+   "questions": [
+    {
+     "q": "Qu’y avait-il d’abord sur le terrain ?",
+     "choices": [
+      "des tomates",
+      "des sachets en plastique",
+      "une cantine"
+     ],
+     "answer": 1,
+     "because": "Le terrain était plein de sachets en plastique."
+    },
+    {
+     "q": "Que font les élèves le mardi ?",
+     "choices": [
+      "ils retournent la terre",
+      "ils ramassent les déchets",
+      "ils plantent"
+     ],
+     "answer": 0,
+     "because": "Mardi, ils retournent la terre."
+    },
+    {
+     "q": "Qui veut abandonner ?",
+     "choices": [
+      "le directeur",
+      "toute la classe",
+      "Merveille"
+     ],
+     "answer": 2,
+     "because": "Merveille veut abandonner."
+    },
+    {
+     "q": "Pourquoi veut-on abandonner ?",
+     "choices": [
+      "il n’y a plus d’eau",
+      "on ne voit rien pousser",
+      "le terrain est vendu"
+     ],
+     "answer": 1,
+     "because": "Pendant deux semaines, on ne voit rien."
+    },
+    {
+     "q": "Que faut-il pour réussir un jardin ?",
+     "choices": [
+      "de la patience",
+      "de la chance",
+      "de la vitesse"
+     ],
+     "answer": 0,
+     "because": "Il a fallu attendre et arroser chaque jour."
+    }
+   ]
+  },
+  {
+   "id": "types-phrases",
+   "subject": "francais",
+   "title": "Les quatre types de phrases",
+   "goal": "Reconnaître les types de phrases.",
+   "steps": [
+    "Une phrase déclarative raconte ou informe : Il pleut.",
+    "Une phrase interrogative pose une question : Pleut-il ?",
+    "Une phrase injonctive donne un ordre ou un conseil : Prends ton parapluie.",
+    "Une phrase exclamative montre une émotion : Quelle pluie !"
+   ],
+   "example": {
+    "question": "Quel est le type de « Ferme la porte. » ?",
+    "steps": [
+     "La phrase demande de faire quelque chose.",
+     "C’est un ordre."
+    ],
+    "answer": "injonctive"
+   },
+   "hint": "La phrase raconte, demande, ordonne ou s’étonne ?",
+   "questions": [
+    {
+     "q": "« Où est mon cahier ? » C’est une phrase…",
+     "choices": [
+      "déclarative",
+      "exclamative",
+      "interrogative"
+     ],
+     "answer": 2,
+     "because": "Elle pose une question."
+    },
+    {
+     "q": "« Range ta chambre. » C’est une phrase…",
+     "choices": [
+      "interrogative",
+      "injonctive",
+      "déclarative"
+     ],
+     "answer": 1,
+     "because": "Elle donne un ordre."
+    },
+    {
+     "q": "« Comme il est rapide ! » C’est une phrase…",
+     "choices": [
+      "exclamative",
+      "interrogative",
+      "injonctive"
+     ],
+     "answer": 0,
+     "because": "Elle montre une émotion."
+    },
+    {
+     "q": "« Le train part à huit heures. » C’est une phrase…",
+     "choices": [
+      "injonctive",
+      "exclamative",
+      "déclarative"
+     ],
+     "answer": 2,
+     "because": "Elle donne une information."
+    },
+    {
+     "q": "Quel signe termine une question ?",
+     "choices": [
+      "le point d’exclamation",
+      "le point d’interrogation",
+      "la virgule"
+     ],
+     "answer": 1,
+     "because": "On écrit : ?"
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "subject": "francais",
+   "title": "Dire non : la forme négative",
+   "goal": "Mettre une phrase à la forme négative.",
+   "steps": [
+    "La négation a deux mots : ne … pas.",
+    "Ils entourent le verbe : Il ne court pas.",
+    "Devant une voyelle, ne devient n’ : Il n’aime pas.",
+    "On peut aussi dire ne … plus, ne … jamais, ne … rien."
+   ],
+   "example": {
+    "question": "Mets à la forme négative : Noki dort.",
+    "steps": [
+     "Le verbe est dort.",
+     "Je mets ne avant et pas après."
+    ],
+    "answer": "Noki ne dort pas."
+   },
+   "hint": "Trouve d’abord le verbe.",
+   "questions": [
+    {
+     "q": "Forme négative de « Elle chante. »",
+     "choices": [
+      "Elle ne chante pas.",
+      "Elle ne pas chante.",
+      "Elle chante ne pas."
+     ],
+     "answer": 0,
+     "because": "ne et pas entourent le verbe."
+    },
+    {
+     "q": "Forme négative de « Il écoute. »",
+     "choices": [
+      "Il ne écoute pas.",
+      "Il pas écoute.",
+      "Il n’écoute pas."
+     ],
+     "answer": 2,
+     "because": "Devant une voyelle, ne devient n’."
+    },
+    {
+     "q": "Quelle phrase est négative ?",
+     "choices": [
+      "Je mange toujours tard.",
+      "Je ne mange jamais tard.",
+      "Je mange souvent tard."
+     ],
+     "answer": 1,
+     "because": "ne … jamais est une négation."
+    },
+    {
+     "q": "Le contraire de « Il y a encore du pain » est…",
+     "choices": [
+      "Il n’y a plus de pain.",
+      "Il y a du pain.",
+      "Il y a beaucoup de pain."
+     ],
+     "answer": 0,
+     "because": "Le contraire de encore est ne … plus."
+    },
+    {
+     "q": "Complète : Je ne vois … dans le noir.",
+     "choices": [
+      "tout",
+      "encore",
+      "rien"
+     ],
+     "answer": 2,
+     "because": "ne … rien : aucune chose."
+    }
+   ]
+  },
+  {
+   "id": "types-textes",
+   "subject": "francais",
+   "title": "Les types de textes",
+   "goal": "Dire à quoi sert un texte.",
+   "steps": [
+    "Le texte narratif raconte une histoire.",
+    "Le texte descriptif dit comment est une personne, un lieu ou un objet.",
+    "Le texte informatif explique ou donne des renseignements.",
+    "Pose-toi la question : est-ce qu’on raconte, on décrit ou on informe ?"
+   ],
+   "example": {
+    "question": "« Le gorille vit en forêt et mange des feuilles. » Quel type de texte ?",
+    "steps": [
+     "On apprend quelque chose de vrai.",
+     "Personne ne vit une aventure."
+    ],
+    "answer": "informatif"
+   },
+   "hint": "Est-ce qu’on raconte, on décrit ou on informe ?",
+   "questions": [
+    {
+     "q": "« Il était une fois un pêcheur qui trouva une bague. » C’est un texte…",
+     "choices": [
+      "descriptif",
+      "narratif",
+      "informatif"
+     ],
+     "answer": 1,
+     "because": "Il raconte une histoire."
+    },
+    {
+     "q": "« La maison est blanche, avec un toit rouge et deux fenêtres. » C’est un texte…",
+     "choices": [
+      "descriptif",
+      "narratif",
+      "informatif"
+     ],
+     "answer": 0,
+     "because": "Il dit comment est la maison."
+    },
+    {
+     "q": "« L’eau bout à 100 degrés. » C’est un texte…",
+     "choices": [
+      "narratif",
+      "descriptif",
+      "informatif"
+     ],
+     "answer": 2,
+     "because": "Il donne un renseignement."
+    },
+    {
+     "q": "Une recette de cuisine sert à…",
+     "choices": [
+      "raconter une aventure",
+      "expliquer comment faire",
+      "faire rire"
+     ],
+     "answer": 1,
+     "because": "Elle donne des étapes à suivre."
+    },
+    {
+     "q": "Un conte est surtout un texte…",
+     "choices": [
+      "narratif",
+      "informatif",
+      "publicitaire"
+     ],
+     "answer": 0,
+     "because": "Un conte raconte une histoire."
+    }
+   ]
+  },
+  {
+   "id": "groupe-nominal",
+   "subject": "francais",
+   "title": "Le groupe nominal",
+   "goal": "Trouver le nom et ce qui le complète.",
+   "steps": [
+    "Le groupe nominal a un nom : le chien.",
+    "On peut ajouter un adjectif : le petit chien.",
+    "On peut ajouter un complément du nom : le chien de Paul.",
+    "Le complément du nom commence souvent par de, à ou en."
+   ],
+   "example": {
+    "question": "Dans « la pirogue de mon oncle », quel est le complément du nom ?",
+    "steps": [
+     "Le nom principal est pirogue.",
+     "On précise à qui elle est : de mon oncle."
+    ],
+    "answer": "de mon oncle"
+   },
+   "hint": "Trouve d’abord le nom principal.",
+   "questions": [
+    {
+     "q": "Dans « le grand marché », quel est le nom ?",
+     "choices": [
+      "grand",
+      "le",
+      "marché"
+     ],
+     "answer": 2,
+     "because": "marché est le nom, grand est l’adjectif."
+    },
+    {
+     "q": "Dans « une robe en pagne », le complément du nom est…",
+     "choices": [
+      "une robe",
+      "en pagne",
+      "une"
+     ],
+     "answer": 1,
+     "because": "en pagne précise la robe."
+    },
+    {
+     "q": "Dans « la porte de la classe », quel est le nom principal ?",
+     "choices": [
+      "porte",
+      "classe",
+      "la"
+     ],
+     "answer": 0,
+     "because": "On parle de la porte."
+    },
+    {
+     "q": "Quel groupe a un adjectif ?",
+     "choices": [
+      "un fleuve d’Afrique",
+      "un fleuve",
+      "un fleuve profond"
+     ],
+     "answer": 2,
+     "because": "profond est un adjectif."
+    },
+    {
+     "q": "Complète avec un complément du nom : un sac …",
+     "choices": [
+      "lourd",
+      "de riz",
+      "bleu"
+     ],
+     "answer": 1,
+     "because": "de riz commence par de."
+    }
+   ]
+  },
+  {
+   "id": "sujet-verbe",
+   "subject": "francais",
+   "title": "Le sujet et le verbe",
+   "goal": "Trouver le verbe et son sujet.",
+   "steps": [
+    "Le verbe dit ce qu’on fait ou ce qu’on est.",
+    "Le verbe change avec le temps : il court, il courait.",
+    "Pour trouver le sujet, je demande : qui est-ce qui… ?",
+    "Le sujet peut être un nom ou un pronom."
+   ],
+   "example": {
+    "question": "Trouve le sujet : « Les enfants plantent un arbre. »",
+    "steps": [
+     "Le verbe est plantent.",
+     "Qui est-ce qui plante ? Les enfants."
+    ],
+    "answer": "Les enfants"
+   },
+   "hint": "Demande : qui est-ce qui… ?",
+   "questions": [
+    {
+     "q": "Quel est le verbe ? « Ma sœur prépare le repas. »",
+     "choices": [
+      "prépare",
+      "sœur",
+      "repas"
+     ],
+     "answer": 0,
+     "because": "préparer est l’action."
+    },
+    {
+     "q": "Quel est le sujet ? « Le vent pousse la pirogue. »",
+     "choices": [
+      "la pirogue",
+      "pousse",
+      "le vent"
+     ],
+     "answer": 2,
+     "because": "Qui est-ce qui pousse ? Le vent."
+    },
+    {
+     "q": "Quel est le sujet ? « Demain, nous partirons à Ouesso. »",
+     "choices": [
+      "demain",
+      "nous",
+      "Ouesso"
+     ],
+     "answer": 1,
+     "because": "Qui est-ce qui partira ? Nous."
+    },
+    {
+     "q": "Quel mot est un verbe ?",
+     "choices": [
+      "grimper",
+      "montagne",
+      "rapide"
+     ],
+     "answer": 0,
+     "because": "On peut dire : je grimpe, tu grimpes."
+    },
+    {
+     "q": "Quel est le sujet ? « Dans l’arbre chante un oiseau. »",
+     "choices": [
+      "l’arbre",
+      "chante",
+      "un oiseau"
+     ],
+     "answer": 2,
+     "because": "Le sujet peut être après le verbe."
+    }
+   ]
+  },
+  {
+   "id": "complements",
+   "subject": "francais",
+   "title": "Les compléments",
+   "goal": "Trouver le complément d’objet et les circonstances.",
+   "steps": [
+    "Le complément d’objet répond à : quoi ? ou qui ?",
+    "Il mange une mangue. Il mange quoi ? Une mangue.",
+    "Les compléments circonstanciels disent où, quand ou comment.",
+    "On peut souvent les déplacer : Le matin, il court."
+   ],
+   "example": {
+    "question": "Dans « Noki porte un sac », quel est le complément d’objet ?",
+    "steps": [
+     "Noki porte quoi ?",
+     "Un sac."
+    ],
+    "answer": "un sac"
+   },
+   "hint": "Pose la question : quoi, qui, où, quand, comment ?",
+   "questions": [
+    {
+     "q": "« Prunelle lit un livre. » Le complément d’objet est…",
+     "choices": [
+      "Prunelle",
+      "un livre",
+      "lit"
+     ],
+     "answer": 1,
+     "because": "Elle lit quoi ? Un livre."
+    },
+    {
+     "q": "« Il joue dans la cour. » dans la cour dit…",
+     "choices": [
+      "où",
+      "quand",
+      "comment"
+     ],
+     "answer": 0,
+     "because": "C’est un lieu."
+    },
+    {
+     "q": "« Nous partons demain. » demain dit…",
+     "choices": [
+      "où",
+      "qui",
+      "quand"
+     ],
+     "answer": 2,
+     "because": "C’est un moment."
+    },
+    {
+     "q": "« Elle marche doucement. » doucement dit…",
+     "choices": [
+      "quand",
+      "comment",
+      "où"
+     ],
+     "answer": 1,
+     "because": "C’est la manière."
+    },
+    {
+     "q": "« J’attends mon ami. » mon ami répond à…",
+     "choices": [
+      "qui ?",
+      "où ?",
+      "quand ?"
+     ],
+     "answer": 0,
+     "because": "J’attends qui ? Mon ami."
+    }
+   ]
+  },
+  {
+   "id": "pronoms",
+   "subject": "francais",
+   "title": "Les pronoms personnels",
+   "goal": "Remplacer un nom par un pronom.",
+   "steps": [
+    "Les pronoms sujets : je, tu, il, elle, on, nous, vous, ils, elles.",
+    "Le, la, les remplacent un complément : Je lis le livre. Je le lis.",
+    "Lui et leur remplacent à quelqu’un : Je parle à Paul. Je lui parle.",
+    "Le pronom évite de répéter."
+   ],
+   "example": {
+    "question": "Remplace : « Je vois la lune. »",
+    "steps": [
+     "la lune est féminin singulier.",
+     "Je mets la devant le verbe."
+    ],
+    "answer": "Je la vois."
+   },
+   "hint": "Le nom est-il masculin, féminin ou pluriel ?",
+   "questions": [
+    {
+     "q": "Quel pronom remplace « Grâce et Merveille » ?",
+     "choices": [
+      "ils",
+      "elle",
+      "elles"
+     ],
+     "answer": 2,
+     "because": "Ce sont deux filles."
+    },
+    {
+     "q": "« Il ferme la porte. » devient…",
+     "choices": [
+      "Il le ferme.",
+      "Il la ferme.",
+      "Il lui ferme."
+     ],
+     "answer": 1,
+     "because": "la porte est féminin."
+    },
+    {
+     "q": "« J’achète les cahiers. » devient…",
+     "choices": [
+      "Je les achète.",
+      "Je leur achète.",
+      "Je le achète."
+     ],
+     "answer": 0,
+     "because": "les cahiers est un pluriel."
+    },
+    {
+     "q": "« Tu parles à ton père. » devient…",
+     "choices": [
+      "Tu le parles.",
+      "Tu la parles.",
+      "Tu lui parles."
+     ],
+     "answer": 2,
+     "because": "à quelqu’un : lui."
+    },
+    {
+     "q": "Quel pronom remplace « Paul et moi » ?",
+     "choices": [
+      "vous",
+      "nous",
+      "ils"
+     ],
+     "answer": 1,
+     "because": "Moi et un autre, c’est nous."
+    }
+   ]
+  },
+  {
+   "id": "adjectifs",
+   "subject": "francais",
+   "title": "L’adjectif : épithète ou attribut",
+   "goal": "Reconnaître la place de l’adjectif.",
+   "steps": [
+    "L’adjectif dit comment est le nom.",
+    "Épithète : il est à côté du nom. Un arbre immense.",
+    "Attribut : il est relié au nom par être, sembler, devenir, rester.",
+    "L’arbre est immense : immense est attribut."
+   ],
+   "example": {
+    "question": "« Le ciel est noir. » noir est…",
+    "steps": [
+     "Il y a le verbe être entre ciel et noir."
+    ],
+    "answer": "attribut"
+   },
+   "hint": "Y a-t-il un verbe comme être entre les deux ?",
+   "questions": [
+    {
+     "q": "« un chien noir » : noir est…",
+     "choices": [
+      "épithète",
+      "attribut",
+      "sujet"
+     ],
+     "answer": 0,
+     "because": "Il est collé au nom."
+    },
+    {
+     "q": "« Le chien est noir » : noir est…",
+     "choices": [
+      "épithète",
+      "verbe",
+      "attribut"
+     ],
+     "answer": 2,
+     "because": "Il est relié par le verbe être."
+    },
+    {
+     "q": "« La mer semble calme » : calme est…",
+     "choices": [
+      "épithète",
+      "attribut",
+      "complément"
+     ],
+     "answer": 1,
+     "because": "sembler relie le nom et l’adjectif."
+    },
+    {
+     "q": "Trouve l’adjectif : « Une longue route traverse la forêt. »",
+     "choices": [
+      "longue",
+      "route",
+      "traverse"
+     ],
+     "answer": 0,
+     "because": "longue dit comment est la route."
+    },
+    {
+     "q": "Quel est le contraire de « rapide » ?",
+     "choices": [
+      "vite",
+      "léger",
+      "lent"
+     ],
+     "answer": 2,
+     "because": "Un animal lent ne va pas vite."
+    }
+   ]
+  },
+  {
+   "id": "adverbes",
+   "subject": "francais",
+   "title": "Les adverbes",
+   "goal": "Reconnaître et former des adverbes.",
+   "steps": [
+    "L’adverbe précise un verbe : Il court vite.",
+    "Il ne change jamais : elles courent vite.",
+    "Beaucoup finissent par -ment : lent, lente, lentement.",
+    "Il dit la manière, le temps, le lieu ou la quantité."
+   ],
+   "example": {
+    "question": "Forme l’adverbe de « doux ».",
+    "steps": [
+     "Au féminin : douce.",
+     "J’ajoute -ment."
+    ],
+    "answer": "doucement"
+   },
+   "hint": "Mets l’adjectif au féminin et ajoute -ment.",
+   "questions": [
+    {
+     "q": "L’adverbe de « lent » est…",
+     "choices": [
+      "lentment",
+      "lentement",
+      "lenteur"
+     ],
+     "answer": 1,
+     "because": "lente + ment."
+    },
+    {
+     "q": "Trouve l’adverbe : « Il parle calmement. »",
+     "choices": [
+      "calmement",
+      "parle",
+      "il"
+     ],
+     "answer": 0,
+     "because": "Il dit comment il parle."
+    },
+    {
+     "q": "Quel adverbe dit le temps ?",
+     "choices": [
+      "ici",
+      "beaucoup",
+      "hier"
+     ],
+     "answer": 2,
+     "because": "hier dit quand."
+    },
+    {
+     "q": "Quel adverbe dit le lieu ?",
+     "choices": [
+      "souvent",
+      "dehors",
+      "trop"
+     ],
+     "answer": 1,
+     "because": "dehors dit où."
+    },
+    {
+     "q": "Écris bien : elles courent…",
+     "choices": [
+      "vite",
+      "vites",
+      "vitent"
+     ],
+     "answer": 0,
+     "because": "L’adverbe ne change jamais."
+    }
+   ]
+  },
+  {
+   "id": "present",
+   "subject": "francais",
+   "title": "Le présent",
+   "goal": "Conjuguer au présent.",
+   "steps": [
+    "Le présent dit ce qui se passe maintenant.",
+    "Verbes en -er : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent.",
+    "Finir : je finis, nous finissons, ils finissent.",
+    "À connaître : être, avoir, aller, faire, prendre."
+   ],
+   "example": {
+    "question": "Conjugue « parler » avec nous.",
+    "steps": [
+     "Verbe en -er.",
+     "Avec nous : -ons."
+    ],
+    "answer": "nous parlons"
+   },
+   "hint": "Regarde bien le sujet.",
+   "questions": [
+    {
+     "q": "Tu … au ballon. (jouer)",
+     "choices": [
+      "joue",
+      "jouent",
+      "joues"
+     ],
+     "answer": 2,
+     "because": "Avec tu, on écrit -es."
+    },
+    {
+     "q": "Ils … leur travail. (finir)",
+     "choices": [
+      "finit",
+      "finissent",
+      "finisses"
+     ],
+     "answer": 1,
+     "because": "Avec ils : -issent."
+    },
+    {
+     "q": "Nous … au marché. (aller)",
+     "choices": [
+      "allons",
+      "vont",
+      "allez"
+     ],
+     "answer": 0,
+     "because": "nous allons."
+    },
+    {
+     "q": "Vous … un gâteau. (faire)",
+     "choices": [
+      "faisez",
+      "font",
+      "faites"
+     ],
+     "answer": 2,
+     "because": "On dit : vous faites."
+    },
+    {
+     "q": "Elles … des livres. (avoir)",
+     "choices": [
+      "sont",
+      "ont",
+      "a"
+     ],
+     "answer": 1,
+     "because": "avoir : elles ont."
+    }
+   ]
+  },
+  {
+   "id": "imparfait",
+   "subject": "francais",
+   "title": "L’imparfait",
+   "goal": "Raconter ce qui durait dans le passé.",
+   "steps": [
+    "L’imparfait raconte une habitude ou une situation du passé.",
+    "Les terminaisons : -ais, -ais, -ait, -ions, -iez, -aient.",
+    "Je pars de nous au présent : nous finissons, je finissais.",
+    "Être : j’étais, tu étais, il était."
+   ],
+   "example": {
+    "question": "Conjugue « jouer » à l’imparfait avec il.",
+    "steps": [
+     "nous jouons : jou-",
+     "il : -ait"
+    ],
+    "answer": "il jouait"
+   },
+   "hint": "Pense à « avant, chaque jour… ».",
+   "questions": [
+    {
+     "q": "Avant, je … à pied. (marcher)",
+     "choices": [
+      "marchais",
+      "marche",
+      "marcherai"
+     ],
+     "answer": 0,
+     "because": "Avec je : -ais."
+    },
+    {
+     "q": "Autrefois, ils … en pirogue. (voyager)",
+     "choices": [
+      "voyagent",
+      "voyageront",
+      "voyageaient"
+     ],
+     "answer": 2,
+     "because": "Avec ils : -aient."
+    },
+    {
+     "q": "Quand nous … petits, nous chantions. (être)",
+     "choices": [
+      "sommes",
+      "étions",
+      "serons"
+     ],
+     "answer": 1,
+     "because": "être à l’imparfait : nous étions."
+    },
+    {
+     "q": "Quelle phrase est à l’imparfait ?",
+     "choices": [
+      "Il pleuvait souvent.",
+      "Il pleut souvent.",
+      "Il pleuvra souvent."
+     ],
+     "answer": 0,
+     "because": "pleuvait finit par -ait."
+    },
+    {
+     "q": "Tu … une grande maison. (avoir)",
+     "choices": [
+      "as",
+      "auras",
+      "avais"
+     ],
+     "answer": 2,
+     "because": "avoir : tu avais."
+    }
+   ]
+  },
+  {
+   "id": "futur",
+   "subject": "francais",
+   "title": "Le futur",
+   "goal": "Dire ce qui se passera.",
+   "steps": [
+    "Le futur dit ce qui se passera plus tard.",
+    "Terminaisons : -ai, -as, -a, -ons, -ez, -ont.",
+    "Verbes en -er et -ir : je garde l’infinitif. Je jouerai, je finirai.",
+    "Être : je serai. Avoir : j’aurai. Aller : j’irai. Faire : je ferai."
+   ],
+   "example": {
+    "question": "Conjugue « finir » au futur avec tu.",
+    "steps": [
+     "Je garde finir.",
+     "tu : -as"
+    ],
+    "answer": "tu finiras"
+   },
+   "hint": "Pense à « demain ».",
+   "questions": [
+    {
+     "q": "Demain, nous … un match. (jouer)",
+     "choices": [
+      "jouons",
+      "jouerons",
+      "jouions"
+     ],
+     "answer": 1,
+     "because": "jouer + ons."
+    },
+    {
+     "q": "Plus tard, il … médecin. (être)",
+     "choices": [
+      "sera",
+      "est",
+      "était"
+     ],
+     "answer": 0,
+     "because": "être au futur : il sera."
+    },
+    {
+     "q": "Samedi, j’… au marché. (aller)",
+     "choices": [
+      "allais",
+      "vais",
+      "irai"
+     ],
+     "answer": 2,
+     "because": "aller au futur : j’irai."
+    },
+    {
+     "q": "Quelle phrase est au futur ?",
+     "choices": [
+      "Ils chantaient.",
+      "Ils chanteront.",
+      "Ils chantent."
+     ],
+     "answer": 1,
+     "because": "Avec ils : -ront."
+    },
+    {
+     "q": "L’an prochain, vous … dix ans. (avoir)",
+     "choices": [
+      "aurez",
+      "avez",
+      "aviez"
+     ],
+     "answer": 0,
+     "because": "avoir au futur : vous aurez."
+    }
+   ]
+  },
+  {
+   "id": "passe-compose",
+   "subject": "francais",
+   "title": "Le passé composé",
+   "goal": "Raconter une action terminée.",
+   "steps": [
+    "Le passé composé raconte une action finie.",
+    "Il a deux mots : avoir ou être au présent, et le participe passé.",
+    "J’ai mangé. Il a fini. Nous avons pris.",
+    "Avec être, on accorde avec le sujet : elle est partie."
+   ],
+   "example": {
+    "question": "Conjugue « manger » au passé composé avec nous.",
+    "steps": [
+     "avoir au présent : nous avons",
+     "participe passé : mangé"
+    ],
+    "answer": "nous avons mangé"
+   },
+   "hint": "Cherche deux mots : avoir ou être, puis le participe.",
+   "questions": [
+    {
+     "q": "Hier, tu … un livre. (lire)",
+     "choices": [
+      "lis",
+      "liras",
+      "as lu"
+     ],
+     "answer": 2,
+     "because": "avoir + lu."
+    },
+    {
+     "q": "Elle … à la maison. (rentrer)",
+     "choices": [
+      "est rentré",
+      "est rentrée",
+      "a rentrée"
+     ],
+     "answer": 1,
+     "because": "Avec être, on accorde : rentrée."
+    },
+    {
+     "q": "Le participe passé de « prendre » est…",
+     "choices": [
+      "pris",
+      "prendu",
+      "prené"
+     ],
+     "answer": 0,
+     "because": "On dit : j’ai pris."
+    },
+    {
+     "q": "Quelle phrase est au passé composé ?",
+     "choices": [
+      "Il courait.",
+      "Il courra.",
+      "Il a couru."
+     ],
+     "answer": 2,
+     "because": "a couru : deux mots."
+    },
+    {
+     "q": "Ils … leurs devoirs. (finir)",
+     "choices": [
+      "sont fini",
+      "ont fini",
+      "ont finir"
+     ],
+     "answer": 1,
+     "because": "avoir + fini."
+    }
+   ]
+  },
+  {
+   "id": "accord-verbe",
+   "subject": "francais",
+   "title": "Accorder le verbe",
+   "goal": "Accorder le verbe avec son sujet.",
+   "steps": [
+    "Le verbe s’accorde avec son sujet.",
+    "Sujet au pluriel : le verbe prend souvent -ent.",
+    "Deux sujets font un pluriel : Paul et Léa jouent.",
+    "Attention : « on » et « tout le monde » sont au singulier."
+   ],
+   "example": {
+    "question": "Complète : Paul et son frère … (courir)",
+    "steps": [
+     "Deux personnes : pluriel.",
+     "ils courent"
+    ],
+    "answer": "courent"
+   },
+   "hint": "Remplace le sujet par il ou ils.",
+   "questions": [
+    {
+     "q": "Les oiseaux … dans le ciel.",
+     "choices": [
+      "volent",
+      "vole",
+      "voles"
+     ],
+     "answer": 0,
+     "because": "Les oiseaux = ils."
+    },
+    {
+     "q": "Le chat et le chien … ensemble.",
+     "choices": [
+      "dort",
+      "dormez",
+      "dorment"
+     ],
+     "answer": 2,
+     "because": "Deux sujets : ils dorment."
+    },
+    {
+     "q": "Tout le monde … content.",
+     "choices": [
+      "sont",
+      "est",
+      "es"
+     ],
+     "answer": 1,
+     "because": "Tout le monde est au singulier."
+    },
+    {
+     "q": "On … bientôt.",
+     "choices": [
+      "part",
+      "partent",
+      "partons"
+     ],
+     "answer": 0,
+     "because": "on = il."
+    },
+    {
+     "q": "Mes amis, qui … loin, viendront.",
+     "choices": [
+      "habite",
+      "habites",
+      "habitent"
+     ],
+     "answer": 2,
+     "because": "qui remplace mes amis."
+    }
+   ]
+  },
+  {
+   "id": "accord-gn",
+   "subject": "francais",
+   "title": "Accorder dans le groupe nominal",
+   "goal": "Accorder le nom et les adjectifs.",
+   "steps": [
+    "Le déterminant, le nom et l’adjectif s’accordent.",
+    "Pluriel : on ajoute souvent -s. Des maisons blanches.",
+    "Mots en -al : souvent -aux. Un cheval, des chevaux.",
+    "Mots en -eau : -eaux. Un bateau, des bateaux."
+   ],
+   "example": {
+    "question": "Mets au pluriel : un petit bateau.",
+    "steps": [
+     "un devient des (ou de).",
+     "petits bateaux"
+    ],
+    "answer": "de petits bateaux"
+   },
+   "hint": "Cherche le nom : masculin ou féminin ? un ou plusieurs ?",
+   "questions": [
+    {
+     "q": "Le pluriel de « un animal » est…",
+     "choices": [
+      "des animals",
+      "des animaux",
+      "des animales"
+     ],
+     "answer": 1,
+     "because": "-al devient -aux."
+    },
+    {
+     "q": "Une route … (long)",
+     "choices": [
+      "longue",
+      "long",
+      "longs"
+     ],
+     "answer": 0,
+     "because": "route est féminin."
+    },
+    {
+     "q": "Des fleurs … (rouge)",
+     "choices": [
+      "rouge",
+      "rougent",
+      "rouges"
+     ],
+     "answer": 2,
+     "because": "Un pluriel prend -s."
+    },
+    {
+     "q": "Des chemises … et propres. (blanc)",
+     "choices": [
+      "blancs",
+      "blanches",
+      "blanche"
+     ],
+     "answer": 1,
+     "because": "chemises : féminin pluriel."
+    },
+    {
+     "q": "Le pluriel de « un gâteau » est…",
+     "choices": [
+      "des gâteaux",
+      "des gâteaus",
+      "des gâteau"
+     ],
+     "answer": 0,
+     "because": "-eau devient -eaux."
+    }
+   ]
+  },
+  {
+   "id": "homophones-cm1",
+   "subject": "francais",
+   "title": "a / à, et / est, son / sont, ou / où",
+   "goal": "Choisir le bon mot.",
+   "steps": [
+    "a : on peut dire avait. Il a faim, il avait faim.",
+    "est : on peut dire était. et veut dire « et puis ».",
+    "sont : on peut dire étaient. son : on peut dire mon.",
+    "ou : on peut dire ou bien. où montre un lieu."
+   ],
+   "example": {
+    "question": "Il … grand. et ou est ?",
+    "steps": [
+     "Je dis : il était grand. Ça marche."
+    ],
+    "answer": "est"
+   },
+   "hint": "Essaie de remplacer par avait, était, étaient ou ou bien.",
+   "questions": [
+    {
+     "q": "Junior … un vélo.",
+     "choices": [
+      "à",
+      "a"
+     ],
+     "answer": 1,
+     "because": "Junior avait un vélo : a."
+    },
+    {
+     "q": "Nous allons … l’école.",
+     "choices": [
+      "a",
+      "à"
+     ],
+     "answer": 1,
+     "because": "On ne peut pas dire avait : à."
+    },
+    {
+     "q": "Les mangues … mûres.",
+     "choices": [
+      "son",
+      "sont"
+     ],
+     "answer": 1,
+     "because": "Les mangues étaient mûres : sont."
+    },
+    {
+     "q": "Tu veux du riz … du manioc ?",
+     "choices": [
+      "où",
+      "ou"
+     ],
+     "answer": 1,
+     "because": "ou bien : ou."
+    },
+    {
+     "q": "Le ciel … bleu.",
+     "choices": [
+      "et",
+      "est"
+     ],
+     "answer": 1,
+     "because": "Le ciel était bleu : est."
+    }
+   ]
+  },
+  {
+   "id": "ponctuation-dialogue",
+   "subject": "francais",
+   "title": "La ponctuation et le dialogue",
+   "goal": "Ponctuer un dialogue.",
+   "steps": [
+    "Le point finit la phrase. La virgule fait une petite pause.",
+    "Les deux-points annoncent les paroles.",
+    "Les guillemets « » entourent les paroles.",
+    "Le tiret — montre qu’une autre personne parle."
+   ],
+   "example": {
+    "question": "Ponctue : Il dit Bonjour",
+    "steps": [
+     "Deux-points pour annoncer.",
+     "Guillemets autour des paroles."
+    ],
+    "answer": "Il dit : « Bonjour. »"
+   },
+   "hint": "Où commencent les paroles ?",
+   "questions": [
+    {
+     "q": "Quel signe annonce les paroles ?",
+     "choices": [
+      "les deux-points",
+      "la virgule",
+      "le point"
+     ],
+     "answer": 0,
+     "because": "Il dit : …"
+    },
+    {
+     "q": "Quels signes entourent les paroles ?",
+     "choices": [
+      "les parenthèses",
+      "les virgules",
+      "les guillemets"
+     ],
+     "answer": 2,
+     "because": "« … »"
+    },
+    {
+     "q": "Que montre le tiret dans un dialogue ?",
+     "choices": [
+      "la phrase est finie",
+      "une autre personne parle",
+      "le mot est long"
+     ],
+     "answer": 1,
+     "because": "Le tiret change de personne."
+    },
+    {
+     "q": "Quelle phrase est bien ponctuée ?",
+     "choices": [
+      "J’ai du riz, du sel et de l’huile.",
+      "J’ai du riz du sel, et de l’huile",
+      "j’ai du riz. du sel et de l’huile."
+     ],
+     "answer": 0,
+     "because": "La virgule sépare les mots d’une liste."
+    },
+    {
+     "q": "Après un point, on met…",
+     "choices": [
+      "une virgule",
+      "un tiret",
+      "une majuscule"
+     ],
+     "answer": 2,
+     "because": "Une phrase commence par une majuscule."
+    }
+   ]
+  },
+  {
+   "id": "synonymes",
+   "subject": "francais",
+   "title": "Synonymes, contraires, familles",
+   "goal": "Jouer avec le sens des mots.",
+   "steps": [
+    "Des synonymes ont presque le même sens : content, heureux.",
+    "Des contraires ont un sens opposé : grand, petit.",
+    "Une famille de mots a le même radical : terre, terrain, enterrer.",
+    "Un préfixe se met devant : faire, refaire, défaire."
+   ],
+   "example": {
+    "question": "Trouve un mot de la famille de « dent ».",
+    "steps": [
+     "Je garde le radical dent-."
+    ],
+    "answer": "dentiste"
+   },
+   "hint": "Cherche le sens, ou la partie du mot qui ne change pas.",
+   "questions": [
+    {
+     "q": "Un synonyme de « content » est…",
+     "choices": [
+      "triste",
+      "joyeux",
+      "fâché"
+     ],
+     "answer": 1,
+     "because": "joyeux a presque le même sens."
+    },
+    {
+     "q": "Le contraire de « courageux » est…",
+     "choices": [
+      "peureux",
+      "brave",
+      "fort"
+     ],
+     "answer": 0,
+     "because": "Quelqu’un de peureux n’est pas courageux."
+    },
+    {
+     "q": "Quel mot est de la famille de « jardin » ?",
+     "choices": [
+      "maison",
+      "fleur",
+      "jardinier"
+     ],
+     "answer": 2,
+     "because": "jardin est dans jardinier."
+    },
+    {
+     "q": "« refaire » veut dire…",
+     "choices": [
+      "ne pas faire",
+      "faire encore",
+      "bien faire"
+     ],
+     "answer": 1,
+     "because": "re- veut dire encore."
+    },
+    {
+     "q": "Le contraire de « possible » est…",
+     "choices": [
+      "impossible",
+      "repossible",
+      "possiblement"
+     ],
+     "answer": 0,
+     "because": "im- donne le contraire."
+    }
+   ]
+  },
+  {
+   "id": "redaction",
+   "subject": "francais",
+   "title": "Écrire un récit, une lettre",
+   "goal": "Organiser un texte.",
+   "steps": [
+    "Un récit a un début, un problème et une fin.",
+    "Une lettre a un lieu, une date, une formule de début et une signature.",
+    "J’écris un brouillon, puis je relis.",
+    "À toi : écris cinq phrases sur ton héros, sur une feuille."
+   ],
+   "example": {
+    "question": "Par quoi commence une lettre à un ami ?",
+    "steps": [
+     "Je m’adresse à lui poliment."
+    ],
+    "answer": "Cher Paul,"
+   },
+   "hint": "Pense à l’ordre : début, milieu, fin.",
+   "questions": [
+    {
+     "q": "Dans un récit, qu’est-ce qui vient en premier ?",
+     "choices": [
+      "la fin heureuse",
+      "la solution",
+      "la situation de départ"
+     ],
+     "answer": 2,
+     "because": "On présente d’abord les personnages et le lieu."
+    },
+    {
+     "q": "Où met-on son nom dans une lettre ?",
+     "choices": [
+      "au milieu",
+      "à la fin",
+      "sur le timbre"
+     ],
+     "answer": 1,
+     "because": "La signature est à la fin."
+    },
+    {
+     "q": "À quoi sert un brouillon ?",
+     "choices": [
+      "à préparer et corriger",
+      "à dessiner",
+      "à décorer"
+     ],
+     "answer": 0,
+     "because": "On peut changer et corriger."
+    },
+    {
+     "q": "Quel mot annonce la suite d’une histoire ?",
+     "choices": [
+      "bleu",
+      "chaise",
+      "ensuite"
+     ],
+     "answer": 2,
+     "because": "ensuite relie les événements."
+    },
+    {
+     "q": "Comment finir une lettre à sa grand-mère ?",
+     "choices": [
+      "Il était une fois.",
+      "Je t’embrasse.",
+      "Pourquoi ?"
+     ],
+     "answer": 1,
+     "because": "C’est une formule de fin."
+    }
+   ]
+  },
+  {
+   "id": "million",
+   "subject": "maths",
+   "title": "Les nombres jusqu’au million",
+   "goal": "Lire, écrire et décomposer.",
+   "steps": [
+    "On groupe les chiffres par trois : 245 300.",
+    "À gauche de l’espace, ce sont les milliers.",
+    "1 000 × 1 000 = 1 000 000 : un million.",
+    "Dans 245 300, le chiffre 4 vaut 40 000."
+   ],
+   "example": {
+    "question": "Écris en chiffres : trente-deux mille cinq cents.",
+    "steps": [
+     "32 mille : 32",
+     "cinq cents : 500"
+    ],
+    "answer": "32 500"
+   },
+   "hint": "Sépare les milliers et les unités.",
+   "questions": [
+    {
+     "q": "Écris en chiffres : quatre mille vingt.",
+     "choices": [
+      "4 020",
+      "4 200",
+      "420"
+     ],
+     "answer": 0,
+     "because": "4 mille et 20."
+    },
+    {
+     "q": "Combien vaut le 7 dans 72 150 ?",
+     "choices": [
+      "7 000",
+      "700",
+      "70 000"
+     ],
+     "answer": 2,
+     "because": "7 dizaines de mille."
+    },
+    {
+     "q": "200 000 + 5 000 + 30 = ?",
+     "choices": [
+      "250 030",
+      "205 030",
+      "205 300"
+     ],
+     "answer": 1,
+     "because": "205 mille et 30."
+    },
+    {
+     "q": "Quel nombre vient juste après 99 999 ?",
+     "choices": [
+      "100 000",
+      "99 910",
+      "1 000 000"
+     ],
+     "answer": 0,
+     "because": "99 999 + 1."
+    },
+    {
+     "q": "Combien de milliers dans un million ?",
+     "choices": [
+      "100",
+      "10",
+      "1 000"
+     ],
+     "answer": 2,
+     "because": "1 000 × 1 000 = 1 000 000."
+    }
+   ]
+  },
+  {
+   "id": "comparer-arrondir",
+   "subject": "maths",
+   "title": "Comparer et arrondir",
+   "goal": "Ranger des grands nombres et les arrondir.",
+   "steps": [
+    "Le nombre qui a le plus de chiffres est le plus grand.",
+    "Même nombre de chiffres : je compare à partir de la gauche.",
+    "< veut dire plus petit, > veut dire plus grand.",
+    "Arrondir au millier : je regarde le chiffre des centaines."
+   ],
+   "example": {
+    "question": "Arrondis 4 720 au millier.",
+    "steps": [
+     "Le chiffre des centaines est 7.",
+     "7 est 5 ou plus : je monte."
+    ],
+    "answer": "5 000"
+   },
+   "hint": "Compare d’abord le nombre de chiffres.",
+   "questions": [
+    {
+     "q": "Quel est le plus grand ?",
+     "choices": [
+      "84 090",
+      "84 900",
+      "48 900"
+     ],
+     "answer": 1,
+     "because": "84 900 a 9 centaines."
+    },
+    {
+     "q": "Complète : 12 450 … 12 540",
+     "choices": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": 0,
+     "because": "4 centaines, c’est moins que 5 centaines."
+    },
+    {
+     "q": "Arrondis 6 380 au millier.",
+     "choices": [
+      "7 000",
+      "6 400",
+      "6 000"
+     ],
+     "answer": 2,
+     "because": "3 centaines : on descend."
+    },
+    {
+     "q": "Quel est le plus petit ?",
+     "choices": [
+      "30 900",
+      "30 099",
+      "39 000"
+     ],
+     "answer": 1,
+     "because": "30 099 est le plus petit."
+    },
+    {
+     "q": "Arrondis 278 à la dizaine.",
+     "choices": [
+      "280",
+      "270",
+      "300"
+     ],
+     "answer": 0,
+     "because": "8 unités : on monte."
+    }
+   ]
+  },
+  {
+   "id": "addition-soustraction",
+   "subject": "maths",
+   "title": "Additionner et soustraire",
+   "goal": "Poser des opérations avec de grands nombres.",
+   "steps": [
+    "J’aligne les unités sous les unités.",
+    "Je commence par la droite.",
+    "Je n’oublie pas les retenues.",
+    "Je vérifie avec un ordre de grandeur."
+   ],
+   "example": {
+    "question": "4 560 + 2 780 = ?",
+    "steps": [
+     "4 560 + 2 000 = 6 560",
+     "6 560 + 780 = 7 340"
+    ],
+    "answer": "7 340"
+   },
+   "hint": "Aligne bien les chiffres.",
+   "questions": [
+    {
+     "q": "3 450 + 1 275 = ?",
+     "choices": [
+      "4 625",
+      "4 775",
+      "4 725"
+     ],
+     "answer": 2,
+     "because": "3 450 + 1 000 + 275."
+    },
+    {
+     "q": "8 000 − 2 350 = ?",
+     "choices": [
+      "6 650",
+      "5 650",
+      "5 750"
+     ],
+     "answer": 1,
+     "because": "8 000 − 2 000 − 350."
+    },
+    {
+     "q": "12 600 + 7 400 = ?",
+     "choices": [
+      "20 000",
+      "19 000",
+      "20 100"
+     ],
+     "answer": 0,
+     "because": "600 + 400 = 1 000."
+    },
+    {
+     "q": "Noki a couru 1 500 m puis 2 700 m. En tout ?",
+     "choices": [
+      "3 200 m",
+      "4 100 m",
+      "4 200 m"
+     ],
+     "answer": 2,
+     "because": "1 500 + 2 700."
+    },
+    {
+     "q": "5 003 − 7 = ?",
+     "choices": [
+      "4 006",
+      "4 996",
+      "5 096"
+     ],
+     "answer": 1,
+     "because": "5 003 − 3 − 4."
+    }
+   ]
+  },
+  {
+   "id": "multiplication",
+   "subject": "maths",
+   "title": "Multiplier",
+   "goal": "Multiplier par un nombre à deux chiffres.",
+   "steps": [
+    "23 × 14, c’est 23 × 10 et 23 × 4.",
+    "23 × 10 = 230. 23 × 4 = 92.",
+    "230 + 92 = 322.",
+    "Multiplier par 10, 100 : on ajoute un ou deux zéros à un entier."
+   ],
+   "example": {
+    "question": "15 × 12 = ?",
+    "steps": [
+     "15 × 10 = 150",
+     "15 × 2 = 30"
+    ],
+    "answer": "180"
+   },
+   "hint": "Coupe le deuxième nombre en dizaines et unités.",
+   "questions": [
+    {
+     "q": "24 × 10 = ?",
+     "choices": [
+      "240",
+      "2 400",
+      "34"
+     ],
+     "answer": 0,
+     "because": "On ajoute un zéro."
+    },
+    {
+     "q": "36 × 100 = ?",
+     "choices": [
+      "360",
+      "136",
+      "3 600"
+     ],
+     "answer": 2,
+     "because": "On ajoute deux zéros."
+    },
+    {
+     "q": "25 × 12 = ?",
+     "choices": [
+      "250",
+      "300",
+      "275"
+     ],
+     "answer": 1,
+     "because": "25 × 10 + 25 × 2."
+    },
+    {
+     "q": "31 × 21 = ?",
+     "choices": [
+      "651",
+      "631",
+      "621"
+     ],
+     "answer": 0,
+     "because": "31 × 20 + 31."
+    },
+    {
+     "q": "Un sac de riz coûte 750 F. Quatre sacs coûtent…",
+     "choices": [
+      "2 800 F",
+      "754 F",
+      "3 000 F"
+     ],
+     "answer": 2,
+     "because": "750 × 4."
+    }
+   ]
+  },
+  {
+   "id": "division",
+   "subject": "maths",
+   "title": "Diviser",
+   "goal": "Partager et trouver le reste.",
+   "steps": [
+    "Diviser, c’est partager en parts égales.",
+    "17 ÷ 5 : 5 × 3 = 15, il reste 2.",
+    "Le reste est toujours plus petit que le diviseur.",
+    "Je vérifie : 5 × 3 + 2 = 17."
+   ],
+   "example": {
+    "question": "Partage 47 billes entre 6 enfants.",
+    "steps": [
+     "6 × 7 = 42",
+     "47 − 42 = 5"
+    ],
+    "answer": "7 chacun, reste 5"
+   },
+   "hint": "Cherche dans la table du diviseur.",
+   "questions": [
+    {
+     "q": "56 ÷ 8 = ?",
+     "choices": [
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 1,
+     "because": "8 × 7 = 56."
+    },
+    {
+     "q": "Quel est le reste de 29 ÷ 4 ?",
+     "choices": [
+      "1",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "because": "4 × 7 = 28, reste 1."
+    },
+    {
+     "q": "96 ÷ 3 = ?",
+     "choices": [
+      "33",
+      "23",
+      "32"
+     ],
+     "answer": 2,
+     "because": "90 ÷ 3 = 30 et 6 ÷ 3 = 2."
+    },
+    {
+     "q": "On range 50 œufs par 6. Combien de boîtes pleines ?",
+     "choices": [
+      "9",
+      "8",
+      "6"
+     ],
+     "answer": 1,
+     "because": "6 × 8 = 48."
+    },
+    {
+     "q": "450 ÷ 10 = ?",
+     "choices": [
+      "45",
+      "4 500",
+      "40"
+     ],
+     "answer": 0,
+     "because": "45 × 10 = 450."
+    }
+   ]
+  },
+  {
+   "id": "multiples",
+   "subject": "maths",
+   "title": "Multiples et diviseurs",
+   "goal": "Utiliser les critères de divisibilité.",
+   "steps": [
+    "Les multiples de 5 : 5, 10, 15, 20…",
+    "Divisible par 2 : le nombre finit par 0, 2, 4, 6 ou 8.",
+    "Divisible par 5 : il finit par 0 ou 5. Par 10 : il finit par 0.",
+    "Divisible par 3 : la somme des chiffres est dans la table de 3."
+   ],
+   "example": {
+    "question": "132 est-il divisible par 3 ?",
+    "steps": [
+     "1 + 3 + 2 = 6",
+     "6 est dans la table de 3."
+    ],
+    "answer": "oui"
+   },
+   "hint": "Regarde le dernier chiffre, ou fais la somme des chiffres.",
+   "questions": [
+    {
+     "q": "Quel nombre est un multiple de 7 ?",
+     "choices": [
+      "40",
+      "45",
+      "42"
+     ],
+     "answer": 2,
+     "because": "7 × 6 = 42."
+    },
+    {
+     "q": "Quel nombre est divisible par 5 ?",
+     "choices": [
+      "253",
+      "235",
+      "552"
+     ],
+     "answer": 1,
+     "because": "Il finit par 5."
+    },
+    {
+     "q": "Quel nombre est divisible par 2 ?",
+     "choices": [
+      "118",
+      "117",
+      "811"
+     ],
+     "answer": 0,
+     "because": "Il finit par 8."
+    },
+    {
+     "q": "Quel nombre est divisible par 3 ?",
+     "choices": [
+      "124",
+      "125",
+      "123"
+     ],
+     "answer": 2,
+     "because": "1 + 2 + 3 = 6."
+    },
+    {
+     "q": "Quel nombre est un diviseur de 12 ?",
+     "choices": [
+      "5",
+      "4",
+      "8"
+     ],
+     "answer": 1,
+     "because": "4 × 3 = 12."
+    }
+   ]
+  },
+  {
+   "id": "fractions-cm1",
+   "subject": "maths",
+   "title": "Les fractions",
+   "goal": "Lire et comparer des fractions.",
+   "steps": [
+    "Dans 3/4, 4 dit en combien de parts égales on coupe.",
+    "3 dit combien de parts on prend.",
+    "Même nombre en bas : le plus grand en haut gagne. 3/5 > 2/5.",
+    "4/4 = 1. Et 5/4, c’est plus que 1."
+   ],
+   "example": {
+    "question": "Quel est le quart de 20 ?",
+    "steps": [
+     "Un quart : je partage en 4.",
+     "20 ÷ 4 = 5"
+    ],
+    "answer": "5"
+   },
+   "hint": "Le nombre du bas dit combien de parts.",
+   "questions": [
+    {
+     "q": "Un pain coupé en 8 parts. Tu en manges 3. Tu as mangé…",
+     "choices": [
+      "3/8",
+      "8/3",
+      "3/5"
+     ],
+     "answer": 0,
+     "because": "3 parts sur 8."
+    },
+    {
+     "q": "Quelle fraction est la plus grande ?",
+     "choices": [
+      "3/7",
+      "2/7",
+      "5/7"
+     ],
+     "answer": 2,
+     "because": "Même bas : je compare 5, 3 et 2."
+    },
+    {
+     "q": "Quelle fraction vaut 1 ?",
+     "choices": [
+      "1/6",
+      "6/6",
+      "6/1"
+     ],
+     "answer": 1,
+     "because": "6 parts sur 6 : tout."
+    },
+    {
+     "q": "La moitié de 90 est…",
+     "choices": [
+      "45",
+      "40",
+      "50"
+     ],
+     "answer": 0,
+     "because": "90 ÷ 2."
+    },
+    {
+     "q": "Quelle fraction est égale à 1/2 ?",
+     "choices": [
+      "1/4",
+      "2/3",
+      "2/4"
+     ],
+     "answer": 2,
+     "because": "2 parts sur 4, c’est la moitié."
+    }
+   ]
+  },
+  {
+   "id": "decimaux",
+   "subject": "maths",
+   "title": "Les nombres décimaux",
+   "goal": "Lire et comparer des nombres à virgule.",
+   "steps": [
+    "1/10 s’écrit 0,1. 1/100 s’écrit 0,01.",
+    "Dans 3,45 : 3 unités, 4 dixièmes, 5 centièmes.",
+    "2,5 = 2,50 : un zéro à la fin ne change rien.",
+    "Je compare d’abord les unités, puis les dixièmes."
+   ],
+   "example": {
+    "question": "Quel est le plus grand : 1,7 ou 1,45 ?",
+    "steps": [
+     "Même unité : 1.",
+     "7 dixièmes, c’est plus que 4 dixièmes."
+    ],
+    "answer": "1,7"
+   },
+   "hint": "Compare les dixièmes en premier.",
+   "questions": [
+    {
+     "q": "7/10 s’écrit…",
+     "choices": [
+      "7,10",
+      "0,7",
+      "0,07"
+     ],
+     "answer": 1,
+     "because": "7 dixièmes."
+    },
+    {
+     "q": "Dans 5,38, le chiffre des dixièmes est…",
+     "choices": [
+      "3",
+      "8",
+      "5"
+     ],
+     "answer": 0,
+     "because": "Juste après la virgule."
+    },
+    {
+     "q": "Quel est le plus grand ?",
+     "choices": [
+      "4,06",
+      "4,56",
+      "4,6"
+     ],
+     "answer": 2,
+     "because": "6 dixièmes."
+    },
+    {
+     "q": "1,5 + 2,5 = ?",
+     "choices": [
+      "3,10",
+      "4",
+      "3,5"
+     ],
+     "answer": 1,
+     "because": "1 + 2 + 0,5 + 0,5."
+    },
+    {
+     "q": "Entre 2 et 3, on trouve…",
+     "choices": [
+      "2,4",
+      "3,2",
+      "1,9"
+     ],
+     "answer": 0,
+     "because": "2,4 est plus grand que 2 et plus petit que 3."
+    }
+   ]
+  },
+  {
+   "id": "calcul-mental",
+   "subject": "maths",
+   "title": "Calculer vite dans sa tête",
+   "goal": "Utiliser des astuces.",
+   "steps": [
+    "+ 9 : j’ajoute 10 et j’enlève 1.",
+    "× 5 : je fais × 10, puis la moitié.",
+    "× 4 : je double deux fois.",
+    "Je cherche des nombres amis : 25 + 75 = 100."
+   ],
+   "example": {
+    "question": "18 × 5 = ?",
+    "steps": [
+     "18 × 10 = 180",
+     "la moitié : 90"
+    ],
+    "answer": "90"
+   },
+   "hint": "Passe par 10 ou par 100.",
+   "questions": [
+    {
+     "q": "47 + 9 = ?",
+     "choices": [
+      "57",
+      "46",
+      "56"
+     ],
+     "answer": 2,
+     "because": "47 + 10 − 1."
+    },
+    {
+     "q": "14 × 5 = ?",
+     "choices": [
+      "60",
+      "70",
+      "75"
+     ],
+     "answer": 1,
+     "because": "140 ÷ 2."
+    },
+    {
+     "q": "15 × 4 = ?",
+     "choices": [
+      "60",
+      "45",
+      "50"
+     ],
+     "answer": 0,
+     "because": "15, 30, 60."
+    },
+    {
+     "q": "25 + 38 + 75 = ?",
+     "choices": [
+      "128",
+      "148",
+      "138"
+     ],
+     "answer": 2,
+     "because": "25 + 75 = 100."
+    },
+    {
+     "q": "200 − 99 = ?",
+     "choices": [
+      "111",
+      "101",
+      "99"
+     ],
+     "answer": 1,
+     "because": "200 − 100 + 1."
+    }
+   ]
+  },
+  {
+   "id": "droites-angles",
+   "subject": "maths",
+   "title": "Droites et angles",
+   "goal": "Reconnaître les droites et les angles.",
+   "steps": [
+    "Deux droites perpendiculaires se coupent en faisant un angle droit.",
+    "Deux droites parallèles ne se coupent jamais.",
+    "Un angle aigu est plus petit que l’angle droit.",
+    "Un angle obtus est plus grand que l’angle droit."
+   ],
+   "example": {
+    "question": "Le coin d’un cahier fait quel angle ?",
+    "steps": [
+     "Je pose l’équerre : ça colle."
+    ],
+    "answer": "un angle droit"
+   },
+   "hint": "Pense au coin d’une équerre.",
+   "questions": [
+    {
+     "q": "Les rails du train sont…",
+     "choices": [
+      "parallèles",
+      "perpendiculaires",
+      "courbes"
+     ],
+     "answer": 0,
+     "because": "Ils ne se coupent jamais."
+    },
+    {
+     "q": "Un angle plus petit que l’angle droit est…",
+     "choices": [
+      "obtus",
+      "plat",
+      "aigu"
+     ],
+     "answer": 2,
+     "because": "aigu : plus petit."
+    },
+    {
+     "q": "Un angle plus grand que l’angle droit est…",
+     "choices": [
+      "aigu",
+      "obtus",
+      "nul"
+     ],
+     "answer": 1,
+     "because": "obtus : plus grand."
+    },
+    {
+     "q": "Quel outil vérifie un angle droit ?",
+     "choices": [
+      "l’équerre",
+      "le compas",
+      "la gomme"
+     ],
+     "answer": 0,
+     "because": "L’équerre a un angle droit."
+    },
+    {
+     "q": "Le mur et le sol sont en général…",
+     "choices": [
+      "parallèles",
+      "ronds",
+      "perpendiculaires"
+     ],
+     "answer": 2,
+     "because": "Ils font un angle droit."
+    }
+   ]
+  },
+  {
+   "id": "polygones",
+   "subject": "maths",
+   "title": "Triangles et quadrilatères",
+   "goal": "Nommer les figures.",
+   "steps": [
+    "Un polygone a des côtés droits.",
+    "Triangle : 3 côtés. Équilatéral : 3 côtés égaux. Isocèle : 2 côtés égaux.",
+    "Carré : 4 côtés égaux et 4 angles droits.",
+    "Rectangle : 4 angles droits. Losange : 4 côtés égaux."
+   ],
+   "example": {
+    "question": "Quelle figure a 4 angles droits et 4 côtés égaux ?",
+    "steps": [
+     "4 angles droits : carré ou rectangle.",
+     "4 côtés égaux : carré."
+    ],
+    "answer": "le carré"
+   },
+   "hint": "Compte les côtés, puis regarde les angles.",
+   "questions": [
+    {
+     "q": "Combien de côtés a un triangle ?",
+     "choices": [
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 1,
+     "because": "tri veut dire trois."
+    },
+    {
+     "q": "Un triangle avec 3 côtés égaux est…",
+     "choices": [
+      "équilatéral",
+      "rectangle",
+      "quelconque"
+     ],
+     "answer": 0,
+     "because": "équi : égal."
+    },
+    {
+     "q": "Un quadrilatère a…",
+     "choices": [
+      "3 côtés",
+      "6 côtés",
+      "4 côtés"
+     ],
+     "answer": 2,
+     "because": "quadri : quatre."
+    },
+    {
+     "q": "Un losange a…",
+     "choices": [
+      "3 côtés égaux",
+      "4 côtés égaux",
+      "aucun côté égal"
+     ],
+     "answer": 1,
+     "because": "Ses quatre côtés sont égaux."
+    },
+    {
+     "q": "Quelle figure n’est pas un polygone ?",
+     "choices": [
+      "le cercle",
+      "le carré",
+      "le triangle"
+     ],
+     "answer": 0,
+     "because": "Le cercle n’a pas de côté droit."
+    }
+   ]
+  },
+  {
+   "id": "cercle",
+   "subject": "maths",
+   "title": "Le cercle",
+   "goal": "Utiliser centre, rayon et diamètre.",
+   "steps": [
+    "Le centre est au milieu du cercle.",
+    "Le rayon va du centre au cercle.",
+    "Le diamètre traverse le cercle en passant par le centre.",
+    "Diamètre = 2 × rayon."
+   ],
+   "example": {
+    "question": "Le rayon mesure 6 cm. Et le diamètre ?",
+    "steps": [
+     "2 × 6"
+    ],
+    "answer": "12 cm"
+   },
+   "hint": "Le diamètre, c’est deux rayons.",
+   "questions": [
+    {
+     "q": "Rayon : 4 cm. Diamètre ?",
+     "choices": [
+      "2 cm",
+      "6 cm",
+      "8 cm"
+     ],
+     "answer": 2,
+     "because": "2 × 4."
+    },
+    {
+     "q": "Diamètre : 20 cm. Rayon ?",
+     "choices": [
+      "40 cm",
+      "10 cm",
+      "5 cm"
+     ],
+     "answer": 1,
+     "because": "20 ÷ 2."
+    },
+    {
+     "q": "Quel outil trace un cercle ?",
+     "choices": [
+      "le compas",
+      "l’équerre",
+      "la règle"
+     ],
+     "answer": 0,
+     "because": "Le compas garde le même écart."
+    },
+    {
+     "q": "Le segment qui va du centre au cercle est…",
+     "choices": [
+      "le diamètre",
+      "le côté",
+      "le rayon"
+     ],
+     "answer": 2,
+     "because": "Du centre au bord : rayon."
+    },
+    {
+     "q": "Une roue a un rayon de 30 cm. Son diamètre est de…",
+     "choices": [
+      "15 cm",
+      "60 cm",
+      "33 cm"
+     ],
+     "answer": 1,
+     "because": "2 × 30."
+    }
+   ]
+  },
+  {
+   "id": "perimetre",
+   "subject": "maths",
+   "title": "Le périmètre",
+   "goal": "Calculer le tour d’une figure.",
+   "steps": [
+    "Le périmètre est la longueur du tour.",
+    "Rectangle : (longueur + largeur) × 2.",
+    "Carré : côté × 4.",
+    "Tour du cercle : environ diamètre × 3,14."
+   ],
+   "example": {
+    "question": "Un terrain mesure 20 m sur 10 m. Son périmètre ?",
+    "steps": [
+     "20 + 10 = 30",
+     "30 × 2 = 60"
+    ],
+    "answer": "60 m"
+   },
+   "hint": "Imagine que tu marches tout autour.",
+   "questions": [
+    {
+     "q": "Carré de côté 5 cm. Périmètre ?",
+     "choices": [
+      "20 cm",
+      "25 cm",
+      "10 cm"
+     ],
+     "answer": 0,
+     "because": "5 × 4."
+    },
+    {
+     "q": "Rectangle 8 cm sur 3 cm. Périmètre ?",
+     "choices": [
+      "24 cm",
+      "11 cm",
+      "22 cm"
+     ],
+     "answer": 2,
+     "because": "(8 + 3) × 2."
+    },
+    {
+     "q": "Triangle de côtés 4, 5 et 6 cm. Périmètre ?",
+     "choices": [
+      "120 cm",
+      "15 cm",
+      "9 cm"
+     ],
+     "answer": 1,
+     "because": "4 + 5 + 6."
+    },
+    {
+     "q": "Un cercle a un diamètre de 10 cm. Son tour fait environ…",
+     "choices": [
+      "31,4 cm",
+      "20 cm",
+      "100 cm"
+     ],
+     "answer": 0,
+     "because": "10 × 3,14."
+    },
+    {
+     "q": "Un carré a un périmètre de 36 m. Son côté ?",
+     "choices": [
+      "6 m",
+      "32 m",
+      "9 m"
+     ],
+     "answer": 2,
+     "because": "36 ÷ 4."
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "subject": "maths",
+   "title": "L’aire",
+   "goal": "Calculer la surface.",
+   "steps": [
+    "L’aire mesure l’intérieur de la figure.",
+    "Rectangle : longueur × largeur.",
+    "Carré : côté × côté.",
+    "Triangle : base × hauteur, puis la moitié. L’unité : cm² ou m²."
+   ],
+   "example": {
+    "question": "Un rectangle mesure 7 cm sur 4 cm. Son aire ?",
+    "steps": [
+     "7 × 4 = 28"
+    ],
+    "answer": "28 cm²"
+   },
+   "hint": "Combien de petits carreaux dedans ?",
+   "questions": [
+    {
+     "q": "Rectangle 6 cm sur 5 cm. Aire ?",
+     "choices": [
+      "22 cm²",
+      "30 cm²",
+      "11 cm²"
+     ],
+     "answer": 1,
+     "because": "6 × 5."
+    },
+    {
+     "q": "Carré de côté 8 m. Aire ?",
+     "choices": [
+      "64 m²",
+      "32 m²",
+      "16 m²"
+     ],
+     "answer": 0,
+     "because": "8 × 8."
+    },
+    {
+     "q": "Triangle : base 10 cm, hauteur 4 cm. Aire ?",
+     "choices": [
+      "40 cm²",
+      "14 cm²",
+      "20 cm²"
+     ],
+     "answer": 2,
+     "because": "10 × 4 ÷ 2."
+    },
+    {
+     "q": "Quelle unité mesure une aire ?",
+     "choices": [
+      "le m",
+      "le m²",
+      "le kg"
+     ],
+     "answer": 1,
+     "because": "m² : mètre carré."
+    },
+    {
+     "q": "Un champ de 50 m sur 20 m a une aire de…",
+     "choices": [
+      "1 000 m²",
+      "140 m²",
+      "70 m²"
+     ],
+     "answer": 0,
+     "because": "50 × 20."
+    }
+   ]
+  },
+  {
+   "id": "mesures-cm1",
+   "subject": "maths",
+   "title": "Longueurs, masses, capacités",
+   "goal": "Convertir des mesures.",
+   "steps": [
+    "1 km = 1 000 m. 1 m = 100 cm.",
+    "1 kg = 1 000 g. 1 tonne = 1 000 kg.",
+    "1 L = 100 cL.",
+    "Vers une unité plus petite, le nombre devient plus grand."
+   ],
+   "example": {
+    "question": "3 km = … m",
+    "steps": [
+     "1 km = 1 000 m",
+     "3 × 1 000"
+    ],
+    "answer": "3 000 m"
+   },
+   "hint": "Combien de petites unités dans une grande ?",
+   "questions": [
+    {
+     "q": "2 m = ?",
+     "choices": [
+      "20 cm",
+      "2 000 cm",
+      "200 cm"
+     ],
+     "answer": 2,
+     "because": "2 × 100."
+    },
+    {
+     "q": "5 kg = ?",
+     "choices": [
+      "500 g",
+      "5 000 g",
+      "50 g"
+     ],
+     "answer": 1,
+     "because": "5 × 1 000."
+    },
+    {
+     "q": "1 L et demi = ?",
+     "choices": [
+      "150 cL",
+      "105 cL",
+      "15 cL"
+     ],
+     "answer": 0,
+     "because": "100 + 50."
+    },
+    {
+     "q": "4 500 m = ?",
+     "choices": [
+      "45 km",
+      "450 km",
+      "4,5 km"
+     ],
+     "answer": 2,
+     "because": "4 500 ÷ 1 000."
+    },
+    {
+     "q": "Un camion pèse 3 tonnes, c’est-à-dire…",
+     "choices": [
+      "300 kg",
+      "3 000 kg",
+      "30 kg"
+     ],
+     "answer": 1,
+     "because": "3 × 1 000."
+    }
+   ]
+  },
+  {
+   "id": "monnaie",
+   "subject": "maths",
+   "title": "Payer et rendre la monnaie",
+   "goal": "Calculer avec des francs CFA.",
+   "steps": [
+    "Je calcule d’abord le prix total.",
+    "Monnaie rendue = argent donné − prix.",
+    "Je peux compter en avançant, du prix jusqu’à l’argent donné.",
+    "Je vérifie : prix + monnaie = argent donné."
+   ],
+   "example": {
+    "question": "Un cahier coûte 350 F. Je donne 500 F. On me rend ?",
+    "steps": [
+     "500 − 350"
+    ],
+    "answer": "150 F"
+   },
+   "hint": "Commence par le prix total.",
+   "questions": [
+    {
+     "q": "Tu paies 1 700 F avec 2 000 F. On te rend…",
+     "choices": [
+      "300 F",
+      "700 F",
+      "400 F"
+     ],
+     "answer": 0,
+     "because": "2 000 − 1 700."
+    },
+    {
+     "q": "3 pains à 150 F coûtent…",
+     "choices": [
+      "350 F",
+      "153 F",
+      "450 F"
+     ],
+     "answer": 2,
+     "because": "150 × 3."
+    },
+    {
+     "q": "Un stylo à 100 F et un cahier à 400 F. Total ?",
+     "choices": [
+      "400 F",
+      "500 F",
+      "600 F"
+     ],
+     "answer": 1,
+     "because": "100 + 400."
+    },
+    {
+     "q": "Tu as 5 000 F. Tu dépenses 3 250 F. Il te reste…",
+     "choices": [
+      "1 750 F",
+      "2 750 F",
+      "1 850 F"
+     ],
+     "answer": 0,
+     "because": "5 000 − 3 250."
+    },
+    {
+     "q": "4 œufs coûtent 600 F. Un œuf coûte…",
+     "choices": [
+      "200 F",
+      "100 F",
+      "150 F"
+     ],
+     "answer": 2,
+     "because": "600 ÷ 4."
+    }
+   ]
+  },
+  {
+   "id": "durees",
+   "subject": "maths",
+   "title": "Les durées",
+   "goal": "Calculer du temps.",
+   "steps": [
+    "1 heure = 60 minutes. 1 minute = 60 secondes.",
+    "1 jour = 24 heures. 1 semaine = 7 jours.",
+    "Une année a 12 mois et 365 jours, ou 366.",
+    "Pour une durée, j’avance jusqu’à l’heure pile."
+   ],
+   "example": {
+    "question": "De 8 h 40 à 10 h 10, combien de temps ?",
+    "steps": [
+     "8 h 40 à 9 h : 20 min",
+     "9 h à 10 h 10 : 1 h 10"
+    ],
+    "answer": "1 h 30"
+   },
+   "hint": "Avance d’abord jusqu’à l’heure pile.",
+   "questions": [
+    {
+     "q": "2 heures = ?",
+     "choices": [
+      "200 minutes",
+      "120 minutes",
+      "60 minutes"
+     ],
+     "answer": 1,
+     "because": "2 × 60."
+    },
+    {
+     "q": "Le film commence à 15 h et dure 90 min. Il finit à…",
+     "choices": [
+      "16 h 30",
+      "15 h 90",
+      "17 h 30"
+     ],
+     "answer": 0,
+     "because": "90 min = 1 h 30."
+    },
+    {
+     "q": "3 semaines = ?",
+     "choices": [
+      "30 jours",
+      "24 jours",
+      "21 jours"
+     ],
+     "answer": 2,
+     "because": "3 × 7."
+    },
+    {
+     "q": "De 7 h 30 à 12 h, il y a…",
+     "choices": [
+      "5 h 30",
+      "4 h 30",
+      "4 h"
+     ],
+     "answer": 1,
+     "because": "7 h 30 à 8 h, puis 4 heures."
+    },
+    {
+     "q": "Combien de mois dans deux ans ?",
+     "choices": [
+      "24",
+      "20",
+      "12"
+     ],
+     "answer": 0,
+     "because": "2 × 12."
+    }
+   ]
+  },
+  {
+   "id": "tableaux",
+   "subject": "maths",
+   "title": "Lire un tableau",
+   "goal": "Trouver et comparer des données.",
+   "steps": [
+    "Je lis le titre et les noms des colonnes.",
+    "Je cherche la bonne ligne.",
+    "Je croise la ligne et la colonne.",
+    "Je peux additionner ou comparer."
+   ],
+   "example": {
+    "question": "Quel jour a-t-on vendu le plus ?",
+    "steps": [
+     "Je compare 12, 20, 15 et 9.",
+     "Le plus grand est 20."
+    ],
+    "answer": "mardi"
+   },
+   "hint": "Mets ton doigt sur la ligne.",
+   "passage": "Sacs de foufou vendus\nJour | Sacs\nlundi | 12\nmardi | 20\nmercredi | 15\njeudi | 9",
+   "questions": [
+    {
+     "q": "Combien de sacs mercredi ?",
+     "choices": [
+      "20",
+      "12",
+      "15"
+     ],
+     "answer": 2,
+     "because": "La ligne mercredi montre 15."
+    },
+    {
+     "q": "Quel jour a-t-on vendu le moins ?",
+     "choices": [
+      "lundi",
+      "jeudi",
+      "mercredi"
+     ],
+     "answer": 1,
+     "because": "9 est le plus petit."
+    },
+    {
+     "q": "Combien de sacs lundi et mardi ensemble ?",
+     "choices": [
+      "32",
+      "22",
+      "35"
+     ],
+     "answer": 0,
+     "because": "12 + 20."
+    },
+    {
+     "q": "Combien de sacs de plus mardi que jeudi ?",
+     "choices": [
+      "29",
+      "9",
+      "11"
+     ],
+     "answer": 2,
+     "because": "20 − 9."
+    },
+    {
+     "q": "Combien de sacs en tout ?",
+     "choices": [
+      "46",
+      "56",
+      "66"
+     ],
+     "answer": 1,
+     "because": "12 + 20 + 15 + 9."
+    }
+   ]
+  },
+  {
+   "id": "problemes",
+   "subject": "maths",
+   "title": "Résoudre un problème en étapes",
+   "goal": "Choisir les bonnes opérations.",
+   "steps": [
+    "Je lis deux fois.",
+    "Je cherche : qu’est-ce qu’on me demande ?",
+    "Je fais un petit dessin ou un tableau.",
+    "Je calcule une étape après l’autre et j’écris une phrase."
+   ],
+   "example": {
+    "question": "Nansi achète 3 rouleaux à 200 F et paie avec 1 000 F. Combien lui rend-on ?",
+    "steps": [
+     "3 × 200 = 600",
+     "1 000 − 600 = 400"
+    ],
+    "answer": "400 F"
+   },
+   "hint": "Qu’est-ce que je peux calculer en premier ?",
+   "questions": [
+    {
+     "q": "Noki court 4 tours de 250 m. Combien de kilomètres ?",
+     "choices": [
+      "1 km",
+      "10 km",
+      "4 km"
+     ],
+     "answer": 0,
+     "because": "4 × 250 = 1 000 m = 1 km."
+    },
+    {
+     "q": "Une classe de 48 élèves fait des équipes de 6. Combien d’équipes ?",
+     "choices": [
+      "6",
+      "42",
+      "8"
+     ],
+     "answer": 2,
+     "because": "48 ÷ 6."
+    },
+    {
+     "q": "Ngolo a 60 pierres. Il en donne 15, puis en trouve 10. Il en a…",
+     "choices": [
+      "35",
+      "55",
+      "85"
+     ],
+     "answer": 1,
+     "because": "60 − 15 + 10."
+    },
+    {
+     "q": "5 caisses de 24 bouteilles, et 10 sont cassées. Il reste…",
+     "choices": [
+      "110",
+      "120",
+      "130"
+     ],
+     "answer": 0,
+     "because": "5 × 24 = 120, puis − 10."
+    },
+    {
+     "q": "Un bus a 30 places. Pour 75 élèves, il faut…",
+     "choices": [
+      "2 bus",
+      "4 bus",
+      "3 bus"
+     ],
+     "answer": 2,
+     "because": "2 bus portent 60 élèves : il en faut un de plus."
+    }
+   ]
+  },
+  {
+   "id": "corps",
+   "subject": "sciences",
+   "title": "Les systèmes du corps",
+   "goal": "Savoir à quoi servent les organes.",
+   "steps": [
+    "Le squelette soutient le corps. Les muscles le font bouger.",
+    "Le cœur envoie le sang partout.",
+    "Les poumons prennent l’air.",
+    "L’estomac et les intestins digèrent. Le cerveau commande."
+   ],
+   "example": {
+    "question": "Quel organe envoie le sang ?",
+    "steps": [
+     "Il bat dans la poitrine."
+    ],
+    "answer": "le cœur"
+   },
+   "hint": "Pense à ce que tu sens quand tu cours.",
+   "questions": [
+    {
+     "q": "Quel organe commande tout le corps ?",
+     "choices": [
+      "le cœur",
+      "le cerveau",
+      "l’estomac"
+     ],
+     "answer": 1,
+     "because": "Le cerveau donne les ordres."
+    },
+    {
+     "q": "Qu’est-ce qui soutient le corps ?",
+     "choices": [
+      "le squelette",
+      "la peau",
+      "le sang"
+     ],
+     "answer": 0,
+     "because": "Les os forment le squelette."
+    },
+    {
+     "q": "Avec quoi respire-t-on ?",
+     "choices": [
+      "les reins",
+      "les muscles",
+      "les poumons"
+     ],
+     "answer": 2,
+     "because": "L’air entre dans les poumons."
+    },
+    {
+     "q": "Que fait le cœur quand tu cours ?",
+     "choices": [
+      "il s’arrête",
+      "il bat plus vite",
+      "il digère"
+     ],
+     "answer": 1,
+     "because": "Les muscles ont besoin de plus de sang."
+    },
+    {
+     "q": "Où les os se plient-ils ?",
+     "choices": [
+      "aux articulations",
+      "dans les poumons",
+      "dans le sang"
+     ],
+     "answer": 0,
+     "because": "Le genou et le coude sont des articulations."
+    }
+   ]
+  },
+  {
+   "id": "digestion",
+   "subject": "sciences",
+   "title": "Le trajet des aliments",
+   "goal": "Suivre un aliment dans le corps.",
+   "steps": [
+    "La bouche : les dents écrasent, la salive mouille.",
+    "L’œsophage descend vers l’estomac.",
+    "L’estomac transforme les aliments en bouillie.",
+    "L’intestin grêle fait passer les aliments utiles dans le sang."
+   ],
+   "example": {
+    "question": "Où va la nourriture après l’estomac ?",
+    "steps": [
+     "Bouche, œsophage, estomac…"
+    ],
+    "answer": "dans l’intestin grêle"
+   },
+   "hint": "Suis le chemin depuis la bouche.",
+   "questions": [
+    {
+     "q": "Où commence la digestion ?",
+     "choices": [
+      "dans l’estomac",
+      "dans l’intestin",
+      "dans la bouche"
+     ],
+     "answer": 2,
+     "because": "Les dents et la salive commencent le travail."
+    },
+    {
+     "q": "Le tuyau entre la bouche et l’estomac est…",
+     "choices": [
+      "la trachée",
+      "l’œsophage",
+      "la veine"
+     ],
+     "answer": 1,
+     "because": "La trachée, elle, conduit l’air."
+    },
+    {
+     "q": "Où les aliments utiles passent-ils dans le sang ?",
+     "choices": [
+      "dans l’intestin grêle",
+      "dans la bouche",
+      "dans les poumons"
+     ],
+     "answer": 0,
+     "because": "Ils traversent la paroi de l’intestin."
+    },
+    {
+     "q": "Pourquoi bien mâcher ?",
+     "choices": [
+      "pour respirer mieux",
+      "pour dormir",
+      "pour aider l’estomac"
+     ],
+     "answer": 2,
+     "because": "Les petits morceaux se digèrent mieux."
+    },
+    {
+     "q": "Que deviennent les restes inutiles ?",
+     "choices": [
+      "ils vont au cerveau",
+      "ils sortent du corps",
+      "ils deviennent des os"
+     ],
+     "answer": 1,
+     "because": "Ils sortent par les selles."
+    }
+   ]
+  },
+  {
+   "id": "respiration",
+   "subject": "sciences",
+   "title": "Le trajet de l’air",
+   "goal": "Comprendre la respiration.",
+   "steps": [
+    "L’air entre par le nez ou la bouche.",
+    "Il passe par la trachée, puis dans les deux poumons.",
+    "Les poumons donnent de l’oxygène au sang.",
+    "On rejette du gaz carbonique. À toi : respire lentement trois fois."
+   ],
+   "example": {
+    "question": "Quel gaz le corps prend-il dans l’air ?",
+    "steps": [
+     "Le sang en a besoin."
+    ],
+    "answer": "l’oxygène"
+   },
+   "hint": "Inspirer, c’est faire entrer. Expirer, c’est faire sortir.",
+   "questions": [
+    {
+     "q": "Faire entrer l’air, c’est…",
+     "choices": [
+      "inspirer",
+      "expirer",
+      "avaler"
+     ],
+     "answer": 0,
+     "because": "in- : vers l’intérieur."
+    },
+    {
+     "q": "Quel tuyau conduit l’air ?",
+     "choices": [
+      "l’œsophage",
+      "l’intestin",
+      "la trachée"
+     ],
+     "answer": 2,
+     "because": "La trachée va aux poumons."
+    },
+    {
+     "q": "Quel gaz rejette-t-on ?",
+     "choices": [
+      "l’oxygène",
+      "le gaz carbonique",
+      "l’hélium"
+     ],
+     "answer": 1,
+     "because": "On rejette plus de gaz carbonique."
+    },
+    {
+     "q": "Combien de poumons a-t-on ?",
+     "choices": [
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 0,
+     "because": "Un à droite, un à gauche."
+    },
+    {
+     "q": "Respirer lentement aide à…",
+     "choices": [
+      "courir plus vite",
+      "grandir",
+      "se calmer"
+     ],
+     "answer": 2,
+     "because": "Le cœur ralentit et le corps se détend."
+    }
+   ]
+  },
+  {
+   "id": "vertebres",
+   "subject": "sciences",
+   "title": "Vertébrés et invertébrés",
+   "goal": "Classer les animaux.",
+   "steps": [
+    "Un vertébré a une colonne vertébrale.",
+    "Cinq groupes : mammifères, oiseaux, reptiles, amphibiens, poissons.",
+    "Un invertébré n’a pas d’os : insectes, araignées, escargots.",
+    "Un insecte a 6 pattes. Une araignée en a 8."
+   ],
+   "example": {
+    "question": "Le gorille est-il un vertébré ?",
+    "steps": [
+     "Il a une colonne vertébrale.",
+     "La mère allaite son petit : mammifère."
+    ],
+    "answer": "oui, un mammifère"
+   },
+   "hint": "A-t-il des os ? Combien de pattes ?",
+   "questions": [
+    {
+     "q": "Quel animal est un invertébré ?",
+     "choices": [
+      "le serpent",
+      "le papillon",
+      "la grenouille"
+     ],
+     "answer": 1,
+     "because": "Le papillon est un insecte, sans os."
+    },
+    {
+     "q": "Le crocodile est…",
+     "choices": [
+      "un reptile",
+      "un poisson",
+      "un mammifère"
+     ],
+     "answer": 0,
+     "because": "Il a des écailles et pond des œufs."
+    },
+    {
+     "q": "Combien de pattes a une araignée ?",
+     "choices": [
+      "6",
+      "10",
+      "8"
+     ],
+     "answer": 2,
+     "because": "L’araignée n’est pas un insecte."
+    },
+    {
+     "q": "La chauve-souris allaite ses petits. C’est…",
+     "choices": [
+      "un oiseau",
+      "un mammifère",
+      "un insecte"
+     ],
+     "answer": 1,
+     "because": "Les mammifères allaitent."
+    },
+    {
+     "q": "Quel animal est un vertébré ?",
+     "choices": [
+      "le guépard",
+      "le crabe",
+      "le ver de terre"
+     ],
+     "answer": 0,
+     "because": "Le guépard a une colonne vertébrale."
+    }
+   ]
+  },
+  {
+   "id": "reproduction",
+   "subject": "sciences",
+   "title": "Comment naissent les êtres vivants",
+   "goal": "Comparer les naissances.",
+   "steps": [
+    "Les animaux ovipares pondent des œufs : la poule, la tortue.",
+    "Les animaux vivipares ont des petits qui grandissent dans le ventre de la mère : le singe.",
+    "Une plante peut naître d’une graine.",
+    "Certaines plantes poussent d’un morceau de tige : le manioc."
+   ],
+   "example": {
+    "question": "La tortue marine est-elle ovipare ?",
+    "steps": [
+     "Elle pond des œufs dans le sable."
+    ],
+    "answer": "oui"
+   },
+   "hint": "Œuf ou ventre de la mère ?",
+   "questions": [
+    {
+     "q": "Quel animal pond des œufs ?",
+     "choices": [
+      "la chèvre",
+      "le chien",
+      "la poule"
+     ],
+     "answer": 2,
+     "because": "La poule est ovipare."
+    },
+    {
+     "q": "Le singe est…",
+     "choices": [
+      "ovipare",
+      "vivipare",
+      "végétal"
+     ],
+     "answer": 1,
+     "because": "Son petit grandit dans le ventre de sa mère."
+    },
+    {
+     "q": "Comment plante-t-on souvent le manioc ?",
+     "choices": [
+      "avec un morceau de tige",
+      "avec une fleur",
+      "avec une feuille"
+     ],
+     "answer": 0,
+     "because": "C’est une bouture."
+    },
+    {
+     "q": "Que devient la fleur du manguier ?",
+     "choices": [
+      "une racine",
+      "une branche",
+      "un fruit"
+     ],
+     "answer": 2,
+     "because": "La fleur donne le fruit, qui porte la graine."
+    },
+    {
+     "q": "De quoi une graine a-t-elle d’abord besoin ?",
+     "choices": [
+      "de sel",
+      "d’eau",
+      "de bruit"
+     ],
+     "answer": 1,
+     "because": "L’eau réveille la graine."
+    }
+   ]
+  },
+  {
+   "id": "photosynthese",
+   "subject": "sciences",
+   "title": "Comment la plante se nourrit",
+   "goal": "Découvrir la photosynthèse.",
+   "steps": [
+    "La plante fabrique sa nourriture dans ses feuilles.",
+    "Il lui faut de la lumière, de l’eau et du gaz carbonique.",
+    "La couleur verte vient de la chlorophylle.",
+    "La plante rejette de l’oxygène à la lumière."
+   ],
+   "example": {
+    "question": "Que se passe-t-il sans lumière ?",
+    "steps": [
+     "La feuille ne peut plus fabriquer sa nourriture."
+    ],
+    "answer": "la plante s’affaiblit"
+   },
+   "hint": "Lumière, eau, air.",
+   "questions": [
+    {
+     "q": "Où la plante fabrique-t-elle sa nourriture ?",
+     "choices": [
+      "dans les feuilles",
+      "dans les racines",
+      "dans les fleurs"
+     ],
+     "answer": 0,
+     "because": "Les feuilles captent la lumière."
+    },
+    {
+     "q": "Par où entre l’eau ?",
+     "choices": [
+      "par les fruits",
+      "par les fleurs",
+      "par les racines"
+     ],
+     "answer": 2,
+     "because": "Les racines prennent l’eau du sol."
+    },
+    {
+     "q": "Quel gaz utile la plante rejette-t-elle à la lumière ?",
+     "choices": [
+      "la fumée",
+      "l’oxygène",
+      "la vapeur de sel"
+     ],
+     "answer": 1,
+     "because": "Nous en avons besoin pour respirer."
+    },
+    {
+     "q": "Qu’est-ce qui rend la feuille verte ?",
+     "choices": [
+      "la chlorophylle",
+      "la terre",
+      "la pluie"
+     ],
+     "answer": 0,
+     "because": "C’est un colorant de la plante."
+    },
+    {
+     "q": "Que faut-il à la plante ?",
+     "choices": [
+      "du bruit et du sable",
+      "du sucre et du sel",
+      "de la lumière et de l’eau"
+     ],
+     "answer": 2,
+     "because": "Et aussi l’air."
+    }
+   ]
+  },
+  {
+   "id": "matiere",
+   "subject": "sciences",
+   "title": "Solide, liquide, gaz",
+   "goal": "Reconnaître les états de la matière.",
+   "steps": [
+    "Un solide garde sa forme : une pierre.",
+    "Un liquide prend la forme du récipient : l’eau.",
+    "Un gaz remplit tout l’espace : l’air.",
+    "La glace fond à 0 °C. L’eau bout à 100 °C."
+   ],
+   "example": {
+    "question": "L’eau devient glace. Comment dit-on ?",
+    "steps": [
+     "Liquide vers solide."
+    ],
+    "answer": "la solidification"
+   },
+   "hint": "A-t-il sa propre forme ?",
+   "questions": [
+    {
+     "q": "L’huile est…",
+     "choices": [
+      "un solide",
+      "un liquide",
+      "un gaz"
+     ],
+     "answer": 1,
+     "because": "Elle coule et prend la forme de la bouteille."
+    },
+    {
+     "q": "La glace qui devient eau, c’est…",
+     "choices": [
+      "la fusion",
+      "l’évaporation",
+      "la solidification"
+     ],
+     "answer": 0,
+     "because": "Fusion : solide vers liquide."
+    },
+    {
+     "q": "À quelle température l’eau bout-elle ?",
+     "choices": [
+      "0 °C",
+      "50 °C",
+      "100 °C"
+     ],
+     "answer": 2,
+     "because": "Au niveau de la mer."
+    },
+    {
+     "q": "Le linge sèche parce que l’eau…",
+     "choices": [
+      "gèle",
+      "s’évapore",
+      "fond"
+     ],
+     "answer": 1,
+     "because": "L’eau devient vapeur."
+    },
+    {
+     "q": "Quel exemple est un gaz ?",
+     "choices": [
+      "l’air",
+      "le lait",
+      "le sable"
+     ],
+     "answer": 0,
+     "because": "L’air remplit tout l’espace."
+    }
+   ]
+  },
+  {
+   "id": "energie-cm1",
+   "subject": "sciences",
+   "title": "Les sources d’énergie",
+   "goal": "Classer les énergies.",
+   "steps": [
+    "L’énergie sert à éclairer, chauffer, bouger.",
+    "Renouvelable : soleil, vent, eau. Elle revient toujours.",
+    "Non renouvelable : pétrole, gaz, charbon. Elle s’épuise.",
+    "Au Congo, des barrages comme Imboulou donnent du courant avec l’eau."
+   ],
+   "example": {
+    "question": "Le pétrole est-il renouvelable ?",
+    "steps": [
+     "Il a fallu des millions d’années pour le former."
+    ],
+    "answer": "non"
+   },
+   "hint": "Est-ce que ça revient tous les jours ?",
+   "safety": "Ne touche jamais un fil, une prise ou un appareil électrique abîmé. Appelle un adulte.",
+   "questions": [
+    {
+     "q": "Quelle énergie est renouvelable ?",
+     "choices": [
+      "le pétrole",
+      "le charbon",
+      "le soleil"
+     ],
+     "answer": 2,
+     "because": "Le soleil revient chaque jour."
+    },
+    {
+     "q": "Un barrage utilise la force…",
+     "choices": [
+      "du vent",
+      "de l’eau",
+      "du feu"
+     ],
+     "answer": 1,
+     "because": "L’eau fait tourner des turbines."
+    },
+    {
+     "q": "Quelle énergie peut s’épuiser ?",
+     "choices": [
+      "le gaz",
+      "le vent",
+      "la lumière du soleil"
+     ],
+     "answer": 0,
+     "because": "Le gaz naturel est limité."
+    },
+    {
+     "q": "Un panneau solaire transforme la lumière en…",
+     "choices": [
+      "eau",
+      "pétrole",
+      "électricité"
+     ],
+     "answer": 2,
+     "because": "Il donne du courant."
+    },
+    {
+     "q": "Comment économiser l’énergie ?",
+     "choices": [
+      "laisser tout allumé",
+      "éteindre la lampe en sortant",
+      "ouvrir le frigo"
+     ],
+     "answer": 1,
+     "because": "Une lampe éteinte ne consomme rien."
+    }
+   ]
+  },
+  {
+   "id": "meteo",
+   "subject": "sciences",
+   "title": "La météo et ses instruments",
+   "goal": "Mesurer le temps qu’il fait.",
+   "steps": [
+    "Le thermomètre mesure la température.",
+    "Le pluviomètre mesure la pluie.",
+    "La girouette montre d’où vient le vent. L’anémomètre mesure sa vitesse.",
+    "Pendant un orage : rentre, et ne reste pas sous un arbre."
+   ],
+   "example": {
+    "question": "Quel instrument mesure la pluie ?",
+    "steps": [
+     "pluvio- vient de pluie."
+    ],
+    "answer": "le pluviomètre"
+   },
+   "hint": "Écoute le début du mot.",
+   "questions": [
+    {
+     "q": "Le thermomètre mesure…",
+     "choices": [
+      "la température",
+      "la pluie",
+      "le vent"
+     ],
+     "answer": 0,
+     "because": "En degrés Celsius."
+    },
+    {
+     "q": "Quel instrument montre la direction du vent ?",
+     "choices": [
+      "le thermomètre",
+      "la balance",
+      "la girouette"
+     ],
+     "answer": 2,
+     "because": "Elle tourne avec le vent."
+    },
+    {
+     "q": "De quoi sont faits les nuages ?",
+     "choices": [
+      "de fumée",
+      "de gouttelettes d’eau",
+      "de coton"
+     ],
+     "answer": 1,
+     "because": "Des gouttes très petites."
+    },
+    {
+     "q": "Que faire pendant un orage ?",
+     "choices": [
+      "se mettre dans une maison",
+      "aller sous un arbre",
+      "se baigner"
+     ],
+     "answer": 0,
+     "because": "La foudre tombe souvent sur ce qui est haut."
+    },
+    {
+     "q": "30 °C, il fait…",
+     "choices": [
+      "très froid",
+      "gelé",
+      "chaud"
+     ],
+     "answer": 2,
+     "because": "0 °C, c’est la glace."
+    }
+   ]
+  },
+  {
+   "id": "ecosysteme",
+   "subject": "sciences",
+   "title": "Protéger la nature",
+   "goal": "Comprendre un écosystème.",
+   "steps": [
+    "Un écosystème, ce sont des êtres vivants et leur lieu de vie.",
+    "La chaîne : l’herbe, l’antilope, la panthère.",
+    "Si un maillon disparaît, les autres souffrent.",
+    "Le parc d’Odzala protège des gorilles et des éléphants de forêt."
+   ],
+   "example": {
+    "question": "Dans la chaîne herbe, antilope, panthère, qui mange l’herbe ?",
+    "steps": [
+     "L’antilope est herbivore."
+    ],
+    "answer": "l’antilope"
+   },
+   "hint": "Qui mange qui ?",
+   "questions": [
+    {
+     "q": "Un animal qui mange des plantes est…",
+     "choices": [
+      "carnivore",
+      "herbivore",
+      "insectivore"
+     ],
+     "answer": 1,
+     "because": "herbi- : herbe."
+    },
+    {
+     "q": "Par quoi commence une chaîne alimentaire ?",
+     "choices": [
+      "une plante",
+      "un lion",
+      "un homme"
+     ],
+     "answer": 0,
+     "because": "La plante fabrique sa nourriture."
+    },
+    {
+     "q": "Que se passe-t-il si on coupe toute la forêt ?",
+     "choices": [
+      "il y a plus de gorilles",
+      "il pleut des fruits",
+      "les animaux perdent leur maison"
+     ],
+     "answer": 2,
+     "because": "Ils n’ont plus d’abri ni de nourriture."
+    },
+    {
+     "q": "À quoi sert un parc national ?",
+     "choices": [
+      "à garer des voitures",
+      "à protéger la nature",
+      "à couper du bois"
+     ],
+     "answer": 1,
+     "because": "La chasse y est interdite."
+    },
+    {
+     "q": "Que faire d’une bouteille vide ?",
+     "choices": [
+      "la réutiliser",
+      "la jeter au fleuve",
+      "la brûler à la maison"
+     ],
+     "answer": 0,
+     "because": "Le plastique brûlé fait une fumée toxique."
+    }
+   ]
+  },
+  {
+   "id": "repas-equilibre",
+   "subject": "sante",
+   "title": "Bien manger",
+   "goal": "Composer un repas équilibré.",
+   "steps": [
+    "Pour l’énergie : manioc, riz, banane plantain.",
+    "Pour grandir : poisson, œufs, haricots, viande.",
+    "Pour se protéger : fruits et légumes.",
+    "La meilleure boisson est l’eau potable."
+   ],
+   "example": {
+    "question": "Complète : manioc, poisson et…",
+    "steps": [
+     "Il manque la protection."
+    ],
+    "answer": "légumes"
+   },
+   "hint": "Énergie, croissance, protection.",
+   "questions": [
+    {
+     "q": "Quel aliment aide à grandir ?",
+     "choices": [
+      "le bonbon",
+      "le soda",
+      "le poisson"
+     ],
+     "answer": 2,
+     "because": "Il apporte des protéines."
+    },
+    {
+     "q": "Quel aliment donne surtout de l’énergie ?",
+     "choices": [
+      "la tomate",
+      "le manioc",
+      "l’eau"
+     ],
+     "answer": 1,
+     "because": "Il est riche en amidon."
+    },
+    {
+     "q": "Quel repas est le plus équilibré ?",
+     "choices": [
+      "riz, haricots et légumes",
+      "riz, pain et gâteau",
+      "soda et chips"
+     ],
+     "answer": 0,
+     "because": "Il y a les trois groupes."
+    },
+    {
+     "q": "Que boire le plus souvent ?",
+     "choices": [
+      "du soda",
+      "du café",
+      "de l’eau potable"
+     ],
+     "answer": 2,
+     "because": "Le corps a besoin d’eau."
+    },
+    {
+     "q": "Trop de sucre abîme…",
+     "choices": [
+      "les cheveux",
+      "les dents",
+      "les ongles"
+     ],
+     "answer": 1,
+     "because": "Le sucre nourrit les microbes des caries."
+    }
+   ]
+  },
+  {
+   "id": "paludisme-cm1",
+   "subject": "sante",
+   "title": "Se protéger du paludisme",
+   "goal": "Connaître les gestes utiles.",
+   "steps": [
+    "Le paludisme est transmis par un moustique, l’anophèle femelle.",
+    "Il pique surtout la nuit.",
+    "Je dors sous une moustiquaire imprégnée.",
+    "J’enlève l’eau qui dort. En cas de fièvre, je le dis vite à un adulte."
+   ],
+   "example": {
+    "question": "Pourquoi vider l’eau d’un vieux pneu ?",
+    "steps": [
+     "Les moustiques y pondent."
+    ],
+    "answer": "pour empêcher les moustiques"
+   },
+   "hint": "Où vivent les moustiques ?",
+   "safety": "Une fièvre doit être vue vite au centre de santé. Ne prends jamais un médicament tout seul.",
+   "questions": [
+    {
+     "q": "Qui transmet le paludisme ?",
+     "choices": [
+      "un moustique",
+      "une mouche",
+      "un chat"
+     ],
+     "answer": 0,
+     "because": "L’anophèle femelle."
+    },
+    {
+     "q": "Où faut-il dormir ?",
+     "choices": [
+      "près d’une mare",
+      "la fenêtre ouverte",
+      "sous une moustiquaire"
+     ],
+     "answer": 2,
+     "because": "Elle arrête les moustiques."
+    },
+    {
+     "q": "Où les moustiques pondent-ils ?",
+     "choices": [
+      "dans le feu",
+      "dans l’eau qui dort",
+      "dans le sable sec"
+     ],
+     "answer": 1,
+     "because": "Un seau ou un pneu suffit."
+    },
+    {
+     "q": "Tu as de la fièvre. Que fais-tu ?",
+     "choices": [
+      "je le dis à un adulte",
+      "je me tais",
+      "je vais courir"
+     ],
+     "answer": 0,
+     "because": "Il faut consulter vite."
+    },
+    {
+     "q": "Qui choisit les médicaments ?",
+     "choices": [
+      "un camarade",
+      "un vendeur de rue",
+      "un soignant"
+     ],
+     "answer": 2,
+     "because": "Un mauvais médicament peut être dangereux."
+    }
+   ]
+  },
+  {
+   "id": "eau-potable",
+   "subject": "sante",
+   "title": "L’eau potable et le choléra",
+   "goal": "Éviter les maladies de l’eau.",
+   "steps": [
+    "Une eau claire peut contenir des microbes.",
+    "On peut faire bouillir l’eau, ou la traiter avec un adulte.",
+    "Je garde l’eau dans un récipient propre et fermé.",
+    "Je me lave les mains au savon avant de manger et après les toilettes."
+   ],
+   "example": {
+    "question": "L’eau du puits est claire. Est-elle sûre ?",
+    "steps": [
+     "Les microbes sont invisibles."
+    ],
+    "answer": "pas toujours"
+   },
+   "hint": "Les microbes ne se voient pas.",
+   "safety": "Une forte diarrhée est une urgence : va tout de suite au centre de santé avec un adulte.",
+   "questions": [
+    {
+     "q": "Comment tuer les microbes de l’eau ?",
+     "choices": [
+      "la laisser au soleil dix minutes",
+      "la faire bouillir",
+      "y mettre du sucre"
+     ],
+     "answer": 1,
+     "because": "La chaleur tue les microbes."
+    },
+    {
+     "q": "Quand se laver les mains ?",
+     "choices": [
+      "avant de manger",
+      "seulement le dimanche",
+      "jamais"
+     ],
+     "answer": 0,
+     "because": "Et aussi après les toilettes."
+    },
+    {
+     "q": "Avec quoi se lave-t-on bien les mains ?",
+     "choices": [
+      "du sable",
+      "une feuille",
+      "de l’eau et du savon"
+     ],
+     "answer": 2,
+     "because": "Le savon enlève les microbes."
+    },
+    {
+     "q": "Le choléra donne surtout…",
+     "choices": [
+      "une toux",
+      "une forte diarrhée",
+      "des boutons"
+     ],
+     "answer": 1,
+     "because": "Le corps perd beaucoup d’eau."
+    },
+    {
+     "q": "Où garder l’eau à boire ?",
+     "choices": [
+      "dans un récipient fermé",
+      "dans un seau ouvert",
+      "par terre"
+     ],
+     "answer": 0,
+     "because": "Le couvercle la protège."
+    }
+   ]
+  },
+  {
+   "id": "sommeil-emotions",
+   "subject": "sante",
+   "title": "Dormir, se reposer, se calmer",
+   "goal": "Prendre soin de soi.",
+   "steps": [
+    "Un enfant de 9 à 11 ans a besoin d’environ 10 heures de sommeil.",
+    "Une pause aide le cerveau à retenir.",
+    "La colère et la peur sont des émotions normales.",
+    "Je peux respirer, m’éloigner du bruit, ou parler à quelqu’un."
+   ],
+   "example": {
+    "question": "Il y a trop de bruit. Que faire ?",
+    "steps": [
+     "Je cherche ce qui m’aide."
+    ],
+    "answer": "aller dans un endroit calme"
+   },
+   "hint": "Qu’est-ce qui t’aide, toi ?",
+   "questions": [
+    {
+     "q": "Combien d’heures de sommeil te faut-il environ ?",
+     "choices": [
+      "4 heures",
+      "16 heures",
+      "10 heures"
+     ],
+     "answer": 2,
+     "because": "Entre 9 et 12 heures à ton âge."
+    },
+    {
+     "q": "Avant de dormir, il vaut mieux…",
+     "choices": [
+      "jouer sur un écran",
+      "lire calmement",
+      "courir"
+     ],
+     "answer": 1,
+     "because": "La lumière de l’écran garde éveillé."
+    },
+    {
+     "q": "Tu es en colère. Tu peux…",
+     "choices": [
+      "respirer lentement",
+      "frapper",
+      "casser un objet"
+     ],
+     "answer": 0,
+     "because": "Respirer calme le corps."
+    },
+    {
+     "q": "Pourquoi faire une pause ?",
+     "choices": [
+      "pour tout oublier",
+      "pour perdre son temps",
+      "pour aider le cerveau"
+     ],
+     "answer": 2,
+     "because": "Le cerveau range ce qu’il a appris."
+    },
+    {
+     "q": "Ton ami est triste. Tu peux…",
+     "choices": [
+      "te moquer",
+      "l’écouter",
+      "l’ignorer"
+     ],
+     "answer": 1,
+     "because": "Écouter aide beaucoup."
+    }
+   ]
+  },
+  {
+   "id": "royaumes",
+   "subject": "histoire",
+   "title": "Les anciens royaumes",
+   "goal": "Connaître les royaumes d’avant.",
+   "steps": [
+    "Avant la colonisation, il y avait de grands royaumes.",
+    "Le royaume Kongo était au sud, sa capitale s’appelait Mbanza Kongo.",
+    "Le royaume de Loango était au bord de l’océan.",
+    "Le royaume téké était sur les plateaux. Son roi porte le titre de Makoko."
+   ],
+   "example": {
+    "question": "Quel royaume était près de l’océan ?",
+    "steps": [
+     "Pense à la côte."
+    ],
+    "answer": "Loango"
+   },
+   "hint": "Kongo, Loango, Téké : où étaient-ils ?",
+   "questions": [
+    {
+     "q": "Le royaume téké était…",
+     "choices": [
+      "sur les plateaux",
+      "au bord de l’océan",
+      "dans le désert"
+     ],
+     "answer": 0,
+     "because": "Les plateaux batéké portent ce nom."
+    },
+    {
+     "q": "Le titre du roi des Téké est…",
+     "choices": [
+      "Pharaon",
+      "Sultan",
+      "Makoko"
+     ],
+     "answer": 2,
+     "because": "Le Makoko a signé un traité avec Brazza."
+    },
+    {
+     "q": "La capitale du royaume Kongo était…",
+     "choices": [
+      "Pointe-Noire",
+      "Mbanza Kongo",
+      "Ouesso"
+     ],
+     "answer": 1,
+     "because": "Elle se trouve aujourd’hui en Angola."
+    },
+    {
+     "q": "Le royaume de Loango était…",
+     "choices": [
+      "près de l’océan",
+      "sur les plateaux",
+      "au nord du pays"
+     ],
+     "answer": 0,
+     "because": "Il était sur la côte."
+    },
+    {
+     "q": "Comment connaît-on cette histoire ?",
+     "choices": [
+      "par la télévision de l’époque",
+      "par des photos",
+      "par les récits et les objets"
+     ],
+     "answer": 2,
+     "because": "Les anciens racontent, et on étudie les objets et les écrits."
+    }
+   ]
+  },
+  {
+   "id": "traite",
+   "subject": "histoire",
+   "title": "La traite et l’esclavage",
+   "goal": "Comprendre une période très dure.",
+   "steps": [
+    "Pendant plusieurs siècles, des Africains ont été capturés et vendus.",
+    "Des bateaux les emmenaient de force en Amérique. C’est la traite.",
+    "À Loango, une route des esclaves menait à la côte.",
+    "L’esclavage est aujourd’hui interdit partout. On s’en souvient pour respecter chaque personne."
+   ],
+   "example": {
+    "question": "Pourquoi se souvenir de cette histoire ?",
+    "steps": [
+     "Elle a fait souffrir des millions de personnes."
+    ],
+    "answer": "pour que cela ne recommence pas"
+   },
+   "hint": "Un être humain ne s’achète pas.",
+   "questions": [
+    {
+     "q": "Vers où emmenait-on beaucoup de captifs ?",
+     "choices": [
+      "la Chine",
+      "l’Amérique",
+      "le pôle Nord"
+     ],
+     "answer": 1,
+     "because": "Ils traversaient l’océan Atlantique."
+    },
+    {
+     "q": "Les captifs partaient…",
+     "choices": [
+      "de force",
+      "en vacances",
+      "pour étudier"
+     ],
+     "answer": 0,
+     "because": "On les avait capturés et vendus."
+    },
+    {
+     "q": "Quel lieu du Congo garde ce souvenir ?",
+     "choices": [
+      "Ouesso",
+      "Impfondo",
+      "Loango"
+     ],
+     "answer": 2,
+     "because": "La baie de Loango était un lieu de départ."
+    },
+    {
+     "q": "Aujourd’hui, l’esclavage est…",
+     "choices": [
+      "obligatoire",
+      "interdit",
+      "un métier"
+     ],
+     "answer": 1,
+     "because": "La loi l’interdit."
+    },
+    {
+     "q": "Chaque être humain doit être…",
+     "choices": [
+      "respecté",
+      "vendu",
+      "puni"
+     ],
+     "answer": 0,
+     "because": "Tous les êtres humains naissent libres et égaux."
+    }
+   ]
+  },
+  {
+   "id": "colonisation",
+   "subject": "histoire",
+   "title": "La colonisation",
+   "goal": "Savoir ce qui s’est passé entre 1880 et 1960.",
+   "steps": [
+    "En 1880, Pierre Savorgnan de Brazza signe un traité avec le Makoko.",
+    "La France prend ensuite le pays et décide à la place des habitants.",
+    "Beaucoup d’hommes sont forcés à travailler. Des milliers meurent en construisant le chemin de fer Congo-Océan.",
+    "Des Congolais résistent, comme André Matsoua."
+   ],
+   "example": {
+    "question": "Que reliait le chemin de fer Congo-Océan ?",
+    "steps": [
+     "Une ville du fleuve et une ville de l’océan."
+    ],
+    "answer": "Brazzaville et Pointe-Noire"
+   },
+   "hint": "Regarde les dates et les noms.",
+   "questions": [
+    {
+     "q": "Qui signe un traité avec le Makoko en 1880 ?",
+     "choices": [
+      "André Matsoua",
+      "Christophe Colomb",
+      "Pierre Savorgnan de Brazza"
+     ],
+     "answer": 2,
+     "because": "Brazzaville porte son nom."
+    },
+    {
+     "q": "Quel pays colonise le Congo-Brazzaville ?",
+     "choices": [
+      "le Brésil",
+      "la France",
+      "le Japon"
+     ],
+     "answer": 1,
+     "because": "Le Congo est devenu une colonie française."
+    },
+    {
+     "q": "Le chemin de fer Congo-Océan a coûté…",
+     "choices": [
+      "beaucoup de vies",
+      "aucune peine",
+      "un seul jour"
+     ],
+     "answer": 0,
+     "because": "Des milliers de travailleurs sont morts."
+    },
+    {
+     "q": "Qui a résisté à la colonisation ?",
+     "choices": [
+      "Victor Hugo",
+      "Napoléon",
+      "André Matsoua"
+     ],
+     "answer": 2,
+     "because": "Il a fondé une association qui demandait l’égalité."
+    },
+    {
+     "q": "Pendant la colonisation, qui décidait ?",
+     "choices": [
+      "les habitants",
+      "la France",
+      "l’école"
+     ],
+     "answer": 1,
+     "because": "Les habitants n’avaient pas les mêmes droits."
+    }
+   ]
+  },
+  {
+   "id": "independance",
+   "subject": "histoire",
+   "title": "L’indépendance",
+   "goal": "Connaître le 15 août 1960.",
+   "steps": [
+    "Le Congo devient indépendant le 15 août 1960.",
+    "Le premier président est Fulbert Youlou.",
+    "Un pays indépendant fait ses propres lois.",
+    "Chaque 15 août, on fait la fête nationale."
+   ],
+   "example": {
+    "question": "Combien d’années entre 1880 et 1960 ?",
+    "steps": [
+     "1960 − 1880"
+    ],
+    "answer": "80 ans"
+   },
+   "hint": "La fête nationale rappelle cette date.",
+   "questions": [
+    {
+     "q": "Quand le Congo devient-il indépendant ?",
+     "choices": [
+      "le 15 août 1960",
+      "le 1er janvier 1900",
+      "le 14 juillet 1789"
+     ],
+     "answer": 0,
+     "because": "C’est la date de la fête nationale."
+    },
+    {
+     "q": "Qui est le premier président ?",
+     "choices": [
+      "Savorgnan de Brazza",
+      "le Makoko",
+      "Fulbert Youlou"
+     ],
+     "answer": 2,
+     "because": "Il est président en 1960."
+    },
+    {
+     "q": "Être indépendant, pour un pays, c’est…",
+     "choices": [
+      "ne plus avoir d’école",
+      "décider de ses lois",
+      "changer de fleuve"
+     ],
+     "answer": 1,
+     "because": "Le pays se gouverne lui-même."
+    },
+    {
+     "q": "Que fête-t-on le 15 août ?",
+     "choices": [
+      "l’indépendance",
+      "la rentrée",
+      "le nouvel an"
+     ],
+     "answer": 0,
+     "because": "C’est la fête nationale."
+    },
+    {
+     "q": "En 2020, l’indépendance avait…",
+     "choices": [
+      "20 ans",
+      "100 ans",
+      "60 ans"
+     ],
+     "answer": 2,
+     "because": "2020 − 1960."
+    }
+   ]
+  },
+  {
+   "id": "peuples",
+   "subject": "histoire",
+   "title": "Les peuples et les langues",
+   "goal": "Connaître la diversité du pays.",
+   "steps": [
+    "Plusieurs grands groupes vivent au Congo : Kongo, Téké, Mbochi, Sangha…",
+    "Les peuples autochtones vivent depuis très longtemps dans la forêt.",
+    "Le français est la langue officielle.",
+    "Le lingala et le kituba sont les langues nationales. Le kituba s’appelle aussi munukutuba."
+   ],
+   "example": {
+    "question": "Quelle langue parle-t-on beaucoup au nord et à Brazzaville ?",
+    "steps": [
+     "C’est une langue nationale."
+    ],
+    "answer": "le lingala"
+   },
+   "hint": "Deux langues sont nationales.",
+   "questions": [
+    {
+     "q": "Quelle est la langue officielle ?",
+     "choices": [
+      "l’anglais",
+      "le français",
+      "le swahili"
+     ],
+     "answer": 1,
+     "because": "On l’utilise à l’école et dans l’administration."
+    },
+    {
+     "q": "Quelles sont les langues nationales ?",
+     "choices": [
+      "le lingala et le kituba",
+      "le latin et le grec",
+      "le wolof et le haoussa"
+     ],
+     "answer": 0,
+     "because": "La Constitution les cite."
+    },
+    {
+     "q": "Le kituba s’appelle aussi…",
+     "choices": [
+      "mandarin",
+      "créole",
+      "munukutuba"
+     ],
+     "answer": 2,
+     "because": "Ce sont deux noms de la même langue."
+    },
+    {
+     "q": "Les Téké vivent surtout…",
+     "choices": [
+      "en Europe",
+      "sur les plateaux",
+      "dans le désert"
+     ],
+     "answer": 1,
+     "because": "Les plateaux batéké."
+    },
+    {
+     "q": "Parler plusieurs langues, c’est…",
+     "choices": [
+      "une richesse",
+      "une faute",
+      "une maladie"
+     ],
+     "answer": 0,
+     "because": "On comprend plus de personnes."
+    }
+   ]
+  },
+  {
+   "id": "situer-congo",
+   "subject": "geographie",
+   "title": "Situer le Congo",
+   "goal": "Placer le pays en Afrique.",
+   "steps": [
+    "La République du Congo est en Afrique centrale.",
+    "L’équateur traverse le pays.",
+    "Sa superficie est de 342 000 km².",
+    "Brazzaville est la capitale. Pointe-Noire est le grand port."
+   ],
+   "example": {
+    "question": "Quelle est la capitale ?",
+    "steps": [
+     "Elle est au bord du fleuve Congo."
+    ],
+    "answer": "Brazzaville"
+   },
+   "hint": "Pense à une carte de l’Afrique.",
+   "questions": [
+    {
+     "q": "Dans quelle partie de l’Afrique est le Congo ?",
+     "choices": [
+      "tout au nord",
+      "tout à l’est",
+      "au centre"
+     ],
+     "answer": 2,
+     "because": "C’est l’Afrique centrale."
+    },
+    {
+     "q": "Quelle ligne imaginaire traverse le pays ?",
+     "choices": [
+      "le tropique du Cancer",
+      "l’équateur",
+      "le cercle polaire"
+     ],
+     "answer": 1,
+     "because": "L’équateur est à la latitude 0."
+    },
+    {
+     "q": "Quelle ville est un grand port ?",
+     "choices": [
+      "Pointe-Noire",
+      "Ouesso",
+      "Owando"
+     ],
+     "answer": 0,
+     "because": "Elle est sur l’océan Atlantique."
+    },
+    {
+     "q": "Quel pays est juste en face de Brazzaville ?",
+     "choices": [
+      "le Gabon",
+      "le Sénégal",
+      "la République démocratique du Congo"
+     ],
+     "answer": 2,
+     "because": "Kinshasa est de l’autre côté du fleuve."
+    },
+    {
+     "q": "Quel océan touche le Congo ?",
+     "choices": [
+      "le Pacifique",
+      "l’Atlantique",
+      "l’océan Indien"
+     ],
+     "answer": 1,
+     "because": "La côte est au sud-ouest."
+    }
+   ]
+  },
+  {
+   "id": "relief-climat",
+   "subject": "geographie",
+   "title": "Le relief et les climats",
+   "goal": "Décrire les paysages.",
+   "steps": [
+    "Au sud-ouest : la plaine côtière, puis le massif du Mayombe.",
+    "Au centre : les plateaux batéké.",
+    "Au nord : la cuvette congolaise, basse et souvent inondée.",
+    "Au nord il pleut presque toute l’année. Au sud, il y a une grande saison sèche."
+   ],
+   "example": {
+    "question": "Où trouve-t-on des forêts inondées ?",
+    "steps": [
+     "C’est une région basse."
+    ],
+    "answer": "dans la cuvette"
+   },
+   "hint": "Haut, plat ou en creux ?",
+   "questions": [
+    {
+     "q": "Le Mayombe est…",
+     "choices": [
+      "un massif avec une forêt",
+      "un désert",
+      "une île"
+     ],
+     "answer": 0,
+     "because": "Le train le traverse."
+    },
+    {
+     "q": "La cuvette congolaise est une région…",
+     "choices": [
+      "très haute",
+      "gelée",
+      "basse"
+     ],
+     "answer": 2,
+     "because": "L’eau s’y rassemble."
+    },
+    {
+     "q": "Les plateaux batéké sont…",
+     "choices": [
+      "dans l’océan",
+      "au centre du pays",
+      "au Gabon seulement"
+     ],
+     "answer": 1,
+     "because": "Ils portent surtout des savanes."
+    },
+    {
+     "q": "Au sud du Congo, la grande saison sèche va environ…",
+     "choices": [
+      "de juin à septembre",
+      "de janvier à février",
+      "de novembre à décembre"
+     ],
+     "answer": 0,
+     "because": "Il pleut très peu pendant ces mois."
+    },
+    {
+     "q": "Près de l’équateur, il fait…",
+     "choices": [
+      "froid et sec",
+      "toujours gelé",
+      "chaud et humide"
+     ],
+     "answer": 2,
+     "because": "C’est le climat équatorial."
+    }
+   ]
+  },
+  {
+   "id": "fleuve-congo",
+   "subject": "geographie",
+   "title": "Le fleuve Congo et ses affluents",
+   "goal": "Connaître les cours d’eau.",
+   "steps": [
+    "Le fleuve Congo mesure environ 4 700 km.",
+    "C’est le deuxième fleuve d’Afrique, après le Nil.",
+    "Ses affluents : l’Oubangui, la Sangha, la Likouala, l’Alima.",
+    "Le Kouilou-Niari se jette directement dans l’océan."
+   ],
+   "example": {
+    "question": "Qu’est-ce qu’un affluent ?",
+    "steps": [
+     "Il se jette dans un autre cours d’eau."
+    ],
+    "answer": "une rivière qui rejoint une autre rivière"
+   },
+   "hint": "Un affluent rejoint un cours d’eau plus grand.",
+   "questions": [
+    {
+     "q": "Quel fleuve d’Afrique est plus long que le Congo ?",
+     "choices": [
+      "la Sangha",
+      "le Nil",
+      "l’Alima"
+     ],
+     "answer": 1,
+     "because": "Le Nil est le plus long d’Afrique."
+    },
+    {
+     "q": "Quel cours d’eau est un affluent du Congo ?",
+     "choices": [
+      "l’Oubangui",
+      "le Nil",
+      "le Niger"
+     ],
+     "answer": 0,
+     "because": "Il rejoint le fleuve Congo au nord."
+    },
+    {
+     "q": "Où finit le fleuve Congo ?",
+     "choices": [
+      "dans le Nil",
+      "dans un lac",
+      "dans l’Atlantique"
+     ],
+     "answer": 2,
+     "because": "Son embouchure est sur l’océan."
+    },
+    {
+     "q": "À quoi servent les fleuves ?",
+     "choices": [
+      "à rien",
+      "à voyager et à pêcher",
+      "seulement à décorer"
+     ],
+     "answer": 1,
+     "because": "Au nord, le bateau remplace parfois la route."
+    },
+    {
+     "q": "Pourquoi les bateaux s’arrêtent-ils à Brazzaville ?",
+     "choices": [
+      "à cause des rapides",
+      "à cause de la neige",
+      "à cause du désert"
+     ],
+     "answer": 0,
+     "because": "Après le Pool Malebo, l’eau est trop violente."
+    }
+   ]
+  },
+  {
+   "id": "economie",
+   "subject": "geographie",
+   "title": "Ressources et métiers",
+   "goal": "Classer les activités.",
+   "steps": [
+    "Ressources du Congo : pétrole, bois, minerais, terres, poissons.",
+    "Secteur primaire : on prend dans la nature. Agriculture, pêche, mines.",
+    "Secteur secondaire : on transforme. Usines, construction.",
+    "Secteur tertiaire : on rend service. Commerce, école, santé, transport."
+   ],
+   "example": {
+    "question": "Un maçon travaille dans quel secteur ?",
+    "steps": [
+     "Il construit."
+    ],
+    "answer": "secondaire"
+   },
+   "hint": "Prendre, transformer ou rendre service ?",
+   "questions": [
+    {
+     "q": "Quel produit le Congo vend-il beaucoup à l’étranger ?",
+     "choices": [
+      "la neige",
+      "les fromages",
+      "le pétrole"
+     ],
+     "answer": 2,
+     "because": "C’est sa première exportation."
+    },
+    {
+     "q": "Un pêcheur est dans le secteur…",
+     "choices": [
+      "secondaire",
+      "primaire",
+      "tertiaire"
+     ],
+     "answer": 1,
+     "because": "Il prend dans la nature."
+    },
+    {
+     "q": "Une infirmière est dans le secteur…",
+     "choices": [
+      "tertiaire",
+      "primaire",
+      "secondaire"
+     ],
+     "answer": 0,
+     "because": "Elle rend un service."
+    },
+    {
+     "q": "Transformer un arbre en meubles, c’est le secteur…",
+     "choices": [
+      "primaire",
+      "tertiaire",
+      "secondaire"
+     ],
+     "answer": 2,
+     "because": "On fabrique."
+    },
+    {
+     "q": "Exporter, c’est…",
+     "choices": [
+      "acheter à l’étranger",
+      "vendre à l’étranger",
+      "garder chez soi"
+     ],
+     "answer": 1,
+     "because": "ex- : vers l’extérieur."
+    }
+   ]
+  },
+  {
+   "id": "afrique-voisins",
+   "subject": "geographie",
+   "title": "L’Afrique et nos voisins",
+   "goal": "Connaître des pays et des capitales.",
+   "steps": [
+    "L’Afrique a 54 pays reconnus par l’ONU.",
+    "Nos voisins : le Gabon, le Cameroun, la Centrafrique, la RD Congo et l’Angola.",
+    "Capitales : Libreville, Yaoundé, Bangui, Kinshasa, Luanda.",
+    "La CEMAC réunit six pays qui utilisent le même franc CFA."
+   ],
+   "example": {
+    "question": "Quelle est la capitale du Gabon ?",
+    "steps": [
+     "Libre…"
+    ],
+    "answer": "Libreville"
+   },
+   "hint": "Fais le tour du pays sur une carte.",
+   "questions": [
+    {
+     "q": "La capitale du Cameroun est…",
+     "choices": [
+      "Yaoundé",
+      "Douala",
+      "Dakar"
+     ],
+     "answer": 0,
+     "because": "Douala est grande, mais la capitale est Yaoundé."
+    },
+    {
+     "q": "Quel pays est voisin du Congo ?",
+     "choices": [
+      "le Maroc",
+      "le Kenya",
+      "le Gabon"
+     ],
+     "answer": 2,
+     "because": "Il est à l’ouest."
+    },
+    {
+     "q": "Bangui est la capitale de…",
+     "choices": [
+      "l’Angola",
+      "la Centrafrique",
+      "l’Égypte"
+     ],
+     "answer": 1,
+     "because": "Elle est au bord de l’Oubangui."
+    },
+    {
+     "q": "Kinshasa est la capitale de…",
+     "choices": [
+      "la RD Congo",
+      "la République du Congo",
+      "le Gabon"
+     ],
+     "answer": 0,
+     "because": "Elle est en face de Brazzaville."
+    },
+    {
+     "q": "Que partagent les pays de la CEMAC ?",
+     "choices": [
+      "un président",
+      "une équipe de football",
+      "une monnaie"
+     ],
+     "answer": 2,
+     "because": "Le franc CFA d’Afrique centrale."
+    }
+   ]
+  },
+  {
+   "id": "droits-devoirs",
+   "subject": "civisme",
+   "title": "Droits et devoirs",
+   "goal": "Connaître ses droits et ses devoirs.",
+   "steps": [
+    "J’ai des droits : un nom, l’école, les soins, la protection.",
+    "J’ai des devoirs : respecter les autres, apprendre, protéger les biens de tous.",
+    "Tous les enfants ont les mêmes droits : filles, garçons, enfants handicapés.",
+    "Si quelqu’un te fait du mal, dis-le à un adulte de confiance."
+   ],
+   "example": {
+    "question": "Aller à l’école est un…",
+    "steps": [
+     "Personne ne peut te l’enlever."
+    ],
+    "answer": "droit"
+   },
+   "hint": "Un droit, on le reçoit. Un devoir, on le fait.",
+   "questions": [
+    {
+     "q": "Lequel est un droit ?",
+     "choices": [
+      "jeter ses déchets",
+      "être soigné",
+      "se moquer"
+     ],
+     "answer": 1,
+     "because": "Tout enfant a droit aux soins."
+    },
+    {
+     "q": "Lequel est un devoir ?",
+     "choices": [
+      "respecter les autres",
+      "recevoir un nom",
+      "être protégé"
+     ],
+     "answer": 0,
+     "because": "C’est quelque chose que l’on doit faire."
+    },
+    {
+     "q": "Un enfant handicapé a…",
+     "choices": [
+      "moins de droits",
+      "aucun droit",
+      "les mêmes droits"
+     ],
+     "answer": 2,
+     "because": "Les droits sont les mêmes pour tous."
+    },
+    {
+     "q": "Quel papier prouve ton nom et ta naissance ?",
+     "choices": [
+      "le bulletin",
+      "l’acte de naissance",
+      "le ticket de bus"
+     ],
+     "answer": 1,
+     "because": "Il est fait à l’état civil."
+    },
+    {
+     "q": "Un adulte te fait du mal. Tu dois…",
+     "choices": [
+      "le dire à quelqu’un de confiance",
+      "garder le secret",
+      "te punir"
+     ],
+     "answer": 0,
+     "because": "Ce n’est jamais ta faute."
+    }
+   ]
+  },
+  {
+   "id": "symboles",
+   "subject": "civisme",
+   "title": "Les symboles de la République",
+   "goal": "Connaître le drapeau, l’hymne et la devise.",
+   "steps": [
+    "Le drapeau est vert, jaune et rouge, avec une bande jaune en diagonale.",
+    "L’hymne national est La Congolaise.",
+    "La devise est : Unité, Travail, Progrès.",
+    "On se lève quand on entend l’hymne."
+   ],
+   "example": {
+    "question": "Quelle couleur est en diagonale ?",
+    "steps": [
+     "Entre le vert et le rouge."
+    ],
+    "answer": "le jaune"
+   },
+   "hint": "Trois couleurs, trois mots.",
+   "questions": [
+    {
+     "q": "Quelle est la devise du Congo ?",
+     "choices": [
+      "Paix, Pain, Terre",
+      "Liberté, Force, Joie",
+      "Unité, Travail, Progrès"
+     ],
+     "answer": 2,
+     "because": "Elle a trois mots."
+    },
+    {
+     "q": "L’hymne national s’appelle…",
+     "choices": [
+      "La Marseillaise",
+      "La Congolaise",
+      "L’Abidjanaise"
+     ],
+     "answer": 1,
+     "because": "La Marseillaise est française."
+    },
+    {
+     "q": "Les couleurs du drapeau sont…",
+     "choices": [
+      "vert, jaune, rouge",
+      "bleu, blanc, rouge",
+      "noir, vert, bleu"
+     ],
+     "answer": 0,
+     "because": "La bande jaune est au milieu."
+    },
+    {
+     "q": "Que fait-on pendant l’hymne ?",
+     "choices": [
+      "on court",
+      "on mange",
+      "on se lève"
+     ],
+     "answer": 2,
+     "because": "C’est un signe de respect."
+    },
+    {
+     "q": "Où voit-on souvent le drapeau ?",
+     "choices": [
+      "dans la rivière",
+      "à l’école et à la mairie",
+      "sous le lit"
+     ],
+     "answer": 1,
+     "because": "Il est sur les bâtiments publics."
+    }
+   ]
+  },
+  {
+   "id": "lois",
+   "subject": "civisme",
+   "title": "Respecter les règles et les lois",
+   "goal": "Comprendre à quoi sert une règle.",
+   "steps": [
+    "Une règle protège et permet de vivre ensemble.",
+    "La loi est une règle pour tout le pays.",
+    "Le Parlement vote les lois. Le juge les fait respecter.",
+    "Au jeu aussi, sans règle, on ne peut pas jouer."
+   ],
+   "example": {
+    "question": "Pourquoi s’arrête-t-on au feu rouge ?",
+    "steps": [
+     "Les autres passent à ce moment."
+    ],
+    "answer": "pour éviter un accident"
+   },
+   "hint": "Que se passerait-il sans cette règle ?",
+   "questions": [
+    {
+     "q": "Qui vote les lois ?",
+     "choices": [
+      "le Parlement",
+      "le maître",
+      "le gardien"
+     ],
+     "answer": 0,
+     "because": "L’Assemblée nationale et le Sénat."
+    },
+    {
+     "q": "À quoi sert une règle ?",
+     "choices": [
+      "à punir pour rien",
+      "à s’ennuyer",
+      "à vivre ensemble"
+     ],
+     "answer": 2,
+     "because": "Elle protège chacun."
+    },
+    {
+     "q": "Où traverse-t-on la route ?",
+     "choices": [
+      "entre deux camions",
+      "au passage piéton",
+      "en courant n’importe où"
+     ],
+     "answer": 1,
+     "because": "Les conducteurs te voient mieux."
+    },
+    {
+     "q": "La loi est…",
+     "choices": [
+      "la même pour tous",
+      "seulement pour les pauvres",
+      "un jeu"
+     ],
+     "answer": 0,
+     "because": "Tout le monde doit la respecter."
+    },
+    {
+     "q": "Qui juge quand la loi n’est pas respectée ?",
+     "choices": [
+      "le chanteur",
+      "le médecin",
+      "le juge"
+     ],
+     "answer": 2,
+     "because": "Il travaille au tribunal."
+    }
+   ]
+  },
+  {
+   "id": "democratie",
+   "subject": "civisme",
+   "title": "La démocratie et le vote",
+   "goal": "Décider ensemble.",
+   "steps": [
+    "Démocratie veut dire : pouvoir du peuple.",
+    "On choisit ses représentants en votant.",
+    "Au Congo, on vote à partir de 18 ans.",
+    "Le vote est secret : personne ne doit te forcer."
+   ],
+   "example": {
+    "question": "10 élèves votent football, 14 votent nzango. Qui gagne ?",
+    "steps": [
+     "14 est plus grand que 10."
+    ],
+    "answer": "nzango"
+   },
+   "hint": "La majorité, c’est le plus grand nombre.",
+   "questions": [
+    {
+     "q": "À quel âge vote-t-on ?",
+     "choices": [
+      "10 ans",
+      "18 ans",
+      "30 ans"
+     ],
+     "answer": 1,
+     "because": "C’est l’âge de la majorité."
+    },
+    {
+     "q": "Le vote est…",
+     "choices": [
+      "secret",
+      "crié à voix haute",
+      "vendu"
+     ],
+     "answer": 0,
+     "because": "Chacun est libre de son choix."
+    },
+    {
+     "q": "Où met-on son bulletin ?",
+     "choices": [
+      "à la poubelle",
+      "dans sa poche",
+      "dans l’urne"
+     ],
+     "answer": 2,
+     "because": "L’urne garde les bulletins."
+    },
+    {
+     "q": "Comment choisir le chef de classe ?",
+     "choices": [
+      "par une bagarre",
+      "par un vote",
+      "par la taille"
+     ],
+     "answer": 1,
+     "because": "C’est une petite démocratie."
+    },
+    {
+     "q": "La minorité doit être…",
+     "choices": [
+      "respectée",
+      "chassée",
+      "moquée"
+     ],
+     "answer": 0,
+     "because": "On écoute aussi ceux qui pensent autrement."
+    }
+   ]
+  },
+  {
+   "id": "paix",
+   "subject": "civisme",
+   "title": "La paix et la tolérance",
+   "goal": "Résoudre une dispute sans violence.",
+   "steps": [
+    "On peut être différent et vivre ensemble.",
+    "Pour régler une dispute : je m’arrête, je respire, je parle.",
+    "Je dis : « Je suis fâché parce que… » et j’écoute l’autre.",
+    "Si ça ne marche pas, je demande l’aide d’un adulte."
+   ],
+   "example": {
+    "question": "Un camarade prend ton stylo. Que dis-tu ?",
+    "steps": [
+     "Je parle de ce que je sens."
+    ],
+    "answer": "« Je suis fâché, rends-le-moi s’il te plaît. »"
+   },
+   "hint": "Quelle réponse ne blesse personne ?",
+   "questions": [
+    {
+     "q": "Ton ami triche au jeu. Tu…",
+     "choices": [
+      "le frappes",
+      "casses le jeu",
+      "lui en parles calmement"
+     ],
+     "answer": 2,
+     "because": "Parler règle mieux le problème."
+    },
+    {
+     "q": "Un élève parle peu et n’aime pas le bruit. Tu…",
+     "choices": [
+      "te moques",
+      "respectes sa façon d’être",
+      "cries plus fort"
+     ],
+     "answer": 1,
+     "because": "Chacun est différent."
+    },
+    {
+     "q": "Être tolérant, c’est…",
+     "choices": [
+      "accepter les différences",
+      "commander les autres",
+      "avoir raison"
+     ],
+     "answer": 0,
+     "because": "On peut penser autrement."
+    },
+    {
+     "q": "Quel mot aide à finir une dispute ?",
+     "choices": [
+      "jamais",
+      "idiot",
+      "pardon"
+     ],
+     "answer": 2,
+     "because": "S’excuser ouvre la paix."
+    },
+    {
+     "q": "Qui peut aider si la dispute continue ?",
+     "choices": [
+      "un ballon",
+      "un adulte",
+      "personne"
+     ],
+     "answer": 1,
+     "because": "Le maître ou un parent peut écouter chacun."
+    }
+   ]
+  },
+  {
+   "id": "bien-commun",
+   "subject": "civisme",
+   "title": "Le bien commun et la solidarité",
+   "goal": "Prendre soin de ce qui est à tous.",
+   "steps": [
+    "L’école, la route, le robinet public sont à tout le monde.",
+    "Abîmer un bien commun, c’est prendre quelque chose à tous.",
+    "La solidarité, c’est aider ceux qui en ont besoin.",
+    "Salongo : on nettoie ensemble le quartier ou l’école."
+   ],
+   "example": {
+    "question": "Le robinet public coule. Que fais-tu ?",
+    "steps": [
+     "L’eau est à tous."
+    ],
+    "answer": "je le ferme"
+   },
+   "hint": "À qui est-ce ?",
+   "questions": [
+    {
+     "q": "Lequel est un bien commun ?",
+     "choices": [
+      "l’école",
+      "ton cahier",
+      "ta chemise"
+     ],
+     "answer": 0,
+     "because": "Elle est à tout le monde."
+    },
+    {
+     "q": "Être solidaire, c’est…",
+     "choices": [
+      "garder tout",
+      "gagner toujours",
+      "aider les autres"
+     ],
+     "answer": 2,
+     "because": "On partage et on aide."
+    },
+    {
+     "q": "Tu vois une table cassée en classe. Tu…",
+     "choices": [
+      "la casses encore",
+      "préviens le maître",
+      "te caches"
+     ],
+     "answer": 1,
+     "because": "On pourra la réparer."
+    },
+    {
+     "q": "Pourquoi nettoyer ensemble ?",
+     "choices": [
+      "c’est plus rapide et utile à tous",
+      "pour se salir",
+      "pour rater l’école"
+     ],
+     "answer": 0,
+     "because": "Chacun fait sa part."
+    },
+    {
+     "q": "Un camarade a oublié son crayon. Tu…",
+     "choices": [
+      "ris de lui",
+      "caches le tien",
+      "lui en prêtes un"
+     ],
+     "answer": 2,
+     "because": "C’est un geste solidaire."
+    }
+   ]
+  },
+  {
+   "id": "responsable",
+   "subject": "civisme",
+   "title": "Être responsable",
+   "goal": "Tenir parole et réparer.",
+   "steps": [
+    "Être responsable, c’est faire ce qu’on a promis.",
+    "Quand je me trompe, je le dis et je répare.",
+    "Je prépare mon sac et mes affaires.",
+    "Se tromper n’est pas grave : on apprend."
+   ],
+   "example": {
+    "question": "Tu as cassé un verre sans le vouloir. Que faire ?",
+    "steps": [
+     "Je dis la vérité.",
+     "J’aide à réparer."
+    ],
+    "answer": "le dire et aider"
+   },
+   "hint": "Dire, puis réparer.",
+   "questions": [
+    {
+     "q": "Tu as promis d’arroser le jardin. Tu…",
+     "choices": [
+      "oublies exprès",
+      "arroses comme promis",
+      "accuses un autre"
+     ],
+     "answer": 1,
+     "because": "On tient sa parole."
+    },
+    {
+     "q": "Tu as fait une erreur. Tu…",
+     "choices": [
+      "le dis et tu répares",
+      "mens",
+      "accuses ta sœur"
+     ],
+     "answer": 0,
+     "because": "La vérité garde la confiance."
+    },
+    {
+     "q": "Quand prépare-t-on son sac ?",
+     "choices": [
+      "pendant la leçon",
+      "jamais",
+      "la veille"
+     ],
+     "answer": 2,
+     "because": "Le matin est plus calme."
+    },
+    {
+     "q": "Se tromper, c’est…",
+     "choices": [
+      "une honte",
+      "une façon d’apprendre",
+      "la fin"
+     ],
+     "answer": 1,
+     "because": "Tout le monde se trompe."
+    },
+    {
+     "q": "Qui est responsable de ton cahier ?",
+     "choices": [
+      "toi",
+      "ton voisin",
+      "le chat"
+     ],
+     "answer": 0,
+     "because": "C’est ton affaire."
+    }
+   ]
+  },
+  {
+   "id": "dessin-ombre",
+   "subject": "arts",
+   "title": "Dessiner avec l’ombre et la lumière",
+   "goal": "Donner du volume.",
+   "steps": [
+    "La lumière vient d’un côté.",
+    "De l’autre côté, il fait plus sombre : c’est l’ombre.",
+    "J’appuie peu pour le clair, plus fort pour le sombre.",
+    "À toi : dessine une mangue avec son ombre."
+   ],
+   "example": {
+    "question": "La lampe est à gauche. Où est l’ombre ?",
+    "steps": [
+     "De l’autre côté."
+    ],
+    "answer": "à droite"
+   },
+   "hint": "L’ombre est à l’opposé de la lumière.",
+   "questions": [
+    {
+     "q": "La lumière vient de droite. L’ombre est…",
+     "choices": [
+      "à droite",
+      "au-dessus",
+      "à gauche"
+     ],
+     "answer": 2,
+     "because": "Elle est à l’opposé."
+    },
+    {
+     "q": "L’ombre donne…",
+     "choices": [
+      "du bruit",
+      "du volume",
+      "du goût"
+     ],
+     "answer": 1,
+     "because": "L’objet paraît rond."
+    },
+    {
+     "q": "Pour un gris clair, je…",
+     "choices": [
+      "appuie peu",
+      "appuie fort",
+      "mouille le crayon"
+     ],
+     "answer": 0,
+     "because": "Moins de pression, plus clair."
+    },
+    {
+     "q": "Ce qui est loin se dessine…",
+     "choices": [
+      "plus grand",
+      "en rouge",
+      "plus petit"
+     ],
+     "answer": 2,
+     "because": "C’est la profondeur."
+    },
+    {
+     "q": "Une esquisse, c’est…",
+     "choices": [
+      "un cadre",
+      "un premier dessin léger",
+      "une couleur"
+     ],
+     "answer": 1,
+     "because": "On peut la corriger."
+    }
+   ]
+  },
+  {
+   "id": "peinture-cm1",
+   "subject": "arts",
+   "title": "Peindre et mélanger",
+   "goal": "Obtenir des couleurs.",
+   "steps": [
+    "Couleurs primaires en peinture : bleu, jaune, rouge.",
+    "Bleu + jaune = vert. Rouge + jaune = orange. Bleu + rouge = violet.",
+    "On peut peindre avec de la terre, du charbon ou des feuilles.",
+    "L’École de peinture de Poto-Poto, à Brazzaville, est née en 1951."
+   ],
+   "example": {
+    "question": "Je veux de l’orange. Je mélange…",
+    "steps": [
+     "rouge et jaune"
+    ],
+    "answer": "rouge et jaune"
+   },
+   "hint": "Pars des trois couleurs primaires.",
+   "questions": [
+    {
+     "q": "Bleu + jaune =",
+     "choices": [
+      "vert",
+      "violet",
+      "orange"
+     ],
+     "answer": 0,
+     "because": "Comme les feuilles."
+    },
+    {
+     "q": "Quelle couleur est primaire ?",
+     "choices": [
+      "le vert",
+      "l’orange",
+      "le rouge"
+     ],
+     "answer": 2,
+     "because": "On ne l’obtient pas par mélange."
+    },
+    {
+     "q": "Où est l’École de peinture de Poto-Poto ?",
+     "choices": [
+      "à Paris",
+      "à Brazzaville",
+      "à Dolisie"
+     ],
+     "answer": 1,
+     "because": "Poto-Poto est un quartier de Brazzaville."
+    },
+    {
+     "q": "Pour éclaircir une couleur, j’ajoute…",
+     "choices": [
+      "du blanc",
+      "du noir",
+      "du rouge"
+     ],
+     "answer": 0,
+     "because": "Le blanc éclaircit."
+    },
+    {
+     "q": "Le charbon de bois donne du…",
+     "choices": [
+      "jaune",
+      "vert",
+      "noir"
+     ],
+     "answer": 2,
+     "because": "On l’écrase en poudre."
+    }
+   ]
+  },
+  {
+   "id": "artisanat",
+   "subject": "arts",
+   "title": "L’artisanat du Congo",
+   "goal": "Reconnaître les métiers d’art.",
+   "steps": [
+    "Le potier travaille l’argile.",
+    "Le vannier tresse des paniers en rotin ou en raphia.",
+    "Le sculpteur taille le bois.",
+    "À toi : tresse trois bandes de papier."
+   ],
+   "example": {
+    "question": "Qui fabrique un panier ?",
+    "steps": [
+     "Il tresse."
+    ],
+    "answer": "le vannier"
+   },
+   "hint": "Quelle matière : argile, fibre ou bois ?",
+   "questions": [
+    {
+     "q": "Le potier travaille…",
+     "choices": [
+      "le bois",
+      "l’argile",
+      "le fer"
+     ],
+     "answer": 1,
+     "because": "L’argile devient dure en cuisant."
+    },
+    {
+     "q": "Un panier en rotin est fait par…",
+     "choices": [
+      "le vannier",
+      "le potier",
+      "le peintre"
+     ],
+     "answer": 0,
+     "because": "Il tresse les fibres."
+    },
+    {
+     "q": "Un masque en bois est fait par…",
+     "choices": [
+      "le tailleur",
+      "le potier",
+      "le sculpteur"
+     ],
+     "answer": 2,
+     "because": "Il taille le bois."
+    },
+    {
+     "q": "Le raphia vient…",
+     "choices": [
+      "d’un mouton",
+      "d’un palmier",
+      "du sable"
+     ],
+     "answer": 1,
+     "because": "On utilise les fibres de ses feuilles."
+    },
+    {
+     "q": "Le tailleur coud souvent…",
+     "choices": [
+      "le pagne",
+      "l’argile",
+      "le rotin"
+     ],
+     "answer": 0,
+     "because": "C’est un tissu."
+    }
+   ]
+  },
+  {
+   "id": "instruments",
+   "subject": "arts",
+   "title": "Les instruments et le rythme",
+   "goal": "Classer les instruments.",
+   "steps": [
+    "Percussion : on frappe. Le ngoma, un tambour.",
+    "Vent : on souffle. La flûte, la trompe.",
+    "Cordes : on pince ou on frotte. La guitare.",
+    "La sanza a des lames que l’on pince avec les pouces. À toi : tape un, deux, trois, pause."
+   ],
+   "example": {
+    "question": "Le ngoma est un instrument…",
+    "steps": [
+     "On le frappe."
+    ],
+    "answer": "à percussion"
+   },
+   "hint": "On frappe, on souffle ou on pince ?",
+   "questions": [
+    {
+     "q": "La guitare est un instrument…",
+     "choices": [
+      "à vent",
+      "à percussion",
+      "à cordes"
+     ],
+     "answer": 2,
+     "because": "On pince les cordes."
+    },
+    {
+     "q": "La flûte est un instrument…",
+     "choices": [
+      "à cordes",
+      "à vent",
+      "à percussion"
+     ],
+     "answer": 1,
+     "because": "On souffle dedans."
+    },
+    {
+     "q": "On joue de la sanza avec…",
+     "choices": [
+      "les pouces",
+      "les pieds",
+      "un arc"
+     ],
+     "answer": 0,
+     "because": "On pince les lames."
+    },
+    {
+     "q": "Le tempo, c’est…",
+     "choices": [
+      "le nom du chanteur",
+      "la couleur du tambour",
+      "la vitesse de la musique"
+     ],
+     "answer": 2,
+     "because": "Lent ou rapide."
+    },
+    {
+     "q": "Quelle musique du Congo est inscrite à l’UNESCO ?",
+     "choices": [
+      "le tango",
+      "la rumba congolaise",
+      "la valse"
+     ],
+     "answer": 1,
+     "because": "Depuis décembre 2021, avec la RD Congo."
+    }
+   ]
+  },
+  {
+   "id": "danses",
+   "subject": "arts",
+   "title": "Danses et spectacles",
+   "goal": "Parler des danses du Congo.",
+   "steps": [
+    "La danse accompagne les fêtes, les naissances, les récoltes.",
+    "Le kiebe-kiebe est une danse à masque du nord du pays.",
+    "La rumba se danse souvent à deux.",
+    "À toi : invente quatre pas et répète-les."
+   ],
+   "example": {
+    "question": "Où danse-t-on le kiebe-kiebe ?",
+    "steps": [
+     "C’est une tradition du nord."
+    ],
+    "answer": "au nord du Congo"
+   },
+   "hint": "Pense aux fêtes de ta famille.",
+   "questions": [
+    {
+     "q": "Le kiebe-kiebe se danse avec…",
+     "choices": [
+      "un masque",
+      "un ballon",
+      "un vélo"
+     ],
+     "answer": 0,
+     "because": "Le danseur est caché sous un grand tissu."
+    },
+    {
+     "q": "Quand danse-t-on souvent ?",
+     "choices": [
+      "pendant un contrôle",
+      "en dormant",
+      "pendant les fêtes"
+     ],
+     "answer": 2,
+     "because": "La danse rassemble les gens."
+    },
+    {
+     "q": "Une chorégraphie, c’est…",
+     "choices": [
+      "une chanson",
+      "une suite de mouvements",
+      "un costume"
+     ],
+     "answer": 1,
+     "because": "Les pas sont dans un ordre précis."
+    },
+    {
+     "q": "Pour danser ensemble, on écoute…",
+     "choices": [
+      "le rythme",
+      "la pluie",
+      "la radio du voisin"
+     ],
+     "answer": 0,
+     "because": "Le rythme donne le moment du pas."
+    },
+    {
+     "q": "Un spectateur respectueux…",
+     "choices": [
+      "crie sans arrêt",
+      "monte sur la scène",
+      "regarde et applaudit"
+     ],
+     "answer": 2,
+     "because": "Il laisse les artistes travailler."
+    }
+   ]
+  },
+  {
+   "id": "echauffement-cm1",
+   "subject": "eps",
+   "title": "S’échauffer",
+   "goal": "Préparer son corps.",
+   "steps": [
+    "Je marche, puis je trottine 3 minutes.",
+    "Je fais tourner les chevilles, les genoux, les épaules.",
+    "J’étire doucement, sans douleur.",
+    "À toi : fais-le maintenant, dans un endroit sûr."
+   ],
+   "example": {
+    "question": "Pourquoi s’échauffer ?",
+    "steps": [
+     "Les muscles froids se blessent."
+    ],
+    "answer": "pour éviter de se blesser"
+   },
+   "hint": "Du plus doux au plus fort.",
+   "questions": [
+    {
+     "q": "On s’échauffe…",
+     "choices": [
+      "après le sport",
+      "avant le sport",
+      "la nuit"
+     ],
+     "answer": 1,
+     "because": "Il prépare les muscles."
+    },
+    {
+     "q": "Un étirement doit être…",
+     "choices": [
+      "doux",
+      "très douloureux",
+      "brusque"
+     ],
+     "answer": 0,
+     "because": "La douleur est un signal d’arrêt."
+    },
+    {
+     "q": "Quand on a soif en jouant, on…",
+     "choices": [
+      "attend le soir",
+      "boit de l’eau du caniveau",
+      "boit de l’eau"
+     ],
+     "answer": 2,
+     "because": "Le corps perd de l’eau."
+    },
+    {
+     "q": "Pendant l’échauffement, le cœur…",
+     "choices": [
+      "s’arrête",
+      "bat plus vite",
+      "bat moins vite"
+     ],
+     "answer": 1,
+     "because": "Il envoie plus de sang."
+    },
+    {
+     "q": "J’ai mal au genou. Je…",
+     "choices": [
+      "m’arrête et je le dis",
+      "continue plus fort",
+      "me cache"
+     ],
+     "answer": 0,
+     "because": "Il faut un adulte."
+    }
+   ]
+  },
+  {
+   "id": "courses",
+   "subject": "eps",
+   "title": "Vitesse et endurance",
+   "goal": "Choisir le bon rythme.",
+   "steps": [
+    "Vitesse : courte distance, je donne tout.",
+    "Endurance : longue distance, je garde un rythme régulier.",
+    "Je respire avec le ventre, tranquillement.",
+    "À toi : cours lentement 5 minutes sans t’arrêter."
+   ],
+   "example": {
+    "question": "Pour courir 1 500 m, je pars…",
+    "steps": [
+     "C’est long."
+    ],
+    "answer": "à un rythme régulier"
+   },
+   "hint": "La distance est-elle courte ou longue ?",
+   "questions": [
+    {
+     "q": "Un 60 mètres est une course…",
+     "choices": [
+      "d’endurance",
+      "de relais",
+      "de vitesse"
+     ],
+     "answer": 2,
+     "because": "La distance est courte."
+    },
+    {
+     "q": "En endurance, il faut…",
+     "choices": [
+      "partir à fond",
+      "garder un rythme régulier",
+      "s’asseoir"
+     ],
+     "answer": 1,
+     "because": "On garde de l’énergie."
+    },
+    {
+     "q": "Dans un relais, on se passe…",
+     "choices": [
+      "un témoin",
+      "un ballon",
+      "un chapeau"
+     ],
+     "answer": 0,
+     "because": "C’est un petit bâton."
+    },
+    {
+     "q": "Si je suis très essoufflé, je…",
+     "choices": [
+      "accélère",
+      "retiens ma respiration",
+      "ralentis"
+     ],
+     "answer": 2,
+     "because": "Je laisse le souffle revenir."
+    },
+    {
+     "q": "Un coureur fait 60 m en 10 s. En 1 s, il fait…",
+     "choices": [
+      "10 m",
+      "6 m",
+      "60 m"
+     ],
+     "answer": 1,
+     "because": "60 ÷ 10."
+    }
+   ]
+  },
+  {
+   "id": "sauts-lancers",
+   "subject": "eps",
+   "title": "Sauter et lancer",
+   "goal": "Réussir un saut et un lancer.",
+   "steps": [
+    "Saut en longueur : je cours, j’appelle sur un pied, j’atterris les deux pieds ensemble.",
+    "Je plie les genoux en arrivant.",
+    "Pour lancer, je pousse avec les jambes, puis le bras.",
+    "Je lance seulement quand personne n’est devant."
+   ],
+   "example": {
+    "question": "En longueur, j’appelle sur…",
+    "steps": [
+     "un pied"
+    ],
+    "answer": "un pied"
+   },
+   "hint": "Élan, appel, vol, arrivée.",
+   "safety": "Lance et saute seulement dans un endroit libre, avec un adulte.",
+   "questions": [
+    {
+     "q": "À l’arrivée d’un saut, je…",
+     "choices": [
+      "plie les genoux",
+      "garde les jambes raides",
+      "ferme les yeux"
+     ],
+     "answer": 0,
+     "because": "Les genoux amortissent."
+    },
+    {
+     "q": "Avant de lancer, je vérifie…",
+     "choices": [
+      "l’heure",
+      "mes lacets seulement",
+      "que personne n’est devant"
+     ],
+     "answer": 2,
+     "because": "C’est la règle de sécurité."
+    },
+    {
+     "q": "Pour aller plus loin, je prends…",
+     "choices": [
+      "un sac",
+      "de l’élan",
+      "un repos"
+     ],
+     "answer": 1,
+     "because": "La vitesse aide."
+    },
+    {
+     "q": "La force du lancer vient aussi…",
+     "choices": [
+      "des jambes",
+      "des oreilles",
+      "des cheveux"
+     ],
+     "answer": 0,
+     "because": "Tout le corps pousse."
+    },
+    {
+     "q": "Grâce saute 2,80 m, Paul 2,75 m. Qui saute le plus loin ?",
+     "choices": [
+      "Paul",
+      "les deux pareil",
+      "Grâce"
+     ],
+     "answer": 2,
+     "because": "2,80 > 2,75."
+    }
+   ]
+  },
+  {
+   "id": "equipe",
+   "subject": "eps",
+   "title": "Jouer en équipe",
+   "goal": "Attaquer et défendre ensemble.",
+   "steps": [
+    "L’attaquant cherche à marquer. Le défenseur protège.",
+    "Je me place où il y a de l’espace.",
+    "Je regarde avant de passer.",
+    "J’encourage mes partenaires, aussi quand ils ratent."
+   ],
+   "example": {
+    "question": "Un camarade est seul près du but. Tu…",
+    "steps": [
+     "Il peut marquer."
+    ],
+    "answer": "lui passes le ballon"
+   },
+   "hint": "Regarde où sont les autres.",
+   "questions": [
+    {
+     "q": "Le défenseur doit…",
+     "choices": [
+      "marquer toujours",
+      "protéger son but",
+      "sortir du terrain"
+     ],
+     "answer": 1,
+     "because": "Il arrête l’attaque."
+    },
+    {
+     "q": "Pour recevoir le ballon, je vais…",
+     "choices": [
+      "dans un espace libre",
+      "derrière un adversaire",
+      "hors du terrain"
+     ],
+     "answer": 0,
+     "because": "On peut me voir."
+    },
+    {
+     "q": "Un partenaire rate. Je dis…",
+     "choices": [
+      "« Sors ! »",
+      "« C’est nul ! »",
+      "« Ce n’est pas grave, on continue ! »"
+     ],
+     "answer": 2,
+     "because": "L’équipe a besoin de confiance."
+    },
+    {
+     "q": "Combien de joueurs dans une équipe de football ?",
+     "choices": [
+      "7",
+      "11",
+      "15"
+     ],
+     "answer": 1,
+     "because": "Avec le gardien."
+    },
+    {
+     "q": "Le nzango se joue avec…",
+     "choices": [
+      "les pieds et le rythme",
+      "une raquette",
+      "un filet de pêche"
+     ],
+     "answer": 0,
+     "because": "On saute, on chante et on frappe des mains."
+    }
+   ]
+  },
+  {
+   "id": "fair-play",
+   "subject": "eps",
+   "title": "Arbitre et fair-play",
+   "goal": "Respecter les règles et les autres.",
+   "steps": [
+    "L’arbitre fait respecter les règles.",
+    "Je ne discute pas en criant.",
+    "Je serre la main à la fin.",
+    "Perdre fait partie du jeu : on recommence mieux."
+   ],
+   "example": {
+    "question": "Ton équipe perd. Que fais-tu ?",
+    "steps": [
+     "Je félicite."
+    ],
+    "answer": "je serre la main"
+   },
+   "hint": "Comment aimerais-tu qu’on te parle ?",
+   "questions": [
+    {
+     "q": "Qui fait respecter les règles ?",
+     "choices": [
+      "le public",
+      "le ballon",
+      "l’arbitre"
+     ],
+     "answer": 2,
+     "because": "Il siffle les fautes."
+    },
+    {
+     "q": "Le fair-play, c’est…",
+     "choices": [
+      "gagner à tout prix",
+      "jouer avec respect",
+      "tricher un peu"
+     ],
+     "answer": 1,
+     "because": "On respecte tout le monde."
+    },
+    {
+     "q": "Au football, un carton rouge veut dire…",
+     "choices": [
+      "exclu du match",
+      "but marqué",
+      "pause"
+     ],
+     "answer": 0,
+     "because": "Le joueur sort."
+    },
+    {
+     "q": "J’ai fait mal sans le vouloir. Je…",
+     "choices": [
+      "ris",
+      "pars",
+      "m’excuse et j’aide"
+     ],
+     "answer": 2,
+     "because": "C’est un geste sportif."
+    },
+    {
+     "q": "À la fin du match, on…",
+     "choices": [
+      "se bagarre",
+      "se serre la main",
+      "casse les filets"
+     ],
+     "answer": 1,
+     "because": "On se respecte."
+    }
+   ]
+  },
+  {
+   "id": "salle-info",
+   "subject": "informatique",
+   "title": "Se servir d’un ordinateur avec soin",
+   "goal": "Connaître les bons gestes.",
+   "steps": [
+    "Je me lave les mains. Pas de boisson près de la machine.",
+    "Je ne tire pas sur les câbles.",
+    "J’enregistre avant d’éteindre.",
+    "Je regarde loin quelques secondes toutes les 20 minutes."
+   ],
+   "example": {
+    "question": "Pourquoi pas de jus près du clavier ?",
+    "steps": [
+     "Un liquide abîme les circuits."
+    ],
+    "answer": "il peut casser la machine"
+   },
+   "hint": "Qu’est-ce qui peut abîmer la machine ou tes yeux ?",
+   "questions": [
+    {
+     "q": "Avant d’éteindre, je…",
+     "choices": [
+      "enregistre mon travail",
+      "tire la prise",
+      "ferme les yeux"
+     ],
+     "answer": 0,
+     "because": "Sinon, le travail est perdu."
+    },
+    {
+     "q": "Un message bizarre s’affiche. Je…",
+     "choices": [
+      "clique partout",
+      "donne mon mot de passe",
+      "demande à un adulte"
+     ],
+     "answer": 2,
+     "because": "Il peut être dangereux."
+    },
+    {
+     "q": "Pour reposer mes yeux, je…",
+     "choices": [
+      "m’approche de l’écran",
+      "regarde loin",
+      "éteins la lampe"
+     ],
+     "answer": 1,
+     "because": "Les yeux se détendent."
+    },
+    {
+     "q": "Mon mot de passe, je…",
+     "choices": [
+      "le garde secret",
+      "l’écris au tableau",
+      "le donne à un inconnu"
+     ],
+     "answer": 0,
+     "because": "Seul un parent peut le connaître."
+    },
+    {
+     "q": "Un câble est abîmé. Je…",
+     "choices": [
+      "le répare",
+      "le mouille",
+      "n’y touche pas et je préviens"
+     ],
+     "answer": 2,
+     "because": "Il y a un risque de choc électrique."
+    }
+   ]
+  },
+  {
+   "id": "unite-centrale",
+   "subject": "informatique",
+   "title": "Dans l’ordinateur",
+   "goal": "Nommer les pièces.",
+   "steps": [
+    "Le processeur calcule : c’est le cerveau de la machine.",
+    "La mémoire vive (RAM) garde ce qui est en cours.",
+    "Le disque dur garde les fichiers, même éteint.",
+    "Le ventilateur refroidit. L’alimentation donne le courant."
+   ],
+   "example": {
+    "question": "Où est gardée une photo quand on éteint ?",
+    "steps": [
+     "La RAM se vide."
+    ],
+    "answer": "sur le disque dur"
+   },
+   "hint": "Calculer, garder, refroidir ?",
+   "questions": [
+    {
+     "q": "Quelle pièce fait les calculs ?",
+     "choices": [
+      "le ventilateur",
+      "le processeur",
+      "l’écran"
+     ],
+     "answer": 1,
+     "because": "On dit aussi CPU."
+    },
+    {
+     "q": "Quelle pièce refroidit ?",
+     "choices": [
+      "le ventilateur",
+      "le disque dur",
+      "la souris"
+     ],
+     "answer": 0,
+     "because": "Il chasse l’air chaud."
+    },
+    {
+     "q": "La RAM se vide quand…",
+     "choices": [
+      "on tape un mot",
+      "on bouge la souris",
+      "on éteint la machine"
+     ],
+     "answer": 2,
+     "because": "Elle garde seulement le travail en cours."
+    },
+    {
+     "q": "Quelle pièce relie toutes les autres ?",
+     "choices": [
+      "le clavier",
+      "la carte mère",
+      "l’imprimante"
+     ],
+     "answer": 1,
+     "because": "Les pièces sont branchées dessus."
+    },
+    {
+     "q": "Le clavier sert à…",
+     "choices": [
+      "entrer du texte",
+      "afficher des images",
+      "refroidir"
+     ],
+     "answer": 0,
+     "because": "C’est un périphérique d’entrée."
+    }
+   ]
+  },
+  {
+   "id": "raccourcis",
+   "subject": "informatique",
+   "title": "Les raccourcis clavier",
+   "goal": "Gagner du temps.",
+   "steps": [
+    "Ctrl + C : copier.",
+    "Ctrl + V : coller.",
+    "Ctrl + A : tout sélectionner.",
+    "Ctrl + Z : annuler la dernière action."
+   ],
+   "example": {
+    "question": "Tu effaces un texte par erreur. Quel raccourci ?",
+    "steps": [
+     "Je veux revenir en arrière."
+    ],
+    "answer": "Ctrl + Z"
+   },
+   "hint": "C comme copier, A comme tout (all).",
+   "questions": [
+    {
+     "q": "Pour copier :",
+     "choices": [
+      "Ctrl + V",
+      "Ctrl + Z",
+      "Ctrl + C"
+     ],
+     "answer": 2,
+     "because": "C comme copier."
+    },
+    {
+     "q": "Pour coller :",
+     "choices": [
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + A"
+     ],
+     "answer": 1,
+     "because": "V est juste à côté de C."
+    },
+    {
+     "q": "Pour tout sélectionner :",
+     "choices": [
+      "Ctrl + A",
+      "Ctrl + Z",
+      "Ctrl + V"
+     ],
+     "answer": 0,
+     "because": "A pour all, tout en anglais."
+    },
+    {
+     "q": "Pour annuler :",
+     "choices": [
+      "Ctrl + A",
+      "Ctrl + C",
+      "Ctrl + Z"
+     ],
+     "answer": 2,
+     "because": "On revient en arrière."
+    },
+    {
+     "q": "Avant de copier, il faut…",
+     "choices": [
+      "éteindre",
+      "sélectionner",
+      "imprimer"
+     ],
+     "answer": 1,
+     "because": "La machine doit savoir quoi copier."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "subject": "informatique",
+   "title": "Le système d’exploitation",
+   "goal": "Savoir à quoi il sert.",
+   "steps": [
+    "Le système fait marcher l’ordinateur ou le téléphone.",
+    "Ordinateur : Windows, macOS, Linux.",
+    "Téléphone : Android, iOS.",
+    "Il ouvre les applications et range les fichiers."
+   ],
+   "example": {
+    "question": "Android fait marcher quoi ?",
+    "steps": [
+     "Beaucoup de téléphones."
+    ],
+    "answer": "des téléphones"
+   },
+   "hint": "Ordinateur ou téléphone ?",
+   "questions": [
+    {
+     "q": "Lequel est un système d’exploitation ?",
+     "choices": [
+      "Windows",
+      "une souris",
+      "un fichier"
+     ],
+     "answer": 0,
+     "because": "Il fait marcher l’ordinateur."
+    },
+    {
+     "q": "Quel système trouve-t-on sur des téléphones ?",
+     "choices": [
+      "Word",
+      "Bluetooth",
+      "Android"
+     ],
+     "answer": 2,
+     "because": "Il équipe beaucoup de téléphones."
+    },
+    {
+     "q": "Où range-t-on des fichiers ?",
+     "choices": [
+      "dans l’écran",
+      "dans un dossier",
+      "dans la prise"
+     ],
+     "answer": 1,
+     "because": "Un dossier peut contenir plusieurs fichiers."
+    },
+    {
+     "q": "Une application sert à…",
+     "choices": [
+      "faire une tâche précise",
+      "refroidir la machine",
+      "couper le courant"
+     ],
+     "answer": 0,
+     "because": "Écrire, dessiner, calculer…"
+    },
+    {
+     "q": "Une mise à jour sert à…",
+     "choices": [
+      "casser le téléphone",
+      "effacer les amis",
+      "corriger et protéger"
+     ],
+     "answer": 2,
+     "because": "Elle répare des défauts."
+    }
+   ]
+  },
+  {
+   "id": "traitement-texte",
+   "subject": "informatique",
+   "title": "Écrire un texte sur ordinateur",
+   "goal": "Créer et enregistrer un document.",
+   "steps": [
+    "J’ouvre le logiciel de texte.",
+    "Je tape. La touche Entrée va à la ligne.",
+    "J’enregistre avec un nom clair : redaction-paul.",
+    "Je peux mettre en gras un titre."
+   ],
+   "example": {
+    "question": "Quel est le meilleur nom de fichier ?",
+    "steps": [
+     "Il dit ce qu’il y a dedans."
+    ],
+    "answer": "lettre-grand-mere"
+   },
+   "hint": "Créer, écrire, enregistrer.",
+   "questions": [
+    {
+     "q": "Quelle touche va à la ligne ?",
+     "choices": [
+      "Échap",
+      "Entrée",
+      "Maj"
+     ],
+     "answer": 1,
+     "because": "Elle est à droite des lettres."
+    },
+    {
+     "q": "Pour retrouver son texte demain, il faut…",
+     "choices": [
+      "l’enregistrer",
+      "le fermer sans rien faire",
+      "l’oublier"
+     ],
+     "answer": 0,
+     "because": "Il va sur le disque."
+    },
+    {
+     "q": "Quel nom de fichier est clair ?",
+     "choices": [
+      "aaa",
+      "document1",
+      "exposé-gorille"
+     ],
+     "answer": 2,
+     "because": "On sait ce qu’il contient."
+    },
+    {
+     "q": "Le gras sert à…",
+     "choices": [
+      "effacer un mot",
+      "faire ressortir un mot",
+      "traduire un mot"
+     ],
+     "answer": 1,
+     "because": "Les lettres sont plus épaisses."
+    },
+    {
+     "q": "Pour écrire une majuscule, j’appuie sur…",
+     "choices": [
+      "Maj et la lettre",
+      "Entrée et la lettre",
+      "Échap"
+     ],
+     "answer": 0,
+     "because": "La touche Maj s’appelle aussi Shift."
+    }
+   ]
+  }
+ ],
+ "games": {
+  "pairs": [
+   {
+    "title": "Contraires",
+    "items": [
+     [
+      "grand",
+      "petit"
+     ],
+     [
+      "rapide",
+      "lent"
+     ],
+     [
+      "jour",
+      "nuit"
+     ],
+     [
+      "monter",
+      "descendre"
+     ],
+     [
+      "ouvrir",
+      "fermer"
+     ],
+     [
+      "propre",
+      "sale"
+     ]
+    ]
+   },
+   {
+    "title": "Synonymes",
+    "items": [
+     [
+      "content",
+      "joyeux"
+     ],
+     [
+      "maison",
+      "habitation"
+     ],
+     [
+      "finir",
+      "terminer"
+     ],
+     [
+      "peur",
+      "crainte"
+     ],
+     [
+      "aider",
+      "secourir"
+     ],
+     [
+      "beau",
+      "joli"
+     ]
+    ]
+   },
+   {
+    "title": "Capitales",
+    "items": [
+     [
+      "Gabon",
+      "Libreville"
+     ],
+     [
+      "Cameroun",
+      "Yaoundé"
+     ],
+     [
+      "Centrafrique",
+      "Bangui"
+     ],
+     [
+      "RD Congo",
+      "Kinshasa"
+     ],
+     [
+      "Angola",
+      "Luanda"
+     ],
+     [
+      "Sénégal",
+      "Dakar"
+     ]
+    ]
+   },
+   {
+    "title": "Multiplications",
+    "items": [
+     [
+      "6 × 7",
+      "42"
+     ],
+     [
+      "8 × 8",
+      "64"
+     ],
+     [
+      "9 × 6",
+      "54"
+     ],
+     [
+      "7 × 8",
+      "56"
+     ],
+     [
+      "9 × 9",
+      "81"
+     ],
+     [
+      "6 × 6",
+      "36"
+     ]
+    ]
+   },
+   {
+    "title": "Moitiés",
+    "items": [
+     [
+      "moitié de 50",
+      "25"
+     ],
+     [
+      "moitié de 90",
+      "45"
+     ],
+     [
+      "moitié de 70",
+      "35"
+     ],
+     [
+      "moitié de 120",
+      "60"
+     ],
+     [
+      "moitié de 36",
+      "18"
+     ],
+     [
+      "moitié de 200",
+      "100"
+     ]
+    ]
+   },
+   {
+    "title": "Mesures",
+    "items": [
+     [
+      "1 km",
+      "1 000 m"
+     ],
+     [
+      "1 m",
+      "100 cm"
+     ],
+     [
+      "1 kg",
+      "1 000 g"
+     ],
+     [
+      "1 heure",
+      "60 min"
+     ],
+     [
+      "1 L",
+      "100 cL"
+     ],
+     [
+      "1 jour",
+      "24 heures"
+     ]
+    ]
+   },
+   {
+    "title": "Animaux et familles",
+    "items": [
+     [
+      "gorille",
+      "mammifère"
+     ],
+     [
+      "crocodile",
+      "reptile"
+     ],
+     [
+      "capitaine",
+      "poisson"
+     ],
+     [
+      "grenouille",
+      "amphibien"
+     ],
+     [
+      "perroquet",
+      "oiseau"
+     ],
+     [
+      "papillon",
+      "insecte"
+     ]
+    ]
+   },
+   {
+    "title": "Verbes au futur",
+    "items": [
+     [
+      "je vais",
+      "j’irai"
+     ],
+     [
+      "je suis",
+      "je serai"
+     ],
+     [
+      "j’ai",
+      "j’aurai"
+     ],
+     [
+      "je fais",
+      "je ferai"
+     ],
+     [
+      "je joue",
+      "je jouerai"
+     ],
+     [
+      "je viens",
+      "je viendrai"
+     ]
+    ]
+   }
+  ],
+  "orders": [
+   {
+    "title": "Du plus petit au plus grand",
+    "items": [
+     "990",
+     "1 099",
+     "1 909",
+     "9 100",
+     "10 001"
+    ]
+   },
+   {
+    "title": "Du plus petit au plus grand",
+    "items": [
+     "0,5",
+     "1,2",
+     "1,7",
+     "2,05",
+     "2,5"
+    ]
+   },
+   {
+    "title": "Les mois",
+    "items": [
+     "janvier",
+     "février",
+     "mars",
+     "avril",
+     "mai",
+     "juin"
+    ]
+   },
+   {
+    "title": "Le trajet des aliments",
+    "items": [
+     "la bouche",
+     "l’œsophage",
+     "l’estomac",
+     "l’intestin grêle",
+     "le gros intestin"
+    ]
+   },
+   {
+    "title": "Remets la phrase",
+    "items": [
+     "Noki",
+     "court",
+     "vite",
+     "vers",
+     "le",
+     "village."
+    ]
+   },
+   {
+    "title": "Remets la phrase",
+    "items": [
+     "Hier,",
+     "nous",
+     "avons",
+     "planté",
+     "un",
+     "arbre."
+    ]
+   },
+   {
+    "title": "L’histoire du Congo",
+    "items": [
+     "le royaume Kongo",
+     "le traité de 1880",
+     "le chemin de fer Congo-Océan",
+     "l’indépendance de 1960"
+    ]
+   },
+   {
+    "title": "La vie d’une plante",
+    "items": [
+     "la graine",
+     "la racine",
+     "la tige",
+     "la fleur",
+     "le fruit"
+    ]
+   },
+   {
+    "title": "Du plus court au plus long",
+    "items": [
+     "1 seconde",
+     "1 minute",
+     "1 heure",
+     "1 jour",
+     "1 semaine",
+     "1 mois"
+    ]
+   },
+   {
+    "title": "Ordre alphabétique",
+    "items": [
+     "arbre",
+     "bateau",
+     "école",
+     "fleuve",
+     "gorille",
+     "mangue"
+    ]
+   },
+   {
+    "title": "Du plus léger au plus lourd",
+    "items": [
+     "5 g",
+     "500 g",
+     "1 kg",
+     "50 kg",
+     "1 tonne"
+    ]
+   },
+   {
+    "title": "Écrire un récit",
+    "items": [
+     "la situation de départ",
+     "le problème",
+     "les actions du héros",
+     "la solution",
+     "la fin"
+    ]
+   }
+  ]
+ }
+}

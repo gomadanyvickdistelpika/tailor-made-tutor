@@ -10,6 +10,15 @@ export const KINDS = {
   owl: { en: 'Owl', fr: 'Hibou' },
   alien: { en: 'Alien', fr: 'Extraterrestre' },
   lion: { en: 'Lion', fr: 'Lion' },
+  fighter: { en: 'Energy fighter', fr: 'Combattant d’énergie' },
+  runner: { en: 'Fast cheetah', fr: 'Guépard éclair' },
+  weaver: { en: 'Thread weaver', fr: 'Tisseuse de fils' },
+};
+/** Three original heroes: they run the games, and a child can start with one of them. */
+export const HEROES = {
+  fighter: { name: 'Ngolo', kind: 'fighter', main: '#6b4fc9', accent: '#18b8a6', extra: 'none', skin: '#7b4a2d', hairColour: '#17120f' },
+  runner: { name: 'Noki', kind: 'runner', main: '#f0b429', accent: '#d93a45', extra: 'none' },
+  weaver: { name: 'Nansi', kind: 'weaver', main: '#0f7c80', accent: '#e8a90c', extra: 'none', skin: '#5a3521', hairColour: '#17120f' },
 };
 export const EXTRAS = {
   none: { en: 'Nothing', fr: 'Rien' },
@@ -139,4 +148,32 @@ const DRAW = {
     head: `<circle cx="64" cy="42" r="13" fill="${c.main}"/><circle cx="136" cy="42" r="13" fill="${c.main}"/><circle cx="100" cy="76" r="44" fill="${c.main}"/><ellipse cx="100" cy="95" rx="23" ry="16" fill="${c.light}"/><path d="M92 84h16l-8 9z" fill="${c.dark}"/>`,
     face: { y: 70, gap: 20, r: 10.500, mouth: 28 }, wear: { top: 34, eyeY: 70, gap: 20, neck: 116, side: 50 },
   }),
+  fighter: (c) => {
+    const s = c.skin, sd = mix(s, '#000000', 0.18), hc = c.hairColour, fist = (x, y) => `<circle cx="${x}" cy="${y}" r="11" fill="${s}"/><path d="M${x - 11} ${y + (c.up ? 12 : -13)}h22" stroke="${c.accent}" stroke-width="8" stroke-linecap="round"/>`;
+    return {
+      back: `<path d="M100 0q16 22 34 26 26 8 26 40 26 26 16 62 12 34-10 72H34q-22-38-10-72-10-36 16-62 0-32 26-40 18-4 34-26z" fill="${c.accent}" opacity="${c.up ? 0.34 : 0.16}"/><path d="M58 70Q34 62 30 44q14 6 22 4-8-14-4-28 12 14 22 14l4-20 22 16 14-22 10 24 22-12 0 22q12-2 22-10 0 18-10 28 10 0 20-6-6 20-26 26z" fill="${hc}"/>`,
+      body: `${feet(c.dark, 21)}<path d="M66 156h30l-4 42H68zM134 156h-30l4 42h24z" fill="${c.main}"/><path d="M64 130q0-16 36-16t36 16l2 40q-38 10-76 0z" fill="${c.main}"/><path d="M84 114l16 26 16-26q-16-4-32 0z" fill="${c.light}"/><path d="M62 156l76-4v12l-76 5z" fill="${c.accent}"/><path d="M104 126l-15 19h11l-7 17 20-23h-12l9-13z" fill="${c.accent}" stroke="${c.dark}" stroke-width="2" stroke-linejoin="round"/>${arms(c, c.main, 136, 64)}${fist(c.up ? 37 : 52, c.up ? 96 : 170)}${fist(c.up ? 163 : c.mood === 'think' ? 126 : 148, c.up ? 96 : c.mood === 'think' ? 110 : 170)}`,
+      head: `<circle cx="53" cy="78" r="9" fill="${sd}"/><circle cx="147" cy="78" r="9" fill="${sd}"/><path d="M54 72q0-42 46-42t46 42q0 48-46 48T54 72z" fill="${s}"/><path d="M52 72q-6-40 48-44 54 4 48 44l-13-20-9 12-12-19-13 17-13-17-12 19-10-12z" fill="${hc}"/><path d="M96 14l8-14 8 20-6 22z" fill="${c.accent}"/>`,
+      face: { y: 80, gap: 20, r: 9.500, mouth: 19, cheek: '#e8604c' }, wear: { top: 26, eyeY: 80, gap: 20, neck: 113, side: 50 },
+    };
+  },
+  runner: (c) => {
+    const spot = (l) => l.map(([x, y, r = 4]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.8}" fill="${c.dark}" opacity=".75"/>`).join('');
+    const shoe = (x) => `<path d="M${x - 20} 206q-2-18 12-18h12q4 8 16 10 6 2 4 8z" fill="${c.accent}"/><path d="M${x - 21} 205h46v6h-46z" fill="#fff"/><path d="M${x - 3} 191l8 7" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`;
+    return {
+      back: `<path d="M134 182q50 2 46-48-1-18-14-22" stroke="${c.main}" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M172 118q-2-4-6-6M180 140l-13-2M176 158l-12-6" stroke="${c.dark}" stroke-width="7" stroke-linecap="round"/>`,
+      body: `<path d="M80 176v18M120 176v18" stroke="${c.main}" stroke-width="17"/>${shoe(76)}${shoe(122)}<path d="M62 154q0-42 38-42t38 42q0 38-38 38t-38-38z" fill="${c.main}"/><path d="M80 158q0-28 20-28t20 28q0 30-20 30t-20-30z" fill="${c.light}"/>${spot([[69, 146], [71, 162], [131, 146], [129, 162], [76, 176], [124, 176]])}${arms(c, c.main, 140, 64)}`,
+      head: `<circle cx="62" cy="42" r="15" fill="${c.main}"/><circle cx="138" cy="42" r="15" fill="${c.main}"/><circle cx="62" cy="43" r="7" fill="${c.dark}"/><circle cx="138" cy="43" r="7" fill="${c.dark}"/><ellipse cx="100" cy="77" rx="49" ry="43" fill="${c.main}"/>${spot([[60, 84], [58, 96, 3], [140, 84], [142, 96, 3], [100, 63, 3], [92, 68, 2.500], [108, 68, 2.500]])}<ellipse cx="100" cy="99" rx="25" ry="17" fill="${c.light}"/><path d="M84 82q-3 14 0 24M116 82q3 14 0 24" stroke="${DARK}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M93 90h14l-7 7z" fill="${DARK}"/><path d="M55 58q45-22 90 0l2 12q-47-22-94 0z" fill="${c.accent}"/><path d="M146 62l22-8-6 12 10 8-26-3z" fill="${c.accent}"/>`,
+      face: { y: 78, gap: 22, r: 10, mouth: 25 }, wear: { top: 36, eyeY: 78, gap: 22, neck: 116, side: 52 },
+    };
+  },
+  weaver: (c) => {
+    const s = c.skin, thread = (d, w = 2.500) => `<path d="${d}" stroke="${c.light}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+    return {
+      back: `${c.up ? thread('M163 94L198 2', 4) : ''}<path d="M46 80q0-58 54-58t54 58q2 32-14 50H60Q44 112 46 80z" fill="${c.dark}"/>`,
+      body: `${feet(c.accent, 20)}<path d="M72 160h23l-3 38H74zM128 160h-23l3 38h18z" fill="${c.dark}"/><path d="M66 128q0-14 34-14t34 14l3 40q-37 10-74 0z" fill="${c.main}"/>${thread('M70 130q30 14 60 0M68 146q32 14 64 0M100 118v52M84 118l-8 50M116 118l8 50')}<path d="M64 162q36 10 72 0v10q-36 10-72 0z" fill="${c.accent}"/><circle cx="100" cy="171" r="9" fill="${c.light}" stroke="${c.dark}" stroke-width="3"/><path d="M94 169h12M94 173h12" stroke="${c.dark}" stroke-width="2"/>${arms(c, c.main, 136, 64)}<circle cx="${c.up ? 37 : 52}" cy="${c.up ? 96 : 170}" r="10" fill="${c.accent}"/><circle cx="${c.up ? 163 : c.mood === 'think' ? 126 : 148}" cy="${c.up ? 96 : c.mood === 'think' ? 110 : 170}" r="10" fill="${c.accent}"/>`,
+      head: `<path d="M48 76q0-52 52-52t52 52q0 46-52 46T48 76z" fill="${c.main}"/><path d="M62 82q0-34 38-34t38 34q0 36-38 36T62 82z" fill="${s}"/><path d="M63 74q4-28 37-28t37 28q-8-14-22-15-18 10-34 1-12 2-18 14z" fill="${c.hairColour}"/><path d="M50 50q50-20 100 0" stroke="${c.dark}" stroke-width="6" fill="none"/><circle cx="82" cy="40" r="13" fill="${c.light}" stroke="${c.accent}" stroke-width="5"/><circle cx="118" cy="40" r="13" fill="${c.light}" stroke="${c.accent}" stroke-width="5"/><path d="M76 44l8-9M112 44l8-9" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,
+      face: { y: 82, gap: 18, r: 9, mouth: 18, cheek: '#e8604c' }, wear: { top: 24, eyeY: 82, gap: 18, neck: 113, side: 52 },
+    };
+  },
 };

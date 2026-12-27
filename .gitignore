@@ -8,3 +8,7 @@ Thumbs.db
 # Your own family files. Name them like this and they are never published.
 *.private.json
 private/
+
+# Android build output
+android/build/
+android/dist/

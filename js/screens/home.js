@@ -1,7 +1,7 @@
 import { h, dayKey } from '../util.js';
 import { t, tr, lang, setLang, LANGS } from '../i18n.js';
 import { topicsFor, subjectsFor, classOf, school } from '../school.js';
-import { buildPlan, stage } from '../learn.js';
+import { buildPlan, nextStory, stage } from '../learn.js';
 import { WORLDS, sceneSVG } from '../worlds.js';
 import { line } from '../tutor.js';
 import { store, cleanLearner } from '../store.js';
@@ -17,10 +17,12 @@ export function minutesLeft(l, today = dayKey()) {
 export function home({ learner: l, go }) {
   const today = dayKey(); const topics = topicsFor(l); const byId = new Map(topics.map((x) => [x.id, x])); const left = minutesLeft(l, today);
   // The plan is made once a day and kept, so it does not change while the child works through it.
+  const full = l.learning.fullDay; const isStory = (x) => x.lesson && x.lesson.story.length > 0; const stories = topics.filter(isStory).map((x) => x.id);
   let plan = l.progress.plan;
-  if (!plan || plan.day !== today || [plan.warmup, plan.main, plan.extra].some((p) => p && !byId.has(p.id))) { plan = l.progress.plan = { day: today, ...buildPlan({ skills: topics, state: l.progress.skills, focus: l.school.focus, today }) }; store.save(); }
+  if (!plan || plan.day !== today || [plan.warmup, plan.main, plan.extra].some((p) => p && !byId.has(p.id))) { plan = l.progress.plan = { day: today, ...buildPlan({ skills: full ? topics.filter((x) => !isStory(x)) : topics, state: l.progress.skills, focus: l.school.focus, today }) }; store.save(); }
+  if (full && stories.length && (!plan.read || !byId.has(plan.read.id))) { plan.read = nextStory(stories, l.progress.skills, today); store.save(); }
    const state = l.progress.skills; const isDone = (id) => state[id] && state[id].last === today;
-  const hello = line(l, 'hello'); const start = (id) => go('go/' + encodeURIComponent(id));
+  const allDone = full && plan.rest && plan.game && [plan.read, plan.main].every((p) => !p || isDone(p.id)); const hello = allDone ? t('fd_done') : line(l, 'hello'); const start = (id) => go('go/' + encodeURIComponent(id));
 
   if (left <= 0) return h('div', { class: 'home' }, h('div', { class: 'stage tall' }, scene(l.look.world), h('div', { class: 'stage-front' }, buddy(l.buddy, 'happy', 'big'), h('div', { class: 'bubble' }, h('h1', { tabindex: '-1' }, t('o_timeup')), h('p', {}, t('o_timeup_sub'))))), h('div', { class: 'row footrow' }, foot(l, go)));
 
@@ -28,7 +30,14 @@ export function home({ learner: l, go }) {
     if (!part || !byId.has(part.id)) return null; const x = byId.get(part.id); const done = isDone(x.id);
     return h('li', { class: 'stop' + (done ? ' done' : '') }, h('button', { type: 'button', onclick: () => start(x.id) }, h('span', { class: 'num', 'aria-hidden': 'true' }, done ? '✓' : n), h('span', { class: 'stop-text' }, h('small', {}, done ? t('o_done') : t(key)), h('strong', {}, topicName(x)), h('span', {}, t('why_' + part.why)))));
   };
-  let n = 0; const path = [[plan.warmup, 'o_warm'], [plan.main, 'o_main'], [plan.extra, 'o_extra']].filter(([p]) => p).map(([p, k]) => stop(p, k, ++n));
+  // A full day is the same five steps, in the same order, every day. The next step is marked.
+  const step = (part, key, n, now) => { const el = stop(part, key, n); if (el && now) el.classList.add('next'); return el; };
+  const extraStop = (done, key, title, why, n, now, to) => h('li', { class: 'stop' + (done ? ' done' : now ? ' next' : '') }, h('button', { type: 'button', onclick: () => go(to) }, h('span', { class: 'num', 'aria-hidden': 'true' }, done ? '✓' : n), h('span', { class: 'stop-text' }, h('small', {}, done ? t('o_done') : t(key)), h('strong', {}, t(title)), h('span', {}, t(why)))));
+  function fullPath() {
+    let found = false, k = 0; const first = (done) => !done && !found && (found = true);
+    return [plan.read && step(plan.read, 'fd_read', ++k, first(isDone(plan.read.id))), plan.main && step(plan.main, 'fd_lesson', ++k, first(isDone(plan.main.id))), extraStop(plan.rest, 'fd_rest', 'fd_rest_t', 'fd_rest_w', ++k, first(plan.rest), 'break'), extraStop(plan.game, 'fd_game', 'fd_game_t', 'fd_game_w', ++k, first(plan.game), 'games'), plan.extra && step(plan.extra, 'fd_more', ++k)];
+  }
+  let n = 0; const path = full ? fullPath() : [[plan.warmup, 'o_warm'], [plan.main, 'o_main'], [plan.extra, 'o_extra']].filter(([p]) => p).map(([p, k]) => stop(p, k, ++n));
   const found = l.progress.treasures; const world = WORLDS[l.look.world]; const counts = world.treasures.map((e, i) => [e, found.filter((x) => x === i).length]);
 
   return h('div', { class: 'home' },

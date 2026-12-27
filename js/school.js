@@ -1,13 +1,14 @@
 // Countries, classes and lesson packs. All of it is plain JSON in /data, so a new country is one new file.
 import { SKILLS, SUBJECTS } from './skills.js';
 import { checkPack, lessonKey } from './packs.js';
+import { edition, editionId } from './edition.js';
 
 const cache = { programmes: [], bands: {}, examples: [], packs: new Map() };
 export const school = cache;
 const get = async (path) => { const r = await fetch(path); if (!r.ok) throw new Error(path + ' ' + r.status); return r.json(); };
 
 export async function loadSchool() {
-  const [pi, bands, li] = await Promise.all([get('data/programmes/index.json'), get('data/bands.json'), get('data/learners/index.json')]);
+  const [pi, bands, li] = await Promise.all([edition ? [edition.programme] : get('data/programmes/index.json'), get('data/bands.json'), edition ? [editionId] : get('data/learners/index.json')]);
   const [programmes, examples] = await Promise.all([Promise.all(pi.map((id) => get(`data/programmes/${id}.json`))), Promise.all(li.map((id) => get(`data/learners/${id}.json`)))]);
   Object.assign(cache, { programmes, bands, examples });
 }
